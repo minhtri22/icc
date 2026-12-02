@@ -8,7 +8,7 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 - [F0.1 — Foundational Computation Contracts](docs/F0.1.md): CLOSED SCOPED; K01–K18.
 - [F0.2 — Information Foundations](docs/F0.2.md): CLOSED SCOPED (v1.0, author foundational consolidation); IF01–IF50 preserved; F0 remains OPEN.
 - [F0.3 — Computational Mechanisms](docs/F0.3.md): CLOSED SCOPED (v1.0-vi, Vietnamese translation of immutable English v1.0 at 509726e42aa6d01ee91deb7bf3ba3a29dd6c2063; no scientific changes); CM01–CM47 preserved; conventional oracle capability does not establish learned competence; F0 remains OPEN; no primitive selected.
-- [F0.4 — Learning & Composition Feasibility](docs/F0.4.md): OPEN (v0.4); F0.4a–d complete scoped; F0.4e next; learned competence untested; new research prose in Vietnamese with English terminology.
+- [F0.4 — Learning & Composition Feasibility](docs/F0.4.md): OPEN (v0.5); F0.4a–e complete scoped; F0.4f next; learned competence untested; new research prose in Vietnamese with English terminology.
 - [Migration manifest](archive/MIGRATION_MANIFEST.json): original source identities, hashes and custody limits.
 - Historical Charter review and F0.1/F0.2 evidence in archive/. Historical binary DOCX/ZIP packages remain in the original Library, not falsely certified as migrated.
 
