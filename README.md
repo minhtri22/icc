@@ -6,7 +6,7 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 - [Owner-approved Charter v0.2](docs/NEURAL_FOUNDATIONS_CHARTER_V02_TARGETED_SUCCESSOR_VI.md), SHA-256 f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12. The document's historical candidate header is deliberately preserved. Owner approved exact bytes and accepted historical provenance limitation on 2026-12-02.
 - [F0.1 — Foundational Computation Contracts](docs/F0.1.md): CLOSED SCOPED; K01–K18.
-- [F0.2 — Information Foundations](docs/F0.2.md): OPEN; F0.2a–d complete scoped; F0.2e next; IF01–IF40.
+- [F0.2 — Information Foundations](docs/F0.2.md): OPEN; F0.2a–e complete scoped; F0.2f next; IF01–IF50.
 - [Migration manifest](archive/MIGRATION_MANIFEST.json): original source identities, hashes and custody limits.
 - Historical Charter review and F0.1/F0.2 evidence in archive/. Historical binary DOCX/ZIP packages remain in the original Library, not falsely certified as migrated.
 
