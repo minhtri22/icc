@@ -1,0 +1,64 @@
+{
+  "operation": "ICC_FOUNDATION_CHARTER_V01_MPR_INTEGRATION_INDEPENDENT_REVIEW",
+  "role": "AUTHOR",
+  "status": "TARGETED_REMEDIATION_COMPLETE_INDEPENDENT_VERIFICATION_PENDING",
+  "parent": {
+    "name": "NEURAL_FOUNDATIONS_CHARTER_V02_REVIEW_CANDIDATE_VI.md",
+    "bytes": 35353,
+    "sha256": "0544fb940c01694d8e91d6a755aed20765a3c59c221be8513868059bb569fb9b"
+  },
+  "successor": {
+    "name": "NEURAL_FOUNDATIONS_CHARTER_V02_REVIEW_CANDIDATE_R01_VI.md",
+    "bytes": 35762,
+    "sha256": "f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12"
+  },
+  "patches": [
+    {
+      "id": "ICC-V02-R01",
+      "ir": "IR04",
+      "rv": "RV04",
+      "location": "A03",
+      "before": "hệ computation tham số hóa và cơ chế hình thành và truy cập toán hạng phải học được từ objective hợp lệ theo claim.",
+      "after": "Hệ computation phải có khả năng hình thành năng lực thông qua learning từ objective và input hợp lệ theo claim. Formation, access, elementary computation và các vai trò chức năng khác có thể cố định hoặc được tham số hóa; không bắt buộc từng thành phần phải học riêng."
+    },
+    {
+      "id": "ICC-V02-R02",
+      "ir": "IR11",
+      "rv": "RV09",
+      "location": "§09",
+      "before": "Không mở phase tiếp khi closeout còn thiếu, trừ quyết định Owner sửa scope có truy vết.",
+      "after": "Owner có thể điều chỉnh scope, dependency, ngân sách hoặc exit criteria của phase hiện hữu bằng quyết định có truy vết. Phase tiếp theo chỉ được mở sau khi phase hiện hữu đã hoàn tất closeout theo scope được duyệt, bao gồm reaudit, consolidation và merge evidence tương ứng."
+    }
+  ],
+  "changed_lines": [
+    {
+      "parent_line": 62,
+      "successor_line": 62
+    },
+    {
+      "parent_line": 193,
+      "successor_line": 193
+    }
+  ],
+  "reverse_byte_identity": true,
+  "non_target_byte_identity": true,
+  "author_ar_scope_coverage": 11,
+  "independent_ar_regression_complete": false,
+  "historical_review": {
+    "ir_pass": 12,
+    "rv_pass": 9,
+    "residuals": 2,
+    "critical_new": 0,
+    "high_new": 0
+  },
+  "independent_review": "OPEN",
+  "owner_approval": "HOLD",
+  "F0": "NOT_OPENED",
+  "new_experiments": 0,
+  "model_forwards": 0,
+  "training": 0,
+  "new_gates": 0,
+  "remote_writes": 0,
+  "diff_sha256": "86c9193a2b3236410696d3c5d290833b31d7d929c2f90d673ebfb02f5f4d84e8",
+  "author_report_sha256": "476f8ed8c190a0baee6ec7175bddaa13c18f252b38cb1cbf13a2e8a1ec03f20c"
+}

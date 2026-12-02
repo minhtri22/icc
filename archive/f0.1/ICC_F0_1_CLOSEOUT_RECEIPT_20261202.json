@@ -1,0 +1,32 @@
+{
+  "operation": "ICC_F0_1_FOUNDATIONAL_COMPUTATION_CONTRACTS",
+  "date": "2026-12-02",
+  "verdict": "CLOSED_PASS_SCOPED_FUNCTIONAL_CONTRACT_DESIGN",
+  "charter_sha256": "f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12",
+  "register_sha256": "e02641f41f3704f82b61d0f14e4acc44b9c8ae60a4cb42282a997149a1caa007",
+  "arithmetic_replay_sha256": "8ff9bce0bc8c981fb7046cdd53f248b9d6167bb2af5e9ede741c5d4a5fb9e26b",
+  "register_id_counts": {
+    "CC": 5,
+    "LG": 6,
+    "V": 8,
+    "K": 18
+  },
+  "source": "conversation F0.1 and exact approved charter; public prior-art publication pages",
+  "same_author_reaudit": "PASS_SCOPED",
+  "distinct_reviewer": "NOT_PERFORMED",
+  "local_evidence_consolidation": "COMPLETE",
+  "repository_merge": "NOT_PERFORMED",
+  "phase_f0": "OPEN",
+  "f0_2": "NOT_OPENED",
+  "f1": "LOCKED",
+  "primitive_selected": false,
+  "architecture_selected": false,
+  "neural_forwards": 0,
+  "optimizer_updates": 0,
+  "training_runs": 0,
+  "new_datasets": 0,
+  "test_access": 0,
+  "charter_changed": false,
+  "execution_authorized": false,
+  "limits": "Closeout of functional design scope only; no learned competence or novelty claim; remote persistence/phase-level closeout not performed."
+}

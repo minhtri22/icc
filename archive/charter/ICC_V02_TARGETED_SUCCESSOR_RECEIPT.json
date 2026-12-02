@@ -1,0 +1,66 @@
+{
+  "operation": "ICC_FOUNDATION_CHARTER_V01_MPR_INTEGRATION_INDEPENDENT_REVIEW",
+  "status": "AUTHOR_TARGETED_REMEDIATION_COMPLETE_DISTINCT_REVIEW_PENDING",
+  "source_zip_sha256": "cc28c2e6a32db4061b755d45c97020d060953401749031918109aafaed4ce0f4",
+  "predecessor": {
+    "file": "NEURAL_FOUNDATIONS_CHARTER_V02_REVIEW_CANDIDATE_VI.md",
+    "bytes": 35353,
+    "sha256": "0544fb940c01694d8e91d6a755aed20765a3c59c221be8513868059bb569fb9b"
+  },
+  "successor": {
+    "file": "NEURAL_FOUNDATIONS_CHARTER_V02_TARGETED_SUCCESSOR_VI.md",
+    "bytes": 35762,
+    "sha256": "f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12"
+  },
+  "original_manifest_verified": 4,
+  "original_zip_entries": 5,
+  "changed_line_numbers": [
+    62,
+    193
+  ],
+  "unchanged_lines": 210,
+  "total_lines": 212,
+  "reversible_byte_identity": true,
+  "replacements": [
+    {
+      "finding": "ICC-V02-R01",
+      "old": "hệ computation tham số hóa và cơ chế hình thành và truy cập toán hạng phải học được từ objective hợp lệ theo claim.",
+      "new": "Hệ computation phải có khả năng hình thành năng lực thông qua learning từ objective và input hợp lệ theo claim. Formation, access, elementary computation và các vai trò chức năng khác có thể cố định hoặc được tham số hóa; không bắt buộc từng thành phần phải học riêng.",
+      "occurrences": 1
+    },
+    {
+      "finding": "ICC-V02-R02",
+      "old": "Không mở phase tiếp khi closeout còn thiếu, trừ quyết định Owner sửa scope có truy vết.",
+      "new": "Owner có thể điều chỉnh scope, dependency, ngân sách hoặc exit criteria của phase hiện hữu bằng quyết định có truy vết. Phase tiếp theo chỉ được mở sau khi phase hiện hữu đã hoàn tất closeout theo scope được duyệt, bao gồm reaudit, consolidation và merge evidence tương ứng.",
+      "occurrences": 1
+    }
+  ],
+  "ar_scope": {
+    "ids_recovered": 11,
+    "source": "original visible conversation instructions; newly transcribed, not prior binary",
+    "file": "ICC_AR01_AR11_ORIGINAL_SCOPE_AND_REGRESSION.md",
+    "sha256": "9d675bfea82e15e4378711a8b6ba2f640419a9eecda229aed93ca844ff81d26d",
+    "author_mapping": 11,
+    "independent_regression": "PENDING"
+  },
+  "historical_independent_review": {
+    "IR_pass": 12,
+    "IR_partial": 2,
+    "RV_pass": 9,
+    "RV_partial": 2,
+    "critical_new": 0,
+    "high_new": 0
+  },
+  "independent_review": "OPEN",
+  "owner_approval": "HOLD",
+  "F0": "NOT_OPENED",
+  "model_forwards": 0,
+  "training": 0,
+  "new_gates": 0,
+  "limitations": [
+    "Author verification only; Reviewer B has not accepted successor",
+    "No independent exported-conversation comparison",
+    "No raw MPR/DRG/E2 evidence re-audit",
+    "Version label v0.2 retained inside document to restrict diff to two authorized clauses; successor identity in filename and SHA-256"
+  ]
+}

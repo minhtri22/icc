@@ -1,0 +1,20 @@
+--- NEURAL_FOUNDATIONS_CHARTER_V02_REVIEW_CANDIDATE_VI.md
++++ NEURAL_FOUNDATIONS_CHARTER_V02_TARGETED_SUCCESSOR_VI.md
+@@ -59,7 +59,7 @@
+ ### A01–A09
+ - **A01 — Causal Information:** input, state quá khứ, side information và computation hợp lệ là nguồn duy nhất trong native inference. Không dùng gold, future token, counterpart oracle hoặc TEST labels. Oracle operands chỉ dùng trong assay được phân loại rõ.
+ - **A02 — Query-defined Information Sufficiency:** sufficiency tương đối với domain, queries, context, side information, precision và error contract. Cùng observation/context mà đòi output phân biệt được thì không deterministic exact decoder chỉ dùng observation đó có thể đúng trên cả hai. Không coi tập mẫu không collision là chứng minh phổ quát.
+-- **A03 — System-level Learnability:** hệ computation tham số hóa và cơ chế hình thành và truy cập toán hạng phải học được từ objective hợp lệ theo claim. Tách expressiveness, optimization, sample/compute efficiency và generalization. Elementary operators cố định được phép; không bắt mọi operator tự có tham số. Oracle competence không chứng minh learned competence.
++- **A03 — System-level Learnability:** Hệ computation phải có khả năng hình thành năng lực thông qua learning từ objective và input hợp lệ theo claim. Formation, access, elementary computation và các vai trò chức năng khác có thể cố định hoặc được tham số hóa; không bắt buộc từng thành phần phải học riêng. Tách expressiveness, optimization, sample/compute efficiency và generalization. Elementary operators cố định được phép; không bắt mọi operator tự có tham số. Oracle competence không chứng minh learned competence.
+ - **A04 — Selectivity and Isolation:** khóa protected quantities, target transformation, domain và error tolerance khi claim yêu cầu; đo retention và cross-interference qua các bước cần thiết. Norm, stability, constraint satisfaction không bảo đảm semantic preservation. Không mặc định projector hoặc module isolation.
+ - **A05 — Future-computation Sufficiency and Composition:** tách readout khỏi continuation. Khóa legal contexts, transitions, policies, horizon và targets; kiểm tra domain invariance, thông tin policy sử dụng, error accumulation và causal/reset semantics. Local correctness không đủ; không yêu cầu arbitrary history nếu contract chỉ cần aggregate.
+ - **A06 — Cost and Falsifiability:** khóa claim, giả thiết, điều kiện bác bỏ, conventional comparator phù hợp và ledger theo claim. Tách functional competence, comparative advantage, novelty. Ngưỡng thực nghiệm không chứng nhận chân lý; conventional equivalence có thể giữ làm foundation/reference.
+@@ -190,7 +190,7 @@
+ - Tách branch/repository của hệ mới khỏi E2/E3, DRG, MPR, RLR/SILM. Không sửa frozen evidence, không copy cơ chế và gọi là novelty. Baseline E2 chỉ được dùng theo contract hợp lệ.
+ - Mỗi phase có canonical source, manifest, receipt, ledger claim–evidence và closeout. Giữ negative results, exception, seeds, failure cases và raw evidence; không overwrite bản đã khóa. Mọi thay đổi charter cần version, lý do, ảnh hưởng và Owner approval.
+ - Khi thiếu evidence, hỏi liệu source hoặc algebra đủ phân xử trước khi chạy thêm. Chỉ tạo một operation tiếp theo có mục tiêu rõ ràng; nếu không có câu hỏi phân xử thì đóng hoặc HOLD. Không biến quản trị thành vòng xác nhận vô ích.
+-- Công bố kết quả với phạm vi: theorem, empirical scope, data/compute limits, provenance và unknowns. Không dùng magic number để chứng nhận chân lý. Không mở phase tiếp khi closeout còn thiếu, trừ quyết định Owner sửa scope có truy vết.
++- Công bố kết quả với phạm vi: theorem, empirical scope, data/compute limits, provenance và unknowns. Không dùng magic number để chứng nhận chân lý. Owner có thể điều chỉnh scope, dependency, ngân sách hoặc exit criteria của phase hiện hữu bằng quyết định có truy vết. Phase tiếp theo chỉ được mở sau khi phase hiện hữu đã hoàn tất closeout theo scope được duyệt, bao gồm reaudit, consolidation và merge evidence tương ứng.
+ 
+ ### Nguồn tri thức kế thừa
+ 1. `REFLECTION_E2_UNIFIED_SIX_LAYER_COMPUTATIONAL_MODEL_V1_2_20261202.md` — SHA-256 `d3d65da6c06c9d7f0e8a5254446bd78be28553ad0f5e4db403e6dc048827128d`.

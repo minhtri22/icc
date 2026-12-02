@@ -1,0 +1,116 @@
+{
+  "scope": "ICC canonical and historical text migration",
+  "files": [
+    {
+      "path": "docs/NEURAL_FOUNDATIONS_CHARTER_V02_TARGETED_SUCCESSOR_VI.md",
+      "bytes": 35762,
+      "sha256": "f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/NEURAL_FOUNDATIONS_CHARTER_V01_VI.md",
+      "bytes": 22890,
+      "sha256": "bff38889f8356f94471f56b0c7411af44ba93e8c5d7942bd18348c6e849c2088",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/NEURAL_FOUNDATIONS_CHARTER_V02_REVIEW_CANDIDATE_VI.md",
+      "bytes": 35353,
+      "sha256": "0544fb940c01694d8e91d6a755aed20765a3c59c221be8513868059bb569fb9b",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_AUTHOR_ADJUDICATION_AND_REVIEW_HANDOFF_20261202.md",
+      "bytes": 14853,
+      "sha256": "0f4d88d2b750f6ffd3c8a0a3803deccd5aa4f21e76b622f2bc532526bff7e915",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_AR01_AR11_ORIGINAL_SCOPE_AND_REGRESSION.md",
+      "bytes": 5430,
+      "sha256": "9d675bfea82e15e4378711a8b6ba2f640419a9eecda229aed93ca844ff81d26d",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_V02_TARGETED_SUCCESSOR.diff",
+      "bytes": 4742,
+      "sha256": "682921417b4e6093fa4dec954df650899312333a932e2e1f9872e0f1afba7025",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_V02_TARGETED_SUCCESSOR_RECEIPT.json",
+      "bytes": 2963,
+      "sha256": "ed280389f1590230e360d13b03f8d70647db23d140af599a8f461a02bf04edb6",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_CHARTER_V02_R01_AUTHOR_REMEDIATION_AND_AR_REGRESSION.md",
+      "bytes": 8822,
+      "sha256": "476f8ed8c190a0baee6ec7175bddaa13c18f252b38cb1cbf13a2e8a1ec03f20c",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_CHARTER_V02_R01_REMEDIATION_RECEIPT.json",
+      "bytes": 2587,
+      "sha256": "5db4401bfa6b0c45b723149e87f2348895061bb6bb25f3bc1dd7916b450981ea",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_CHARTER_V02_R01_TARGETED.diff",
+      "bytes": 4022,
+      "sha256": "86c9193a2b3236410696d3c5d290833b31d7d929c2f90d673ebfb02f5f4d84e8",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/charter/NEURAL_FOUNDATIONS_CHARTER_V02_REVIEW_CANDIDATE_R01_VI.md",
+      "bytes": 35762,
+      "sha256": "f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_CHARTER_REVIEW_SHA256SUMS.txt",
+      "bytes": 449,
+      "sha256": "0d93fe00dcb976859626db1c242f3dd1896a7229444c91b2170762c115387e0a",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/f0.1/ICC_F0_1_CLOSEOUT_RECEIPT_20261202.json",
+      "bytes": 1223,
+      "sha256": "e92344baa2097cb587a44f833ca23d6f33b77ff09fc85926b9e12037ac434d0b",
+      "custody": "SOURCE_SIZE_MATCH"
+    },
+    {
+      "path": "archive/f0.1/F0_1_ARITHMETIC_REPLAY.json",
+      "bytes": 1104,
+      "sha256": "8ff9bce0bc8c981fb7046cdd53f248b9d6167bb2af5e9ede741c5d4a5fb9e26b",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/f0.2/F0.2_v0.2.md",
+      "bytes": 32157,
+      "sha256": "6384690e37a97255a636ebc0b7d6851562e20af49b62145babcc4e61c4073b72",
+      "custody": "SHA256_PIN_MATCH"
+    },
+    {
+      "path": "docs/F0.1.md",
+      "bytes": 29857,
+      "sha256": "e02641f41f3704f82b61d0f14e4acc44b9c8ae60a4cb42282a997149a1caa007",
+      "custody": "REMOTE_SHA256_PIN_MATCH"
+    },
+    {
+      "path": "docs/F0.2.md",
+      "bytes": 45144,
+      "sha256": "cfc7d4691adc62cbe8005b455e95bfbeabda34908900cdca84a540b31bf3c038",
+      "custody": "REMOTE_SHA256_PIN_MATCH"
+    },
+    {
+      "path": "archive/charter/ICC_HISTORICAL_AR_SCOPE_SOURCE_COMPARISON_20261202.md",
+      "bytes": 5281,
+      "sha256": "f904d3896b1f254425a208de8473578ef7876239bea9d5ef3271c9c5b419906e",
+      "custody": "REMOTE_SHA256_PIN_MATCH"
+    }
+  ],
+  "limitations": "Library binary DOCX and historical ZIP packaging retained in original Library; not migrated by text interface. Size-only records not independently hash-pinned before migration.",
+  "source": "Machine-1 MPR/docs and ChatGPT Library text source",
+  "authority": "Owner decision: GitHub becomes source of truth after verified sync; no changes to Charter or scientific results."
+}

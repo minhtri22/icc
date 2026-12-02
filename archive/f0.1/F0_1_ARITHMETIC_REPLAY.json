@@ -1,0 +1,62 @@
+{
+  "charter_sha256": "f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12",
+  "method": "same-author exact finite enumeration, independent of any neural model; not distinct reviewer",
+  "checks": {
+    "xor_relu_product_truth_rows": 4,
+    "and_threshold_truth_rows": 4,
+    "implication_order_counterexample": true,
+    "cc03_context_blind_maps": 16,
+    "cc03_max_correct": 5,
+    "cc03_total": 8,
+    "cc04_group_cardinality": 6,
+    "cc04_permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "cc04_relations_verified": true,
+    "cc05_fiber_examples_n": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "k11_n4_m3_completions": 2,
+    "k12_affine_n4_distinct_basis_signatures": 32
+  },
+  "neural_forwards": 0,
+  "optimizer_updates": 0,
+  "training_runs": 0,
+  "test_opened": false
+}
