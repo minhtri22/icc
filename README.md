@@ -1,12 +1,12 @@
 # ICC — Information–Computation–Continuation
 
-Research program, independent of Reflection E2/E3 and MPR. Owner-authorized canonical repository: https://github.com/minhtri22/icc. GitHub main becomes source of truth upon successful verified initial push; local checkout D:/WORK/RESEARCH/ICC is its working copy.
+Research program, independent of Reflection E2/E3 and MPR. Owner-authorized canonical repository: https://github.com/minhtri22/icc. GitHub main is the source of truth (initial verified commit 77a654b); local checkout D:/WORK/RESEARCH/ICC is its working copy.
 
 ## Research authority and status
 
 - [Owner-approved Charter v0.2](docs/NEURAL_FOUNDATIONS_CHARTER_V02_TARGETED_SUCCESSOR_VI.md), SHA-256 f51c29ae05801ec8ed9e5527aad215d210877686300991874fe3a6f012ad5a12. The document's historical candidate header is deliberately preserved. Owner approved exact bytes and accepted historical provenance limitation on 2026-12-02.
 - [F0.1 — Foundational Computation Contracts](docs/F0.1.md): CLOSED SCOPED; K01–K18.
-- [F0.2 — Information Foundations](docs/F0.2.md): OPEN; F0.2a–c complete scoped; F0.2d next; IF01–IF30.
+- [F0.2 — Information Foundations](docs/F0.2.md): OPEN; F0.2a–d complete scoped; F0.2e next; IF01–IF40.
 - [Migration manifest](archive/MIGRATION_MANIFEST.json): original source identities, hashes and custody limits.
 - Historical Charter review and F0.1/F0.2 evidence in archive/. Historical binary DOCX/ZIP packages remain in the original Library, not falsely certified as migrated.
 
