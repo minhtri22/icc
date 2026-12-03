@@ -1,11 +1,11 @@
 # ICC — Tổng hợp khoa học và chuyển giao tri thức liên dự án (C-KTR)
 
-**Phiên bản:** v0.1 — 03.12.2026  
-**Operation:** `ICC_C_KTR_SCIENTIFIC_SYNTHESIS_AND_KNOWLEDGE_REGISTER`  
+**Phiên bản:** v0.1r1 — 03.12.2026 — hiệu đính cuối RC01–RC08  
+**Operation:** `ICC_C_KTR_SCIENTIFIC_CLOSEOUT`  
 **Vai trò:** Author  
-**Phán quyết cấp Author:** `AUTHOR_SYNTHESIS_COMPLETE_SCOPED_DISTINCT_ACCEPTANCE_PENDING`  
+**Phán quyết kế thừa:** Reviewer B `PASS SCOPED` trên v0.1; v0.1r1 tiếp thu RC01–RC08, chờ chủ nhiệm chấp nhận publication và closeout.  
 **Canonical ICC tham chiếu:** `ee0e7000571dd8f9e2ea13533b140adc7064ad45`  
-**Trạng thái quyền hạn:** F0.5 CLOSED PASS SCOPED; F0 OPEN; F0.6/F0.7/F1 UNOPENED; TEST LOCKED. Không công bố successor của ICC, không thực thi nghiên cứu mới.
+**Trạng thái quyền hạn:** F0.5 CLOSED PASS SCOPED; F0 OPEN; F0.6/F0.7/F1 UNOPENED; TEST LOCKED. Không thay đổi canonical F0.1–F0.5; candidate C-KTR chờ chủ nhiệm phê duyệt publication; không thực thi nghiên cứu mới.
 
 ## 0. Tóm tắt điều hành
 
@@ -32,6 +32,8 @@ Mười hai KT là các mục bổ sung phương pháp và bằng chứng tham c
 | E-DESIGN | Đặc tả, toán học cấp Author hoặc precode đã review; không chứng minh thực nghiệm. |
 | E-QA | Kiểm thử runner, parity, replay, custody; không chứng minh năng lực chức năng. |
 | E-OPEN | Chưa có bằng chứng đủ hoặc nguồn chưa xác minh; chỉ cho phép đề xuất câu hỏi. |
+
+`EVIDENCE_BOUNDARY` là nhãn trạng thái canonical của ICC chỉ giới hạn phép suy luận; không phải evidence tier bổ sung.
 
 ### 1.2. Định danh workspace và cách truy vết
 
@@ -126,7 +128,7 @@ Từng mục dưới đây là disposition cấp Author; các ID ICC chỉ là l
 
 ### KT04 — Identity, slot và value là nghĩa vụ riêng (C/M)
 
-**Mệnh đề:** kiểm đúng lựa chọn và đúng nội dung độc lập, kể cả admission và global output nếu có. **T3**, E-EMP/E-FROZEN (VB theo R0), E-MATH/EVIDENCE_BOUNDARY (ICC).
+**Mệnh đề:** đánh giá riêng từng nghĩa vụ đúng lựa chọn và đúng nội dung, kể cả admission và global output nếu có; không hàm ý độc lập thống kê hoặc nhân quả. **T3**, E-EMP/E-FROZEN (VB theo R0), E-MATH (ICC), với nhãn trạng thái canonical EVIDENCE_BOUNDARY khi thích hợp.
 
 **Nguồn:** VB `VEC2BIT_QUERY_CONDITIONED_BINDING_RESULTS_20261202/RESULT.json` (`ca681ebdee7b`); `VEC2BIT_DECOUPLED_KEY_QUERY_MATCHING_RESULTS_20261202/RESULT.json` (`6de7f72fef34`); `VEC2BIT_FROZEN_ASSOCIATIVE_BINDING_GENERALIZATION_RESULTS_20261202/RESULT.json` (`9c9ff6a3dd4e`); `VEC2BIT_FROZEN_IDENTITY_ALIGNMENT_CAUSAL_LOCALIZATION_PRECODE_V02/AMENDMENT_A01_20261202/SIM1_SIM4_CONSOLIDATED_CLOSEOUT.md` (`dae31287c614`); ICC K04, IF05, IF18, CM11–14, CM16–17, DC14–15. **Giả thiết:** có định nghĩa query/role/slot/value hợp lệ; oracle slot và oracle value là những endpoint rõ ràng, không đưa gold vào native. **Chuyển giao:** bảng lỗi theo strata và joint; chỉ dùng slot nếu candidate có nghĩa vụ đó. **Không chuyển:** không chọn kiến trúc decoupled hay kết luận VB đã generalize. **Phân xử:** đổi query/role cùng history; nếu slot đúng mà value sai, chưa đủ cơ sở quy lỗi vào identity; oracle endpoint giúp định vị chứ không bảo đảm nguyên nhân duy nhất.
 
@@ -134,7 +136,7 @@ Từng mục dưới đây là disposition cấp Author; các ID ICC chỉ là l
 
 **Mệnh đề:** với cùng scores và tập ứng viên chứa đối thủ j, m_global≤m_pair. **T1** cho quan hệ toán học; **T3** cho phương pháp đo. E-MATH (lập luận §3), E-EMP (SF theo R0), E-FROZEN (TH theo R0).
 
-**Nguồn:** SF `MIXER_ARCH_R2_SCIENTIFIC_CLOSEOUT_20261203_V01/SCIENTIFIC_CLOSEOUT.md` (`75b91965b090`); TH native raw reaudit nêu ở KT03; ICC IF38, IF47, V08, DC45, DC49. **Giả thiết:** cùng mẫu, target, score/tie rule và legal candidate set; unique target khi dùng strict margin. **Chuyển giao:** pair margin, global margin, outside-pair error và joint criteria. **Không chuyển:** tỷ lệ SF thành dự báo ICC; nếu bài toán không có ranking thì dùng joint semantic predicate tương ứng. **Phân xử:** positive pair margin với nonpositive global margin bác claim global correctness trong mẫu ấy, không bác khả năng tương tác cục bộ.
+**Nguồn:** SF `MIXER_ARCH_R2_SCIENTIFIC_CLOSEOUT_20261203_V01/SCIENTIFIC_CLOSEOUT.md` (`75b91965b090`); TH native raw reaudit nêu ở KT03; ICC IF38, IF47, V08, DC45, DC49. **Giả thiết:** cùng mẫu, target, score/tie rule và legal candidate set; unique target khi dùng strict margin. **Chuyển giao:** pair margin, global margin, outside-pair error và joint criteria. **Không chuyển:** tỷ lệ SF thành dự báo ICC; nếu bài toán không có ranking thì dùng joint semantic predicate tương ứng. **Phân xử:** positive pair margin với global margin âm loại target khỏi Top-1; global margin bằng 0 loại unique Top-1 theo strict margin, còn kết quả Top-1 nếu có tie-breaking phụ thuộc quy tắc phá hòa đã khóa. Các trường hợp này không bác khả năng tương tác cục bộ.
 
 ### KT06 — Tương tác quan sát được không quy kết đóng góp tăng thêm (C/M)
 
@@ -168,9 +170,9 @@ Từng mục dưới đây là disposition cấp Author; các ID ICC chỉ là l
 
 ### KT11 — Tổng quát hóa theo identity, value, role và composition (C/M)
 
-**Mệnh đề:** mỗi trục novelty phải có split và atomic coverage tương ứng; chỉ report aggregate sẽ che failure của strata. **T3**, E-EMP/E-FROZEN (VB), E-MATH/E-DESIGN (ICC).
+**Mệnh đề:** mỗi trục novelty cần split phù hợp claim; atomic coverage áp dụng cho các thành phần mà claim tái tổ hợp giả định đã được tiếp xúc. Identity/value chủ ý giữ mới cần target semantics xác định được và quyền tiếp xúc khai báo; chỉ report aggregate có thể che failure của strata. **T3**, E-EMP/E-FROZEN (VB), E-MATH/E-DESIGN (ICC).
 
-**Nguồn:** VB frozen associative generalization và SIM consolidated closeout như KT04; ICC K04, K14–15, LG03–06, V01–04/V08, CM16–17, LF14, LF31–39. **Giả thiết:** semantic equivalence, input law, support, allowed exposure và train/dev/test được khóa; novel identity/value có target semantics xác định được. **Chuyển giao:** G1 input holdout và G2–G4 combination/role/depth/size nếu claim đòi; thêm novel key/value/minority strata khi phù hợp. **Không chuyển:** không yêu cầu mọi CC có tất cả strata, không gọi unseen string tự động là systematic novelty. **Phân xử:** giữ marginals và joint trên cùng records; nếu thiếu exposure cần thiết, không quy failure cho capacity.
+**Nguồn:** VB frozen associative generalization và SIM consolidated closeout như KT04; ICC K04, K14–15, LG03–06, V01–04/V08, CM16–17, LF14, LF31–39. **Giả thiết:** semantic equivalence, input law, support, allowed exposure và train/dev/test được khóa; novel identity/value có target semantics xác định được. **Chuyển giao:** G1 input holdout khi contract có holdout có ý nghĩa, G2–G4 combination/role/depth/size nếu claim đòi; thêm novel key/value/minority strata khi phù hợp. **Không chuyển:** không yêu cầu mọi CC có tất cả strata, không gọi unseen string tự động là systematic novelty. **Phân xử:** giữ marginals và joint trên cùng records; nếu thiếu exposure cần thiết, không quy failure cho capacity.
 
 ### KT12 — Oracle, verifier, probe và native không thay thế nhau (C/M)
 
@@ -184,7 +186,7 @@ Từng mục dưới đây là disposition cấp Author; các ID ICC chỉ là l
 
 | Phân hoạch register | Số mục | Củng cố / bổ sung / khoảng trống |
 |---|---:|---|
-| K01–K10 | 10 | KT04–06, KT10: role, context, final-output shortcuts, oracle state sufficiency; CC không là primitive. |
+| K01–K10 | 10 | KT04, KT10: role, context, final-output shortcuts, oracle state sufficiency; KT05–KT06 liên hệ phương pháp ở nhóm này, không phải nguồn hỗ trợ trực tiếp. IF38 hỗ trợ joint scoring và CM08 hỗ trợ giới hạn quy kết tương tác. CC không là primitive. |
 | K11–K18 | 8 | KT02, KT08, KT11–12: finite identifiability, expressiveness vs learning, G1–G4; thêm label control và endpoint map. |
 | IF01–IF10 | 10 | KT01, KT04: legal observations, timing, restricted accessibility, minimality; bổ sung diagnostic norm/near-collision. |
 | IF11–IF20 | 10 | KT01–03, KT09, KT12: derived result vs source information, probe/native, representation/feature changes. |
@@ -221,7 +223,7 @@ Từng mục dưới đây là disposition cấp Author; các ID ICC chỉ là l
 
 ### U-KT03 — Incremental interaction tạo năng lực hữu ích
 
-**Câu hỏi:** một phép tương tác mới bổ sung chức năng/learning/cost advantage nào mà whole-module comparator chưa có? **Kế thừa:** CM07–08, CM38–43, CM46–47, LF25/LF29, DC16–20; H-R, U1/U2/U4. **Giả thuyết T4:** structured interaction phù hợp với task family có lợi ích đo được so với dense/product/MLP hoặc đối chứng conventional đủ năng lực. **Phân xử:** xem function class toàn module trước, định nghĩa interaction contrast, match/mismatch structure, parity/sham và off-target checks; giữ cùng inputs, precision, exposure và quality. Báo global/joint competence, không chỉ Jacobian hoặc pairwise effect. **Falsifier:** không có incremental utility trên claim chính, hoặc ordinary comparator đã đạt tương đương và không có resource benefit đã chứng nhận. **Không suy:** local cross derivative là đủ cho learned binding; hạng thấp tự động rẻ hoặc dễ học.
+**Câu hỏi:** một phép tương tác mới bổ sung chức năng/learning/cost advantage nào mà whole-module comparator chưa có? **Kế thừa:** CM07–08, CM38–43, CM46–47, LF25/LF29, DC16–20; H-R, U1/U2/U4. **Giả thuyết T4:** structured interaction phù hợp với task family có lợi ích đo được so với dense/product/MLP hoặc đối chứng conventional đủ năng lực. **Phân xử:** xem function class toàn module trước, định nghĩa interaction contrast, match/mismatch structure, parity/sham và off-target checks; giữ cùng inputs, precision, exposure và quality. Báo global/joint competence, không chỉ Jacobian hoặc pairwise effect. **Falsifier:** không có incremental utility trên claim chính trong phép so sánh có khả năng phát hiện lợi ích đã định, hoặc ordinary comparator đạt tương đương và phép phân xử đủ khả năng loại lợi thế theo ngưỡng đã khóa. Nếu bằng chứng tài nguyên chưa đủ để phân xử resource benefit, giữ unresolved, không bác claim chỉ vì chưa có chứng nhận. **Không suy:** local cross derivative là đủ cho learned binding; hạng thấp tự động rẻ hoặc dễ học.
 
 ### U-KT04 — Reusable, compositional và protected continuation
 
@@ -254,11 +256,11 @@ Bốn U-KT là các phiên bản tập trung của U1–U6 canonical, không xó
 |---|---|---|
 | CC01 elementary | Conventional sanity control cho acquisition/optimization cơ bản; thiết lập đúng observation và score. | Full Boolean domain không có unseen input; không bắt buộc binding. |
 | CC02 relational | Ordered operands, implication role swap, XOR; phân biệt relational computation và role confusion. | Không chứng nhận variable binding tổng quát từ truth table. |
-| CC03 context-conditioned | Ứng viên tự nhiên cho query/role/operator-dependent access; context-blind bound 5/8 trong CC03 gốc. | Mở rộng role/key/value là biến thể cần đặc tả; không áp 5/8 cho mọi phân bố. |
+| CC03 context-conditioned | Context hợp lệ đến cùng input; ứng viên tự nhiên cho query/role/operator-dependent access; context-blind bound 5/8 trong CC03 gốc. | Mở rộng role/key/value là biến thể cần đặc tả; không áp 5/8 cho mọi phân bố. |
 | CC04 compositional | Kiểm tái tổ hợp và trace khi claim đòi, có semantic-equivalent shortcut controls. | P,N trên Z₃ chỉ 6 transforms; depth không chứng minh reasoning depth; final-only shortcut hợp lệ nếu contract chỉ final. |
-| CC05 continuation | A parity và B delayed indexed retrieval làm rõ khác nhau về information/payload; kiểm legal query timing, retention/future access. | Không thêm yêu cầu memory architecture; n-bit exact payload có điều kiện, không phải physical memory bound. |
+| CC05 continuation | A parity và B delayed indexed retrieval làm rõ khác nhau về information/payload; trong CC05-B query đến sau encoding và source không còn được truy cập. | Không thêm yêu cầu memory architecture; n-bit payload thuộc CC05-B exact, deterministic, fixed-width dưới giả thiết canonical, không phải physical memory bound. |
 
-**Đề nghị ưu tiên có điều kiện:** một assay binding có truy vấn điều kiện theo CC03/CC05-B (có thể dùng CC02 role contrasts, CC01 sanity control, CC04 chỉ nếu claim composition). Lý do là có thể phân xử nhiều nghĩa vụ với workload gọn. Nhưng phải chọn **một claim chính** trước; không gộp toàn bộ năm CC thành benchmark lớn hay coi binding là đích ICC duy nhất. Nếu claim trọng tâm khác, chọn assay khác theo Charter. Chưa khóa domain, labels, candidate, size, dtype, threshold, budget hay split.
+**Đề nghị ưu tiên có điều kiện:** một assay binding có truy vấn điều kiện theo CC03 hoặc CC05-B (có thể dùng CC02 role contrasts, CC01 sanity control, CC04 chỉ nếu claim composition). Nếu kết hợp context cùng input của CC03 và query muộn sau encoding của CC05-B, cần xác lập lại legal observation, oracle và bounds cho contract kết hợp. Lý do là có thể phân xử nhiều nghĩa vụ với workload gọn. Nhưng phải chọn **một claim chính** trước; không gộp toàn bộ năm CC thành benchmark lớn hay coi binding là đích ICC duy nhất. Nếu claim trọng tâm khác, chọn assay khác theo Charter. Chưa khóa domain, labels, candidate, size, dtype, threshold, budget hay split.
 
 ### 8.2. Bản thiết kế precode tương lai (chỉ đề xuất nội dung)
 
@@ -266,7 +268,7 @@ Bốn U-KT là các phiên bản tập trung của U1–U6 canonical, không xó
 2. Contract: source, legal context/query arrival, roles, observation rights, source reaccess, outputs, terminal/reset/horizon, tie/tolerance; xác định oracle label và verifier độc lập. Nếu slot không phải một phần contract/candidate, không tạo metric slot giả.
 3. Capacity/access: collision floor nếu xác định được; restricted class với norm/precision/work, oracle reference và witness nếu phù hợp. Phân biệt lower/upper bound và numerical uncertainty.
 4. Arms tối thiểu có khả năng phân xử: ordinary conventional reference; learned comparator cùng trainable scope/exposure nếu claim học; native candidate (chưa chọn); diagnostic oracle/probe/counterfactual với explicit information injection; sham/parity chỉ khi có causal intervention. Không tự cấp gold hoặc future query cho native.
-5. Split: TRAIN/DEV/TEST theo V01–V08; G1 input holdout, G2/G3/G4 theo claim, semantic overlap audit, near-miss và role swaps; nếu dùng novel key/value/minority strata thì đăng ký trước; TEST vẫn sealed. FIT/EVAL của map diagnostic phải độc lập theo claim.
+5. Split: TRAIN/DEV/TEST theo V01–V08; G1 input holdout chỉ khi contract có holdout có ý nghĩa (CC01 toàn miền vẫn là sanity control hợp lệ), G2/G3/G4 theo claim, semantic overlap audit, near-miss và role swaps; nếu dùng novel key/value/minority strata thì đăng ký trước; TEST vẫn sealed. FIT/EVAL của map diagnostic phải độc lập theo claim.
 6. Metrics: primary endpoint theo contract; secondary admission/slot/value nếu tồn tại, pair/global margin khi có ranking, joint target/protected/continuation predicates nếu relevant. Báo theo strata và seed, denominator, invalid/exception records; không nhân marginal, không thay primary metric khi thấy số liệu.
 7. Costs: ledger DC01–02/DC31; formation, search/read, transform, state/precision, reuse/adaptation/retention; work/span/traffic/live set và physical measurements là các biến khác nhau. Chỉ đo physical khi claim cần; kiểm máy đủ cho envelope thực thi và giữ CPU-first nếu phù hợp, không biến hạ tầng thành câu hỏi khoa học.
 8. Falsifier và verdict: failure của technical parity/verifier dẫn đến evidence-inadmissible; failure của valid scientific assay chỉ bác claim theo scope; nếu oracle lower/upper gap chưa phân xử thì ghi unresolved. Không yêu cầu mở thêm gate ngoài F0.6.
@@ -292,14 +294,35 @@ Bốn U-KT là các phiên bản tập trung của U1–U6 canonical, không xó
 | U-KT01–U-KT04 | 4/4 ANALYZED | Câu hỏi mở; không claim đã giải. |
 | Nguyên tắc thiết kế/phân xử | 12/12 PROPOSED | Không thêm architecture, governance hay scientific gate. |
 | F0.6 input mapping | COMPLETE PROPOSED | CC01–CC05, LG/V, H0/H-R/H-S/H-P/H-E; chưa khóa assay. |
-| Scientific consolidation cấp Author | COMPLETE SCOPED | Distinct acceptance chưa thực hiện; không tự cấp quyền canonical publication. |
+| Scientific consolidation cấp Author | COMPLETE SCOPED | Reviewer B đã chấp nhận v0.1 PASS SCOPED theo handover của chủ nhiệm; chỉ tiếp thu RC01–RC08. |
+| Final publication/closeout | OWNER ACCEPTANCE PENDING | Candidate v0.1r1 chưa thay đổi canonical main. |
 
-**Giới hạn và quyết định của Author:** dùng Markdown tiếng Việt làm một tài liệu hợp nhất để thuận lợi lưu repository; đây là bản file tải về, chưa ghi vào Machine-1 hay GitHub. Tách KT register khỏi 215 mục canonical, dùng evidence tiers và T1–T5 như công cụ phân xử văn bản, không phải cơ chế hạ tầng mới. Chỉ đề xuất ưu tiên query-conditioned binding, không chọn claim/candidate. Số liệu TH/VB/SF/CG là theo báo cáo R0; historical custody TH, missing VB v0.1/CL4, missing CGFA-1 receipt/empirical result và SF F0.3 Author status là giới hạn còn giữ. Không có blocker đối với việc hoàn thành tài liệu cấp Author, nhưng các giới hạn này cấm nâng evidence tier ngoài phạm vi. Không cần tái chạy nghiên cứu hoặc kiểm toán hạ tầng rộng để chuyển giao phương pháp.
+**Giới hạn và quyết định của Author:** dùng Markdown tiếng Việt làm một tài liệu hợp nhất để thuận lợi lưu repository; bản v0.1 được bảo toàn trên Machine-1 và Git history; v0.1r1 là candidate công bố riêng. Tách KT register khỏi 215 mục canonical, dùng evidence tiers và T1–T5 như công cụ phân xử văn bản, không phải cơ chế hạ tầng mới. Chỉ đề xuất ưu tiên query-conditioned binding, không chọn claim/candidate. Số liệu TH/VB/SF/CG là theo báo cáo R0; historical custody TH, missing VB v0.1/CL4, missing CGFA-1 receipt/empirical result và SF F0.3 Author status là giới hạn còn giữ. Không có blocker đối với việc hoàn thành tài liệu cấp Author, nhưng các giới hạn này cấm nâng evidence tier ngoài phạm vi. Không cần tái chạy nghiên cứu hoặc kiểm toán hạ tầng rộng để chuyển giao phương pháp.
 
 **Budgets thực thi nghiên cứu mới trong lượt tổng hợp:** model forward 0, optimizer update 0, training 0, benchmark 0, TEST 0. Không thay đổi canonical ICC hoặc workspace nguồn. F0.5 giữ CLOSED PASS SCOPED; F0 vẫn OPEN; F0.6/F0.7/F1 UNOPENED; TEST LOCKED.
 
-**Phán quyết:** `ICC_C_KTR_AUTHOR_SCIENTIFIC_SYNTHESIS_COMPLETE_SCOPED` — `KT01_KT12_PROPOSED` — `F0_6_INPUT_PROPOSED_NOT_AUTHORIZED`.
+## 10. Biên nhận nghiệm thu và hiệu đính cuối
 
-**Bước duy nhất đề xuất:** `ICC_C_KTR_FOCUSED_DISTINCT_SCIENTIFIC_ACCEPTANCE` — Reviewer B kiểm tra KT01–KT12 về source trace, giả thiết, evidence tier, transfer boundaries; đối chiếu 215 ID theo nhóm, U-KT và các đề xuất F0.6. Chỉ giới hạn tài liệu hợp nhất; không mở lại F0.5, không yêu cầu đọc lại toàn bộ năm dự án hay chạy mới. Sau verdict distinct, chủ nhiệm quyết định lưu canonical register và closeout C-KTR; F0.6 cần ủy quyền riêng.
+Nguồn biên nhận: **ICC — C-KTR Independent Scientific Acceptance Handover**, do chủ nhiệm cung cấp từ phiên Work, operation `ICC_C_KTR_FOCUSED_DISTINCT_SCIENTIFIC_ACCEPTANCE`, Reviewer B `PASS SCOPED`. Đây là thông tin nghiệm thu được chuyển giao, không phải một biên nhận độc lập mới do Author tái tạo hay tái kiểm toán raw evidence nguồn.
+
+- Exact v0.1: `ICC_C_KTR_SCIENTIFIC_SYNTHESIS_AND_KNOWLEDGE_REGISTER_V01_VI.md`, 49.704 bytes, 305 dòng, SHA-256 `28ea3e59436ec7941b6eb929158a990084c058a03abc947ddc935be748114154`; hai phép tính độc lập khớp theo báo cáo Reviewer B, chưa có digest phát hành độc lập riêng. Bản gốc được lưu tại commit `302bb35a9801b97e6eaea8464f69642d6f6e55a2` (Git blob `ad55950c35a7b9c6fa72efcee28653bd244881cd`). Canonical tham chiếu `ee0e7000571dd8f9e2ea13533b140adc7064ad45`.
+- Verdict kế thừa: KT01–KT12 12/12 scoped; inventory 215/215 đủ và không trùng; canonical Git blobs 6/6 theo Reviewer B; U-KT01–04 4/4 ở cấp câu hỏi mở; P01–P12 12/12 ở cấp nguyên tắc thiết kế; CC01–CC05 và H0/H-R/H-S/H-P/H-E phù hợp; đủ điều kiện thảo luận precode khi có quyền riêng; không blocker khoa học trong phạm vi.
+
+| Hiệu đính | Vị trí và phạm vi tiếp thu |
+|---|---|
+| RC01 | KT04: đánh giá riêng từng nghĩa vụ, không hàm ý statistical/causal independence. |
+| RC02 | KT05: strict global margin và tie-breaking. |
+| RC03 | KT11: atomic coverage theo thành phần đã tiếp xúc và novel identity/value có semantics, exposure hợp lệ. |
+| RC04 | §1.1, KT04: EVIDENCE_BOUNDARY là nhãn canonical, không phải tier. |
+| RC05 | §5: liên hệ phương pháp của K01–K10 với KT05–06; IF38/CM08 hỗ trợ trực tiếp. |
+| RC06 | U-KT03: chỉ bác lợi thế khi phép so sánh đủ khả năng phân xử; tài nguyên chưa đủ thì unresolved. |
+| RC07 | §8.1: CC03 context cùng input khác CC05-B query sau encoding, source unavailable; contract kết hợp phải có oracle/bounds riêng. |
+| RC08 | KT11, §8.2: G1 khi holdout có ý nghĩa; CC01 toàn miền vẫn là sanity control. |
+
+Bảo lưu: không nâng các kết quả nguồn theo R0 thành bằng chứng đã được Reviewer B tái kiểm toán độc lập; không biến 12 KT thành định lý mới; giữ 215 canonical IDs; không suy learned competence từ oracle/probe/feasibility/QA; không tuyên bố physical superiority hoặc novelty; 5/8 chỉ thuộc CC03 gốc; n-bit chỉ thuộc CC05-B exact deterministic fixed-width dưới các giả thiết canonical; không khóa binding thành mục tiêu duy nhất.
+
+**Phán quyết Author:** `ICC_C_KTR_DISTINCT_ACCEPTANCE_PASS_SCOPED_INHERITED` — `RC01_RC08_CLARIFICATIONS_APPLIED` — `OWNER_PUBLICATION_ACCEPTANCE_PENDING` — `F0_6_INPUT_PROPOSED_NOT_AUTHORIZED`.
+
+**Bước duy nhất đề xuất:** chủ nhiệm chấp nhận publication của exact candidate v0.1r1 và chính thức đóng C-KTR. Không yêu cầu vòng nghiên cứu phụ. F0.6 cần ủy quyền riêng.
 
 **Remember — Route — Compose — Learn — Think.**
