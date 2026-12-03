@@ -8,10 +8,11 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 - [F0.1 — Foundational Computation Contracts](docs/F0.1.md): CLOSED SCOPED; K01–K18.
 - [F0.2 — Information Foundations](docs/F0.2.md): CLOSED SCOPED (v1.0, author foundational consolidation); IF01–IF50 preserved; F0 remains OPEN.
 - [F0.3 — Computational Mechanisms](docs/F0.3.md): CLOSED SCOPED (v1.0-vi, Vietnamese translation of immutable English v1.0 at 509726e42aa6d01ee91deb7bf3ba3a29dd6c2063; no scientific changes); CM01–CM47 preserved; conventional oracle capability does not establish learned competence; F0 remains OPEN; no primitive selected.
-- [F0.4 — Learning & Composition Feasibility](docs/F0.4.md): CLOSED SCOPED (v1.0, author-level foundational consolidation); LF01–LF50 preserved; LG02–LG06 NOT_TESTED; F0 remains OPEN; F0.5 awaits owner authorization; no primitive selected.
+- [F0.4 — Learning & Composition Feasibility](docs/F0.4.md): CLOSED SCOPED (v1.0, author-level foundational consolidation); LF01–LF50 preserved; LG02–LG06 NOT_TESTED; F0 remains OPEN; F0.5 opened by owner authorization; no primitive selected.
+- [F0.5 — Dataflow, Cost & Scaling](docs/F0.5.md): OPEN (v0.1); F0.5a complete scoped; DC01–DC10; F0.5b next; physical advantage and learned competence untested; F0.6/F0.7/F1 unopened.
 - [Migration manifest](archive/MIGRATION_MANIFEST.json): original source identities, hashes and custody limits.
 - Historical Charter review and F0.1/F0.2 evidence in archive/. Historical binary DOCX/ZIP packages remain in the original Library, not falsely certified as migrated.
 
 ## Working rules
 
-Read GitHub main and verify parent before research changes. Update docs/F0.n.md immediately after each research part, retain proofs, counterexamples, negative knowledge, evidence boundaries, version/changelog. Commit and push with exact readback; no overwrite of approved Charter. No phase advancement before phase closeout. No model implementation, memory architecture selection, training or TEST authorization in F0.4. No further ICC writes into MPR/docs; legacy copies are historical until safely retired.
+Read GitHub main and verify parent before research changes. Update docs/F0.n.md immediately after each research part, retain proofs, counterexamples, negative knowledge, evidence boundaries, version/changelog. Commit and push with exact readback; no overwrite of approved Charter. No phase advancement before phase closeout. No model implementation, memory architecture selection, training or TEST authorization in F0.4/F0.5; F0.5 is theoretical, no hardware benchmark. No further ICC writes into MPR/docs; legacy copies are historical until safely retired.
