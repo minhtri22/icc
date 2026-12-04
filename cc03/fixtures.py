@@ -230,7 +230,7 @@ def rows_and_scores():
     broken = verifier.score_panel(keys, [(keys[0], pack("<2d", float("nan"), 1.0), "0" * 64),
                                          ("x",), *predictions[2:]])
     assert broken["rows"][0]["reasons"] == ["NONFINITE_LOGITS", "INPUT_DIGEST_MISMATCH"]
-    assert broken["rows"][1]["reasons"] == ["MALFORMED_ROW"] and broken["scores"] is None
+    assert broken["rows"][1]["reasons"] == ["MALFORMED_ROW_OR_KEY"] and broken["scores"] is None
     expect_fault(ValueError, verifier.score_row, keys[0], pack("<2d", float("nan"), 1.0), digest)
     expect_fault(ValueError, verifier.score_row, keys[0], predictions[0][1], "0" * 64)
     available = set(keys)
@@ -258,20 +258,24 @@ def seals(root):
     evidence.publish(corrupted, member, seal, 4096)
     (corrupted / "dummy.bin").write_bytes(bytes.fromhex("00ff1180"))
     expect_fault(ValueError, evidence.readback, corrupted, seal, 4096)
-    # Kiểm tra hợp đồng metadata với một tài liệu giữ chỗ, không tạo roster 96 dòng.
+    # Seed 17 chỉ là trường metadata giả lập hợp lệ với schema, không tạo seed tensor/roster.
     bindings = dict.fromkeys(evidence.PREDICTION_BINDINGS, "a" * 64)
-    bindings.update(seed=1009, update=0, partition="TRAIN", evaluator="synthetic")
+    bindings.update(seed=17, update=0, partition="TRAIN", evaluator="synthetic")
     metadata = evidence.record("prediction", **bindings, rows="b" * 64,
                                count=96, dtype="<f8", shape=[96, 2])
     assert evidence.prediction_header(metadata, bindings)["shape"] == [96, 2]
+    # Đối chứng âm: không nới lỏng tập seed khoa học cho metadata giả lập.
+    invalid_seed = {**bindings, "seed": 1009}
+    expect_fault(ValueError, lambda: evidence.record(
+        "prediction", **invalid_seed, rows="b" * 64, count=96, dtype="<f8", shape=[96, 2]))
     wrong_source = {**bindings, "source": "c" * 64}
     expect_fault(ValueError, evidence.prediction_header, metadata, wrong_source)
     ledger, scores = verifier.verify_prediction(path, seal, 4096, (), bindings, "synthetic")
     record = json.loads(ledger)
     assert scores is None and record["denominators"] is None and record["status"] == "INVALID"
     assert record["prediction_seal"] == evidence.sha(seal)
-    assert record["faults"][0]["scope"] == {"seed": 1009, "update": 0, "partition": "TRAIN"}
-    claim = adjudication.panel_from_ledger(ledger, 1009, 0, "TRAIN")
+    assert record["faults"][0]["scope"] == {"seed": 17, "update": 0, "partition": "TRAIN"}
+    claim = adjudication.panel_from_ledger(ledger, 17, 0, "TRAIN")
     assert claim.state == adjudication.INVALID and claim.evidence[0] == evidence.sha(ledger)
     return seal
 
