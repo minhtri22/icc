@@ -1,0 +1,172 @@
+{
+  "schema": "icc-cc03/pr03-synthetic-fixture-manifest/1",
+  "operation": "ICC_F1_CC03_REFERENCE_MINIMAL_IMPLEMENTATION_AND_TECHNICAL_QUALIFICATION",
+  "disposition": "PROPOSED_OWNER_APPROVAL_REQUIRED; ZERO_CASES_EXECUTED",
+  "authorization_binding": "Before dispatch, the independent supervisor requires a genuine separate Owner grant tied to the published candidate commit, exact raw manifest SHA-256, this complete budget and the named cases. It records grant and observable enforcement receipts. This proposal, local files and repository access convey no grant.",
+  "predecessor": "30c9cbf6806add7c2e730921a76f0fa2fdfbaa73",
+  "authority": {
+    "receipt_sha256": "3a7c3f070a8a22aff52175895b7b7f06ca0895ec7229ae08cc4397632ffd7b01",
+    "precode": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+    "precode_sha256": "e78dde9a428882f0262f1fb4fcc2dec454976d27fb9bd8cf8de2bcce1dc1a844",
+    "pr02": "a79b370b6f9740a6a9b3f3cb1d1a345d98f3b2fd",
+    "pr02_sha256": "18becabdfbfb5622642a4e1648d82fd35d7f2849e1768e7491a6074db4174033"
+  },
+  "source_and_config": {
+    "cc03/adjudication.py": {
+      "bytes": 3646,
+      "sha256": "a91d32d936b00aa91eb346d5f68ef9ba011e5a614b36d9072997a47747d7edc3"
+    },
+    "cc03/control.py": {
+      "bytes": 11119,
+      "sha256": "935e4a3098dfb9ed096169436853327bc8328fb23ffa6b5837d3b236784a294d"
+    },
+    "cc03/custodian.py": {
+      "bytes": 2131,
+      "sha256": "5b8ff8332303a9cef17cee90344c419e28bd84e945796124b05e16320c10d280"
+    },
+    "cc03/evidence.py": {
+      "bytes": 6223,
+      "sha256": "f2ebeab2b5ac503facaaeb65a38197e3f6c3dfd1116d0e2c1f94a29ee30ea7f4"
+    },
+    "cc03/fixtures.py": {
+      "bytes": 12353,
+      "sha256": "4db369601bdbf8edddaeaef652f441322da263deaeaf85610622fb1719f16df0"
+    },
+    "cc03/forward.py": {
+      "bytes": 1179,
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    "cc03/reference.py": {
+      "bytes": 5422,
+      "sha256": "3fb18a892118a5ff28bf5287dce0769a169ed1ed1713d3d5e1bdfe38d29e6ed2"
+    },
+    "cc03/verifier.py": {
+      "bytes": 7154,
+      "sha256": "69a2e592a2a69ba4e5e294131d1cde5e61b02b80397016c60a302c1588e71eb9"
+    },
+    "docs/ICC_F1_PR03_CC03_TECHNICAL_BINDING_V01.md": {
+      "bytes": 14941,
+      "sha256": "d1e34ec8d3c65f4579c89f3e03e65d00788ba65a75f95f16fbbe258e526faa5b"
+    }
+  },
+  "runtime": {
+    "stdlib_python_sources": {
+      "files": 1807,
+      "sha256": "10710d61fec4d7879e21689ed5f70c81b2cc85219829e9874ab8b5a7a8484524"
+    },
+    "python_dynamic_modules": {
+      "files": 38,
+      "sha256": "35a1080470e7484c64881fbde96a3fe8e258c43dedbc596fa62acada322fa193"
+    },
+    "python_files": {
+      "python.exe": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+      "python312.dll": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+      "vcruntime140.dll": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4",
+      "vcruntime140_1.dll": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8",
+      "DLLs/_decimal.pyd": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d",
+      "DLLs/_hashlib.pyd": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba",
+      "DLLs/libcrypto-3.dll": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+    },
+    "windows_files": {
+      "ucrtbase.dll": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+    },
+    "platform": "Microsoft Windows AMD64 10.0.26300.9974",
+    "cpu_signature": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+    "python_build": "CPython 3.12.10 tags/v3.12.10:0cc8128 MSC v.1943 AMD64",
+    "fp": "binary64 RNE; FTZ=DAZ=0; distinct scalar operations; one numerical thread",
+    "python_cache": "empty private pycache_prefix and -B",
+    "environment": "isolated -I -S; supervisor provisions minimal environment and read-only source/runtime closure",
+    "status": "STATIC_LOCAL_CANDIDATE; process FP flags, loaded path parity and independent qualification pending"
+  },
+  "driver": {
+    "argv": [
+      "-I",
+      "-S",
+      "-B",
+      "-X",
+      "pycache_prefix={private_empty_root}",
+      "-c",
+      "import os,sys\nfrom pathlib import Path\nsource,case,allocation=sys.argv[1:]\nsys.path.insert(0,source)\nfrom cc03.fixtures import run_case\nroot=Path(allocation)\ndata=run_case(case,root)\nwith (root/'evidence.bin').open('xb') as out:\n    if out.write(data)!=len(data): raise OSError('short fixture output')\n    out.flush()\n    os.fsync(out.fileno())\nif (root/'evidence.bin').read_bytes()!=data: raise OSError('fixture readback differs')\n",
+      "{read_only_candidate_root}",
+      "{case_id}",
+      "{fresh_case_allocation}"
+    ],
+    "entry": "cc03.fixtures.run_case(case_id, allocation)",
+    "assertions": "enabled",
+    "cwd": "empty private root, distinct from source and actual data",
+    "execution": "one pinned worker at a time, 5 total launches in listed order, no retries or resume; F01 contains exactly two prescribed in-process passes",
+    "operator": "existing authorized local supervisor; if remotely routed, Machine-1 Remote-MCP Core and all native safety/identity checks only"
+  },
+  "budget": {
+    "max_worker_launches": 5,
+    "max_concurrent_workers": 1,
+    "max_case_invocations": 5,
+    "max_numeric_passes_f01": 2,
+    "max_retries": 0,
+    "active_wall_s": 120,
+    "preflight_s": 18,
+    "terminal_and_cleanup_reserve_s": 16,
+    "worker_tree_max_threads": 2,
+    "worker_tree_peak_resident_bytes": 268435456,
+    "cumulative_persisted_bytes": 2097152,
+    "max_live_output_bytes": 2097152,
+    "terminal_and_cleanup_reserve_bytes": 524288,
+    "preflight_max_output_bytes": 524288,
+    "per_case_max_output_bytes": 131072,
+    "per_case_stdout_plus_stderr_bytes_inside_output_cap": 16384,
+    "network_calls": 0,
+    "assay_rosters_assignments_states_seed_tensors_model_forwards_batches_training_steps_test_releases": 0
+  },
+  "preflight": [
+    "Read back published candidate and all source/config pins. Match authentic Owner grant and source/runtime identities.",
+    "Independently verify effective FP controls and loaded closure, bounded disposable source/roots, no network or actual data, process-tree containment, residency/threads/time/output enforcement and terminal reserve. Require a defensible RSS bound, not a polling-only check.",
+    "If any prerequisite is missing, report HOLD with zero dispatch. Never provision privileges, use interactive bypasses, or replace the pinned backend under this grant."
+  ],
+  "cases": [
+    {
+      "id": "F01-FP64",
+      "wall_s": 60,
+      "passes": 2,
+      "contract": "Independent SHA known answer and two scalar indices (dummy seed 1009), affine cancellation, signed-zero ReLU/VJP, analytic affine VJP slice, six stable CE/gradient cases including subnormal, three Adam scalar cases and three nonfinite rejections. Exact FP64 bits and ordered replay.",
+      "exact_inputs": "Frozen cc03/fixtures.py named entry and internal literals via source_and_config SHA-256",
+      "primary_artifact": "evidence.bin with exact bytes and SHA-256; F03 adds the two dummy seal allocations"
+    },
+    {
+      "id": "F02-ROWS",
+      "wall_s": 6,
+      "passes": 1,
+      "contract": "Eight hand-selected Boolean records only, no roster or assignment. Independent label/encoder parity; exact/tied/nonfinite logits; bad raw key, bad encoding/label/digest, duplicate and missing prediction; six explicitly named contrast endpoints.",
+      "exact_inputs": "Frozen cc03/fixtures.py named entry and internal literals via source_and_config SHA-256",
+      "primary_artifact": "evidence.bin with exact bytes and SHA-256; F03 adds the two dummy seal allocations"
+    },
+    {
+      "id": "F03-SEAL",
+      "wall_s": 8,
+      "passes": 1,
+      "contract": "Two fresh allocations for the same four dummy bytes; require exclusive publication and readback; reject overwrite, too-small byte bound, invalid checkpoint size and changed bytes in the separate corruption allocation.",
+      "exact_inputs": "Frozen cc03/fixtures.py named entry and internal literals via source_and_config SHA-256",
+      "primary_artifact": "evidence.bin with exact bytes and SHA-256; F03 adds the two dummy seal allocations"
+    },
+    {
+      "id": "F04-VERDICT",
+      "wall_s": 6,
+      "passes": 1,
+      "contract": "Eight fixed seed-state combinations, declared shared/isolated/pending/resource cases and aggregate precedence. Dummy text identifiers only.",
+      "exact_inputs": "Frozen cc03/fixtures.py named entry and internal literals via source_and_config SHA-256",
+      "primary_artifact": "evidence.bin with exact bytes and SHA-256; F03 adds the two dummy seal allocations"
+    },
+    {
+      "id": "F05-CONTROL",
+      "wall_s": 6,
+      "passes": 1,
+      "contract": "Two bounded dummy budget instances: one committed reservation then preventative stop and terminal cleanup, one simulated RSS-bound breach; missing role bindings and TEST/live denial. No OS/memory stress probes.",
+      "exact_inputs": "Frozen cc03/fixtures.py named entry and internal literals via source_and_config SHA-256",
+      "primary_artifact": "evidence.bin with exact bytes and SHA-256; F03 adds the two dummy seal allocations"
+    }
+  ],
+  "terminal": {
+    "required": "Record path, schema, bytes, SHA-256, identity, resource peaks/counters, started and completed scope, stop cause, remaining budget, absent evidence reasons, exact replay and independent assessor verdict. Retain failures and cleanup records inside the limit.",
+    "stop": "Stop before insufficient reserve or first fault. Never drop or repeat a case. Fault, unsigned grant, lost mandatory evidence, uncontrolled resource or mismatch blocks qualification.",
+    "excluded_claims": "Actual role isolation, runtime feasibility, process-tree hard caps and actual scientific admission stay UNQUALIFIED. Technical fixture results alone cannot establish those claims."
+  }
+}
