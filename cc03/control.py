@@ -50,26 +50,68 @@ def role_policy(bindings):
         principals.add(principal)
 
 
-def require_test_release(closure, terminal, seals, release):
-    """Admission order only. Release and seal observations must be trusted readbacks."""
+def checkpoint_history(seed, journal_id, first, last, initial, final, terminal):
+    """Đối chiếu các mốc đã đọc lại từ nhật ký chuyển trạng thái tin cậy."""
+    entries = (initial, first, last, final, terminal)
+    expected = (("CHECKPOINT_SEAL", 0), ("OPTIMIZER_START", 1),
+                ("OPTIMIZER_COMMIT", 2000), ("CHECKPOINT_SEAL", 2000),
+                ("ACQUISITION_TERMINAL", 2000))
+    if not _digest(journal_id) or any(
+            item["seed"] != seed or item["journal"] != journal_id
+            or (item["event"], item["update"]) != kind or type(item["update"]) is not int
+            or type(item["sequence"]) is not int or item["sequence"] < 0
+            for item, kind in zip(entries, expected)):
+        raise PermissionError("checkpoint hoặc sự kiện không khớp nhật ký")
+    sequences = tuple(item["sequence"] for item in entries)
+    if tuple(sorted(set(sequences))) != sequences:
+        raise PermissionError("checkpoint update-0 phải niêm phong trước optimizer")
+    if (not all(_digest(value) for value in (initial["sha256"], final["sha256"],
+                                           initial["parameters"], final["parameters"],
+                                           terminal["receipt"]))
+            or initial["parameters"] != first["parameters"]
+            or final["parameters"] != last["parameters"]
+            or terminal["initial_seal"] != initial["sha256"]
+            or terminal["final_seal"] != final["sha256"]
+            or terminal["status"] != "COMPLETE"):
+        raise PermissionError("bằng chứng checkpoint hoặc trạng thái kết thúc không khớp")
+    return sequences
+
+
+def require_test_release(closure, terminal, seals, release, journal=None):
+    """Xác nhận trình tự trên bằng chứng đã xác thực, chưa cấp quyền thực thi."""
     expected = {(seed, update) for seed in SEEDS for update in (0, 2000)}
-    if (not closure or not _digest(closure["receipt"])
-            or terminal.keys() != set(SEEDS) or seals.keys() != expected
-            or any(item["step"] != 2000 or not _digest(item["receipt"])
-                   for item in terminal.values())
-            or any(not _digest(item["sha256"]) for item in seals.values())
-            or not release or release["phase"] != "PR06" or not _digest(release["receipt"])):
-        raise PermissionError("TEST locked")
-    if closure["sequence"] <= max(item["sequence"] for item in terminal.values()):
-        raise PermissionError("acquisition closure must follow terminal readback")
-    if release["sequence"] <= max(closure["sequence"], *(item["sequence"] for item in seals.values())):
-        raise PermissionError("TEST release must follow acquisition closure and all seals")
-    if release["closure_receipt"] != closure["receipt"]:
-        raise PermissionError("TEST release is not bound to acquisition closure")
-    if release["acquisition_receipts"] != tuple(terminal[s]["receipt"] for s in SEEDS):
-        raise PermissionError("TEST release is not bound to the acquisition")
-    if release["seal_digests"] != tuple(seals[s, u]["sha256"] for s, u in sorted(expected)):
-        raise PermissionError("TEST release is not bound to the checkpoints")
+    try:
+        if (not closure or not journal or not release or terminal.keys() != set(SEEDS)
+                or journal["seeds"].keys() != set(SEEDS) or seals.keys() != expected
+                or not _digest(closure["receipt"]) or not _digest(release["receipt"])
+                or closure["event"] != "ACQUISITION_CLOSED" or release["phase"] != "PR06"):
+            raise PermissionError("TEST vẫn khóa")
+        # Danh tính có trước checkpoint, mã băm bản chụp có sau terminal cuối.
+        journal_id = journal["identity_sha256"]
+        snapshot = journal["snapshot_sha256"]
+        if not _digest(snapshot) or snapshot == journal_id:
+            raise PermissionError("thiếu bản chụp bất biến của nhật ký acquisition")
+        observed = []
+        previous_terminal = -1
+        for seed in SEEDS:
+            first, last = journal["seeds"][seed]
+            sequences = checkpoint_history(
+                seed, journal_id, first, last, seals[seed, 0], seals[seed, 2000], terminal[seed])
+            if previous_terminal >= sequences[1]:
+                raise PermissionError("các khoảng acquisition chồng nhau hoặc sai thứ tự seed")
+            previous_terminal = sequences[-1]
+            observed.extend(sequences)
+        if (len(set(observed)) != len(observed)
+                or type(closure["sequence"]) is not int or type(release["sequence"]) is not int
+                or not max(observed) < closure["sequence"] < release["sequence"]
+                or closure["journal"] != journal_id or release["journal"] != journal_id
+                or closure["journal_snapshot"] != snapshot or release["journal_snapshot"] != snapshot
+                or release["closure_receipt"] != closure["receipt"]
+                or release["acquisition_receipts"] != tuple(terminal[s]["receipt"] for s in SEEDS)
+                or release["seal_digests"] != tuple(seals[s, u]["sha256"] for s, u in sorted(expected))):
+            raise PermissionError("quyền TEST không khớp nhật ký acquisition và checkpoint")
+    except (KeyError, TypeError, AttributeError, ValueError) as exc:
+        raise PermissionError("thiếu hoặc sai cấu trúc bằng chứng cấp quyền TEST") from exc
 
 
 @dataclass(frozen=True)

@@ -1,5 +1,6 @@
 """Owner-gated synthetic case bodies. The approved supervisor invokes run_case."""
 
+import json
 from fractions import Fraction
 from hashlib import sha256
 from math import isqrt
@@ -94,6 +95,49 @@ def expected_adam(theta, m, v, g, step):
     return rounded(theta - rounded(rate / denominator)), moment, variance
 
 
+def numerical_links():
+    """Hai hàng giả lập cấp trực tiếp activation và cotangent, độc lập với forward."""
+    rows = (
+        ((2.0, -1.0), (2.0, 0.0), (2.0, 0.0), (0.75, -0.5)),
+        ((-0.5, 1.5), (-0.25, 1.0), (0.0, 1.0), (-0.25, 0.625)),
+    )
+    weights = (0.5, -2.0, 1.5, 0.25)
+    # Các giá trị dưới đây được tính tay theo thứ tự W1, b1, W2, b2.
+    expected_rows = (
+        (-0.75, 0.375, 0.0, 0.0, -0.375, 0.0, 1.5, 0.0, -1.0, 0.0, 0.75, -0.5),
+        (0.0, 0.0, -0.328125, 0.984375, 0.0, 0.65625, 0.0, -0.25, 0.0, 0.625, -0.25, 0.625),
+    )
+    sums = [0.0] * 12
+    for row, expected in zip(rows, expected_rows):
+        isolated = [0.0] * 12
+        reference.accumulate_row_vjp(isolated, *row, weights)
+        for actual, exact in zip(isolated, expected):
+            same_bits(actual, exact)
+        reference.accumulate_row_vjp(sums, *row, weights)
+    gradient = reference.mean_gradient(sums, 2.0)
+    oracle_gradient = tuple((Q(a) + Q(b)) / 2 for a, b in zip(*expected_rows))
+    for actual, exact in zip(gradient, oracle_gradient):
+        same_bits(actual, exact)
+    theta = tuple((index - 5) / 8 for index in range(12))
+    moment = tuple((3 - index) / 32 for index in range(12))
+    variance = tuple((index + 1) / 64 for index in range(12))
+    step = 7
+    state = (theta, moment, variance)
+    divisors = reference.bias_divisors(step)
+    transition = reference.adam_transition(state, gradient, divisors)
+    expected_state = tuple(zip(*(expected_adam(w, m, v, g, step)
+                                 for w, m, v, g in zip(theta, moment, variance, oracle_gradient))))
+    assert tuple(map(len, transition)) == (12, 12, 12)
+    for candidate, expected in zip(transition, expected_state):
+        for actual, exact in zip(candidate, expected):
+            same_bits(actual, exact)
+    corrupted = (theta, moment, (*variance[:-1], -1.0))
+    expect_fault(ArithmeticError, reference.adam_transition, corrupted, gradient, divisors)
+    assert corrupted[2][-1] == -1.0 and state == (theta, moment, variance)
+    expect_fault(ValueError, reference.adam_transition, state, gradient[:-1], divisors)
+    return (*gradient, *(value for member in transition for value in member))
+
+
 def expect_fault(kind, call, *args):
     try:
         call(*args)
@@ -148,6 +192,7 @@ def numerics():
     expect_fault(ArithmeticError, reference.affine, (float("inf"),), 0.0, (1.0,))
     expect_fault(ArithmeticError, reference.loss_gradient, float("nan"), 0.0, 0)
     expect_fault(ArithmeticError, reference.adam_scalar, 0.0, 0.0, 0.0, float("inf"), (0.1, 0.001))
+    observed.extend(numerical_links())
     return pack(f"<{len(observed)}d", *observed)
 
 
@@ -169,15 +214,23 @@ def rows_and_scores():
         predictions.append((key, logits, sha256(encoded).hexdigest()))
     keys = tuple(k for k, _ in examples)
     panel = verifier.score_panel(keys, predictions)
-    assert all(item["correct"] for item in panel.values())
+    assert panel["status"] == "VALID" and all(item["correct"] for item in panel["scores"].values())
     _, _, digest = predictions[0]
     tied = verifier.score_row(keys[0], pack("<2d", -0.0, 0.0), digest)
     assert tied["tie"] and not tied["correct"]
     expect_fault(ValueError, verifier.raw, (1, 1, 1, 1, 0, 0))
     expect_fault(ValueError, verifier.audit_record, keys[0], bytes(96), 1)
     expect_fault(ValueError, verifier.audit_record, keys[0], verifier.raw(keys[0])[1], 0)
-    expect_fault(ValueError, verifier.score_panel, keys, predictions[:-1])
-    expect_fault(ValueError, verifier.score_panel, keys, predictions[:-1] + [predictions[0]])
+    missing = verifier.score_panel(keys, predictions[:-1])
+    assert missing["scores"] is None and missing["rows"][-1]["reasons"] == ["MISSING_KEY"]
+    duplicate = verifier.score_panel(keys, predictions[:-1] + [predictions[0]])
+    assert duplicate["scores"] is None and [
+        item["position"] for item in duplicate["rows"] if "DUPLICATE_KEY" in item["reasons"]
+    ] == [0, 7]
+    broken = verifier.score_panel(keys, [(keys[0], pack("<2d", float("nan"), 1.0), "0" * 64),
+                                         ("x",), *predictions[2:]])
+    assert broken["rows"][0]["reasons"] == ["NONFINITE_LOGITS", "INPUT_DIGEST_MISMATCH"]
+    assert broken["rows"][1]["reasons"] == ["MALFORMED_ROW"] and broken["scores"] is None
     expect_fault(ValueError, verifier.score_row, keys[0], pack("<2d", float("nan"), 1.0), digest)
     expect_fault(ValueError, verifier.score_row, keys[0], predictions[0][1], "0" * 64)
     available = set(keys)
@@ -205,6 +258,21 @@ def seals(root):
     evidence.publish(corrupted, member, seal, 4096)
     (corrupted / "dummy.bin").write_bytes(bytes.fromhex("00ff1180"))
     expect_fault(ValueError, evidence.readback, corrupted, seal, 4096)
+    # Kiểm tra hợp đồng metadata với một tài liệu giữ chỗ, không tạo roster 96 dòng.
+    bindings = dict.fromkeys(evidence.PREDICTION_BINDINGS, "a" * 64)
+    bindings.update(seed=1009, update=0, partition="TRAIN", evaluator="synthetic")
+    metadata = evidence.record("prediction", **bindings, rows="b" * 64,
+                               count=96, dtype="<f8", shape=[96, 2])
+    assert evidence.prediction_header(metadata, bindings)["shape"] == [96, 2]
+    wrong_source = {**bindings, "source": "c" * 64}
+    expect_fault(ValueError, evidence.prediction_header, metadata, wrong_source)
+    ledger, scores = verifier.verify_prediction(path, seal, 4096, (), bindings, "synthetic")
+    record = json.loads(ledger)
+    assert scores is None and record["denominators"] is None and record["status"] == "INVALID"
+    assert record["prediction_seal"] == evidence.sha(seal)
+    assert record["faults"][0]["scope"] == {"seed": 1009, "update": 0, "partition": "TRAIN"}
+    claim = adjudication.panel_from_ledger(ledger, 1009, 0, "TRAIN")
+    assert claim.state == adjudication.INVALID and claim.evidence[0] == evidence.sha(ledger)
     return seal
 
 
@@ -232,16 +300,36 @@ def outcomes():
     ids = "synthetic-a", "synthetic-b", "synthetic-c"
     items = (decisions[3], a.result(ids[1], invalid, invalid, pending, pending),
              a.result(ids[2], stopped, stopped, stopped, stopped))
-    assert a.aggregate(items, ids, isolated_faults=("isolated",))["verdict"] == "FALSIFIED_SCOPED"
-    assert a.aggregate(items, ids, shared_faults=("shared",))["verdict"] == a.INVALID
-    assert a.aggregate(items, ids, shared_faults=("shared",))["surviving_failures"] == ()
+    assert a.aggregate(items, ids)["verdict"] == "FALSIFIED_SCOPED"
+    shared = a.Fault("SHARED", "lỗi điều kiện chung", "a" * 64)
+    assert a.aggregate(items, ids, (shared,))["verdict"] == a.INVALID
+    assert a.aggregate(items, ids, (shared,))["surviving_failures"] == ()
     all_exact = tuple(a.result(seed, miss, exact, exact, exact) for seed in ids)
     all_stopped = tuple(a.result(seed, stopped, stopped, stopped, stopped) for seed in ids)
     locked = a.result(ids[0], pending, exact, pending, pending)
     assert a.aggregate(all_exact, ids)["verdict"] == a.PASS
     assert a.aggregate(all_stopped, ids)["verdict"] == a.RESOURCE
     assert a.aggregate((locked, *all_stopped[1:]), ids)["verdict"] == a.PENDING
-    assert a.aggregate((locked, *items[1:]), ids, isolated_faults=("isolated",))["verdict"] == a.INVALID
+    assert a.aggregate((locked, *items[1:]), ids)["verdict"] == a.INVALID
+    linked = (a.result(ids[0], a.Claim(a.NONEXACT, ("a/init",)),
+                       a.Claim(a.NONEXACT, ("a/train",)), exact, exact),
+              *all_exact[1:])
+    initial_only = a.Fault("CHECKPOINT", "lỗi checkpoint đầu", "b" * 64,
+                           seed=ids[0], update=0, isolation_receipt="e" * 64,
+                           affected_evidence=("a/init",))
+    final_train = a.Fault("COMPONENT", "lỗi bằng chứng TRAIN", "c" * 64,
+                          seed=ids[0], update=2000, component="TRAIN", isolation_receipt="e" * 64,
+                          affected_evidence=("a/train",))
+    surviving = a.aggregate(linked, ids, (initial_only,))
+    assert surviving["verdict"] == "FALSIFIED_SCOPED" and surviving["seeds"][0]["L"] == a.INVALID
+    invalidated = a.aggregate(linked, ids, (final_train,))
+    assert invalidated["verdict"] == a.INVALID and invalidated["surviving_failures"] == ()
+    ambiguous = a.Fault("CHECKPOINT", "thiếu căn cứ cách ly", "d" * 64, seed=ids[0], update=0)
+    assert a.aggregate(linked, ids, (ambiguous,))["shared_faults"] == (ambiguous,)
+    crossed = a.Fault("COMPONENT", "mã tham chiếu dùng chung", "f" * 64, seed=ids[0],
+                      update=2000, component="TRAIN", isolation_receipt="e" * 64,
+                      affected_evidence=("a/train", "synthetic"))
+    assert a.aggregate(linked, ids, (crossed,))["shared_faults"] == (crossed,)
     return b"outcomes\n"
 
 
@@ -264,6 +352,27 @@ def controls():
     assert not invalid.observe(first, True, 51, 1, 8, 8)
     assert invalid.status(True) == "INVALID"
     expect_fault(PermissionError, control.require_test_release, False, {}, {}, None)
+    seed, journal = "synthetic", "a" * 64
+    common = {"seed": seed, "journal": journal}
+    initial = dict(common, event="CHECKPOINT_SEAL", update=0, sequence=1,
+                   sha256="b" * 64, parameters="c" * 64)
+    first = dict(common, event="OPTIMIZER_START", update=1, sequence=2,
+                 parameters=initial["parameters"])
+    last = dict(common, event="OPTIMIZER_COMMIT", update=2000, sequence=3,
+                parameters="d" * 64)
+    final = dict(common, event="CHECKPOINT_SEAL", update=2000, sequence=4,
+                 sha256="e" * 64, parameters=last["parameters"])
+    terminal = dict(common, event="ACQUISITION_TERMINAL", update=2000, sequence=5,
+                    receipt="f" * 64, initial_seal=initial["sha256"], final_seal=final["sha256"],
+                    status="COMPLETE")
+    assert control.checkpoint_history(seed, journal, first, last, initial, final, terminal) == (
+        1, 2, 3, 4, 5)
+    expect_fault(PermissionError, control.checkpoint_history, seed, journal, first, last,
+                 {**initial, "sequence": 3}, final, terminal)
+    expect_fault(PermissionError, control.checkpoint_history, seed, journal,
+                 {**first, "parameters": "0" * 64}, last, initial, final, terminal)
+    expect_fault(PermissionError, control.checkpoint_history, seed, journal,
+                 {**first, "seed": "other"}, last, initial, final, terminal)
     expect_fault(PermissionError, control.admit_live)
     expect_fault(ValueError, control.role_policy, {})
     return b"controls\n"

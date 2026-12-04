@@ -1,9 +1,13 @@
 """Independent raw-key, release, prediction and contrast checks."""
 
+import json
+import re
 from collections import Counter, defaultdict
 from hashlib import sha256
 from math import isfinite
 from struct import pack, unpack
+
+from cc03 import evidence
 
 
 TABLES = ((0, 0, 0, 1), (0, 1, 1, 0), (1, 1, 0, 1))
@@ -84,15 +88,99 @@ def score_row(key, logit_bytes, input_sha):
 
 
 def score_panel(expected_keys, predictions):
-    """Call with readback-verified bytes from one complete partition seal."""
-    if len(expected_keys) != len(predictions) or len(set(expected_keys)) != len(expected_keys):
-        raise ValueError("incomplete or duplicate panel keys")
-    evidence = {}
-    for expected, (key, logits, digest) in zip(expected_keys, predictions):
-        if key != expected:
-            raise ValueError("foreign, duplicate or out-of-order prediction key")
-        evidence[key] = score_row(key, logits, digest)
-    return evidence
+    """Lưu vị trí và lỗi của mọi dòng. Bảng INVALID không tạo mẫu số khoa học."""
+    expected_keys = tuple(expected_keys)
+    if len(set(expected_keys)) != len(expected_keys) or not expected_keys:
+        raise ValueError("tập khóa đối chiếu trùng hoặc rỗng")
+    for key in expected_keys:
+        raw(key)
+    expected_set = set(expected_keys)
+    prepared = []
+    for row in predictions:
+        try:
+            key, logits, input_sha = row
+            key = tuple(key)
+            raw(key)
+            prepared.append((key, logits, input_sha))
+        except (TypeError, ValueError):
+            prepared.append(None)
+    seen = Counter(row[0] for row in prepared if row is not None)
+    scores, ledger = {}, []
+    for position, row in enumerate(prepared):
+        item = {"position": position, "key": None, "status": "INVALID", "reasons": []}
+        ledger.append(item)
+        if row is None:
+            item["reasons"].append("MALFORMED_ROW_OR_KEY")
+            continue
+        key, logits, input_sha = row
+        item["key"] = key
+        if key not in expected_set:
+            item["reasons"].append("FOREIGN_KEY")
+        elif position >= len(expected_keys) or key != expected_keys[position]:
+            item["reasons"].append("OUT_OF_ORDER_KEY")
+        if seen[key] > 1:
+            item["reasons"].append("DUPLICATE_KEY")
+        if type(logits) is str and re.fullmatch(r"[0-9a-f]{32}", logits):
+            logits = bytes.fromhex(logits)
+        if type(logits) is not bytes or len(logits) != 16:
+            item["reasons"].append("INVALID_LOGIT_REPRESENTATION")
+        elif not all(map(isfinite, unpack("<2d", logits))):
+            item["reasons"].append("NONFINITE_LOGITS")
+        if sha256(raw(key)[1]).hexdigest() != input_sha:
+            item["reasons"].append("INPUT_DIGEST_MISMATCH")
+        if not item["reasons"]:
+            scores[key] = score_row(key, logits, input_sha)
+            item.update(scores[key], status="VALID")
+    for key in expected_keys:
+        if key not in seen:
+            ledger.append({"position": None, "key": key, "status": "INVALID",
+                           "reasons": ["MISSING_KEY"]})
+    invalid = any(row["status"] == "INVALID" for row in ledger)
+    return {"status": "INVALID" if invalid else "VALID", "rows": ledger,
+            "scores": None if invalid else scores}
+
+
+def verify_prediction(root, seal, byte_limit, expected_keys, expected_binding, verifier):
+    """Bảo toàn niêm phong dự đoán và tạo sổ đối chiếu riêng, kể cả khi lỗi."""
+    scope = {key: expected_binding[key] for key in ("seed", "update", "partition")}
+    if expected_binding.keys() != evidence.PREDICTION_BINDINGS or not verifier:
+        raise ValueError("thiếu nguồn đối chiếu độc lập")
+    seal_digest = evidence.sha(seal)
+    expected_keys = tuple(expected_keys)
+    faults = []
+    panel = {"status": "INVALID", "rows": [], "scores": None}
+    try:
+        members = evidence.readback(root, seal, byte_limit)
+        if members.keys() != {"prediction.json", "rows.json"}:
+            raise ValueError("bộ tệp dự đoán không khớp schema")
+        provenance = json.loads(seal)
+        if (provenance["role"] != "evaluator" or provenance["principal"] != expected_binding["evaluator"]
+                or provenance["binding"] != evidence.sha(evidence.canonical(expected_binding))):
+            raise ValueError("niêm phong không khớp vai trò và phạm vi bảng dự đoán")
+        header = evidence.prediction_header(members["prediction.json"], expected_binding)
+        if len(expected_keys) != header["count"] or expected_keys != tuple(sorted(expected_keys)):
+            raise ValueError("sai số dòng trong bộ khóa đối chiếu")
+        encoded = members["rows.json"]
+        if header["rows"] != evidence.sha(encoded):
+            raise ValueError("mã băm dãy dự đoán không khớp")
+        predictions = json.loads(encoded)
+        if type(predictions) is not list or evidence.canonical(predictions) != encoded:
+            raise ValueError("dãy dự đoán không ở dạng tuần tự chuẩn")
+        panel = score_panel(expected_keys, predictions)
+    except (OSError, KeyError, TypeError, ValueError) as exc:
+        faults.append({"scope": scope, "reason": "PANEL_EVIDENCE_INVALID", "detail": str(exc)})
+    faults.extend({"scope": scope, "position": row["position"], "key": row["key"],
+                   "reason": reason} for row in panel["rows"] for reason in row["reasons"])
+    stats = diagnostics(panel["scores"]) if panel["scores"] is not None else None
+    denominators = None
+    if stats is not None:
+        denominators = {"correct": stats["correct"], "total": stats["total"]}
+        for entry in ("family", "label"):
+            stats[entry] = list(sorted(stats[entry].items()))
+    ledger = evidence.record("correctness", prediction_seal=seal_digest, verifier=verifier,
+                             **scope, status=panel["status"], rows=panel["rows"], faults=faults,
+                             denominators=denominators, diagnostics=stats, pairs=None)
+    return ledger, panel["scores"]
 
 
 def pair_keys(keys, heldout_keys):

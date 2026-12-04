@@ -13,14 +13,22 @@ SCHEMAS = {
     "runtime": "executable libraries platform cpu arithmetic threads environment",
     "role_access": "seq active_ns role principal phase operation result policy",
     "step": "seed step before after loss_fp64le work resource_seq",
-    "checkpoint": "seed update source config runtime train_release parameters",
-    "prediction": "seed update partition checkpoint roster input_role evaluator rows",
-    "correctness": "prediction_seal verifier partition rows pairs denominators diagnostics",
+    "checkpoint": "seed update source config runtime train_release parameters journal sequence",
+    "checkpoint_transition": "seed update event sequence journal parameters",
+    "acquisition_terminal": "seed update event sequence journal status initial_seal final_seal",
+    "acquisition_closure": "event sequence journal journal_snapshot",
+    "prediction": ("seed update partition checkpoint roster input_role evaluator source config runtime "
+                   "authorization rows count dtype shape"),
+    "correctness": ("prediction_seal verifier seed update partition status rows faults "
+                    "pairs denominators diagnostics"),
     "outcome": "admission terminal seed_decisions faults aggregate",
     "resource": "seq active_ns phase seed checkpoint partition action reservations attempted completed peaks",
     "terminal": "phase status grant reason withheld scope admission work peaks active_ns evidence absent cleanup",
 }
 SCHEMAS = {kind: frozenset(fields.split()) for kind, fields in SCHEMAS.items()}
+PREDICTION_BINDINGS = SCHEMAS["prediction"] - {"rows", "count", "dtype", "shape"}
+SCHEMA_V02 = {"checkpoint", "checkpoint_transition", "acquisition_terminal",
+              "acquisition_closure", "prediction", "correctness"}
 
 
 def canonical(value):
@@ -31,7 +39,40 @@ def canonical(value):
 def record(kind, **fields):
     if kind not in SCHEMAS or fields.keys() != SCHEMAS[kind]:
         raise ValueError("CC03 evidence schema mismatch")
-    return canonical({"schema": "icc-cc03/" + kind + "/1", **fields})
+    if kind == "prediction":
+        _validate_prediction(fields)
+    version = 2 if kind in SCHEMA_V02 else 1
+    return canonical({"schema": f"icc-cc03/{kind}/{version}", **fields})
+
+
+def _validate_prediction(fields):
+    counts = {"TRAIN": 96, "TEST": 48}
+    partition = fields["partition"]
+    if (type(fields["seed"]) is not int or fields["seed"] not in (17, 42, 91)
+            or type(fields["update"]) is not int or fields["update"] not in (0, 2000)
+            or partition not in counts or type(fields["count"]) is not int
+            or fields["count"] != counts[partition] or fields["dtype"] != "<f8"
+            or type(fields["shape"]) is not list or any(type(n) is not int for n in fields["shape"])
+            or fields["shape"] != [fields["count"], 2]
+            or type(fields["evaluator"]) is not str or not fields["evaluator"]):
+        raise ValueError("metadata bảng dự đoán ngoài hợp đồng")
+    for key in ("checkpoint", "roster", "input_role", "source", "config",
+                "runtime", "authorization", "rows"):
+        if type(fields[key]) is not str or not re.fullmatch(r"[0-9a-f]{64}", fields[key]):
+            raise ValueError("thiếu mã băm ràng buộc bảng dự đoán")
+
+
+def prediction_header(data, expected):
+    """Đọc lại metadata chuẩn và đối chiếu nguồn gốc do bên giám sát xác nhận."""
+    parsed = json.loads(data)
+    if type(parsed) is not dict or expected.keys() != PREDICTION_BINDINGS:
+        raise ValueError("thiếu ràng buộc bảng dự đoán")
+    schema = parsed.pop("schema", None)
+    if schema != "icc-cc03/prediction/2" or record("prediction", **parsed) != data:
+        raise ValueError("metadata bảng dự đoán không chuẩn")
+    if any(parsed[key] != value for key, value in expected.items()):
+        raise ValueError("provenance bảng dự đoán không khớp")
+    return parsed
 
 
 def sha(data):
@@ -54,13 +95,9 @@ def decode_checkpoint(data):
 
 
 def prediction_bytes(rows):
-    """Keep raw two-logit bytes, including signed zero and invalid bit patterns."""
-    result = []
-    for key, logits, input_sha in rows:
-        if len(logits) != 16 or not re.fullmatch(r"[0-9a-f]{64}", input_sha):
-            raise ValueError("invalid prediction representation")
-        result.append([key, logits.hex(), input_sha])
-    return canonical(result)
+    """Giữ byte quan sát được, kể cả sai độ dài, NaN và liên kết sai."""
+    return canonical([[key, logits.hex() if type(logits) is bytes else logits, input_sha]
+                      for key, logits, input_sha in rows])
 
 
 def prediction_rows(data):

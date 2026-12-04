@@ -67,6 +67,35 @@ def affine_vjp_term(inputs, incoming):
     return tuple(finite(incoming * value) for value in inputs), finite(incoming)
 
 
+def accumulate_row_vjp(gradient, features, pre, active, out, output_weights):
+    """Cộng đóng góp của một hàng theo thứ tự W2/b2 rồi W1/b1 của V02."""
+    n_inputs, n_hidden, n_outputs = len(features), len(pre), len(out)
+    b1 = n_hidden * n_inputs
+    w2 = b1 + n_hidden
+    b2 = w2 + n_outputs * n_hidden
+    if (len(active) != n_hidden or len(output_weights) != n_outputs * n_hidden
+            or len(gradient) != b2 + n_outputs):
+        raise ValueError("kích thước toán hạng VJP không khớp")
+    for output, derivative in enumerate(out):
+        weights, bias = affine_vjp_term(active, derivative)
+        for hidden, term in enumerate(weights):
+            offset = w2 + output * n_hidden + hidden
+            gradient[offset] = finite(gradient[offset] + term)
+        gradient[b2 + output] = finite(gradient[b2 + output] + bias)
+    for hidden, value in enumerate(pre):
+        coefficients = tuple(output_weights[k * n_hidden + hidden] for k in range(n_outputs))
+        derivative = relu_vjp(value, affine(coefficients, 0.0, out))
+        weights, bias = affine_vjp_term(features, derivative)
+        for feature, term in enumerate(weights):
+            offset = hidden * n_inputs + feature
+            gradient[offset] = finite(gradient[offset] + term)
+        gradient[b1 + hidden] = finite(gradient[b1 + hidden] + bias)
+
+
+def mean_gradient(gradient, count):
+    return tuple(value / count for value in gradient)
+
+
 def loss_gradient(z0, z1, target):
     finite(z0)
     finite(z1)
@@ -88,25 +117,13 @@ def batch_gradient(theta, rows, labels):
         raise ValueError("full audited TRAIN release required")
     total = 0.0
     gradient = [0.0] * PARAMETERS
+    output_weights = theta[1664:1920]
     for features, target in zip(rows, labels):
         logits, pre, active = logits_and_hidden(theta, features)
         loss, out = loss_gradient(*logits, target)
         total = finite(total + loss)
-        for k in range(2):
-            weights, bias = affine_vjp_term(active, out[k])
-            for h, term in enumerate(weights):
-                j = 1664 + k * 128 + h
-                gradient[j] = finite(gradient[j] + term)
-            gradient[1920 + k] = finite(gradient[1920 + k] + bias)
-        for h in range(128):
-            incoming = affine((theta[1664 + h], theta[1792 + h]), 0.0, out)
-            hidden = relu_vjp(pre[h], incoming)
-            weights, bias = affine_vjp_term(features, hidden)
-            for i, term in enumerate(weights):
-                j = h * 12 + i
-                gradient[j] = finite(gradient[j] + term)
-            gradient[1536 + h] = finite(gradient[1536 + h] + bias)
-    return total / 96.0, tuple(value / 96.0 for value in gradient)
+        accumulate_row_vjp(gradient, features, pre, active, out, output_weights)
+    return total / 96.0, mean_gradient(gradient, 96.0)
 
 
 def bias_divisors(step):
@@ -132,13 +149,20 @@ def adam_scalar(theta, previous_m, previous_v, g, divisors):
     return finite(theta - finite(numerator / denominator)), m, v
 
 
+def adam_transition(state, gradient, divisors):
+    """Tạo đầy đủ theta, m, v mới trong bộ nhớ trước khi bàn giao để commit."""
+    if not gradient or len(state) != 3 or any(len(v) != len(gradient) for v in state):
+        raise ValueError("kích thước trạng thái và gradient không khớp")
+    theta, m, v = state
+    candidate = tuple(adam_scalar(w, a, b, g, divisors)
+                      for w, a, b, g in zip(theta, m, v, gradient))
+    return tuple(map(tuple, zip(*candidate)))
+
+
 def update(state, rows, labels, step):
     """Build the complete candidate state in memory. The caller owns commit."""
     if any(len(member) != PARAMETERS for member in state) or len(state) != 3:
         raise ValueError("invalid Adam state")
     divisors = bias_divisors(step)
-    theta, m, v = state
-    loss, gradient = batch_gradient(theta, rows, labels)
-    candidate = tuple(adam_scalar(w, a, b, g, divisors)
-                      for w, a, b, g in zip(theta, m, v, gradient))
-    return loss, tuple(map(tuple, zip(*candidate)))
+    loss, gradient = batch_gradient(state[0], rows, labels)
+    return loss, adam_transition(state, gradient, divisors)
