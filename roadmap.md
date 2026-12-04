@@ -1,0 +1,133 @@
+# ICC — ROADMAP
+
+**ICC — Science of Building Intelligence**
+
+*Nghiên cứu nguyên lý — Xây dựng thành phần — Hợp thành trí tuệ — Kiểm chứng năng lực — Tối ưu hệ thống.*
+
+**Phiên bản:** V01 · 05/12/2026  
+**Phạm vi:** F0 nền tảng + 7 bước nghiên cứu F1–F7; chi tiết thực hiện F1 theo PR01–PR07.  
+**Vị trí:** Tài liệu điều hướng tại gốc repository, dùng để bám sát lộ trình và chống phát sinh phạm vi. Không phải execution admission, không thay thế Charter, Scientific Precode, manifest hoặc receipt đã phê duyệt.
+
+## 1. Mục tiêu xuyên suốt
+
+Nghiên cứu các nguyên lý tính toán, thông tin và học; kiểm chứng năng lực của từng thành phần; hợp thành các thành phần đã được xác lập để xây dựng hệ thống trí tuệ có khả năng học, tính toán, chuyển giao, reasoning và mở rộng. Không khóa trước kiến trúc cuối cùng. Không bắt buộc phải phát minh primitive mới nếu cơ chế thông thường đủ đáp ứng câu hỏi khoa học.
+
+## 2. Roadmap cố định F0–F7
+
+F0 là nền tảng đã đóng. F1–F7 là bảy bước kế tiếp. Mỗi bước phải có phạm vi, mục tiêu, dependency, ngân sách áp dụng, điều kiện mở khóa và exit rõ ràng theo Charter §07–09. Không tạo phase trung gian ngoài danh mục này.
+
+| Phase | Mục tiêu và phần việc chính | Dependency / điều kiện mở | Exit — bằng chứng cần có | Trạng thái tại checkpoint |
+|---|---|---|---|---|
+| F0 — Scientific Foundations | Nguyên lý tính toán, thông tin, cơ chế, học, hợp thành, chi phí; đánh giá lại roadmap; scientific precode; tổng hợp nền tảng. | Charter được duyệt. | Giả thuyết phân xử được, precode, oracle/đối chứng, budget, closeout scoped. | CLOSED — PASS SCOPED |
+| F1 — Primitive Research | Kiểm chứng năng lực thành phần cơ sở, equivalence hoặc advantage đúng claim; reference thông thường trước, assay nhỏ khi cần. | F0 closeout và Owner mở F1. | Core candidate/reference đủ căn cứ cho câu hỏi học tiếp theo; verdict khoa học và closeout. Không bắt buộc local superiority. | OPEN — PR03 HOLD |
+| F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | UNOPENED |
+| F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | UNOPENED |
+| F4 — Temporal & Transfer | State chỉ khi cần; historical access/reset, delayed context, retention và source→target transfer, unseen roles/relations. | F3 closeout, câu hỏi temporal/transfer và đối chứng được duyệt. | Temporal/transfer competence có đối chứng, cost và failure boundaries. | UNOPENED |
+| F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | UNOPENED |
+| F6 — Scaling | Nhỏ → M-scale → B-scale khi đủ căn cứ; quality/compute curves, runtime/traffic, stability và distributed feasibility. | F5 closeout, nấc scale, baseline, feasibility và budget được duyệt. | Evidence hỗ trợ nấc tiếp; không ngoại suy thành công B-scale, không tăng capacity bằng mọi giá. | UNOPENED |
+| F7 — Extensions | Chỉ bổ sung cơ chế có câu hỏi falsifiable và lợi ích chức năng/học/robustness/chi phí. | F6 closeout, nhu cầu và trade-off có căn cứ, Owner duyệt. | Lợi ích/Pareto được nghiệm thu, regression/custody đóng. | UNOPENED |
+
+Thứ tự quản trị là tuần tự. Assay nhỏ về learning, composition, transfer hoặc temporal behavior có thể nằm trong phase đang mở nếu trực tiếp phân xử claim và đã được duyệt scope/budget; không phải mở phase sau. Phase có thể đóng với tri thức âm hoặc HOLD; không tự động mở phase kế tiếp vì một kết quả PASS hay FAIL.
+
+### F0 — Các phần đã đóng (không mở lại)
+
+| Phần | Nội dung |
+|---|---|
+| F0.1 | Nền tảng tính toán |
+| F0.2 | Nền tảng thông tin |
+| F0.3 | Cơ chế tính toán |
+| F0.4 | Học và hợp thành |
+| F0.5 | Chi phí và scaling |
+| F0-R | Đánh giá lại lộ trình: KEEP F0–F7 |
+| F0.6 | Scientific Precode CC03 |
+| F0.7 | Tổng hợp, nghiệm thu và đóng F0 |
+
+F0 CLOSED PASS SCOPED: 444 mục đăng ký tri thức/tài liệu và 91 tham chiếu tài sản; không đồng nhất số mục với phát hiện mới hoặc tài sản đã qualification. Chỉ tiếp nhận delta mới khi trực tiếp ảnh hưởng đến câu hỏi đang xét; không tái nghiên cứu F0.
+
+## 3. F1 — Lộ trình thực hiện duy nhất PR01–PR07
+
+**Câu hỏi đầu tiên:** H0-CC03-REF — reference neural network thông thường có thể học năng lực tính toán quan hệ phụ thuộc ngữ cảnh, đạt native Boolean competence trên TRAIN và các họ tổ hợp operator–ordered-role held-out của cả ba seed theo exact Scientific Precode V02 hay không?
+
+Đây là câu hỏi learned competence hữu hạn, không phải tuyên bố transfer learning, binding nội tại, general reasoning hoặc kiến trúc cuối cùng của ICC. Expressive sufficiency đã có phân xử lý thuyết; không thay bằng chứng học bằng oracle hoặc biểu diễn có sẵn.
+
+| Bước | Phần việc / mục tiêu | Dependency | Exit / sản phẩm cần có | Trạng thái tại checkpoint |
+|---|---|---|---|---|
+| PR01 | Mở phạm vi F1; custody Charter, F0 closeout, Scientific Precode V02. | F0 đóng. | Opening contract và nguồn chính thức, authorized workspace parity. | COMPLETE |
+| PR02 | Đặc tả reference implementation: component roles, numerical contract, data rights, isolation, seals, verifier, resource plan. | PR01 hoàn tất. | Specification được review, formal Owner acceptance. | CLOSED — PASS SCOPED |
+| PR03 | Implementation tối thiểu và technical qualification độc lập. | PR02 đóng; quyền implementation/fixture riêng theo phạm vi. | Exact source/config/manifest, independent oracle, numerical/Adam parity, checkpoint/evidence controls, isolation/enforcement, F01–F05 và technical closeout. | OPEN HOLD — V03 static accepted; L2 chưa chạy |
+| PR04 | Actual assay admission và TRAIN preparation: single lawful assignment, split, atomic coverage, roster/manifest, verifier và quyền dữ liệu. | PR03 đóng; Owner mở PR04 riêng. | Actual roster/custody/split audit và admission hợp lệ; không held-out learner access. | LOCKED |
+| PR05 | Acquisition: chạy đúng TRAIN protocol ba seed, checkpoint update 0/2000, đầy đủ step/loss/resource/stop evidence. | PR04 nghiệm thu; quyền TRAIN riêng. | Acquisition evidence và checkpoint seals; không held-out scoring, không thêm run/arm/tuning. | LOCKED |
+| PR06 | Held-out evaluation và scientific adjudication: independent evaluator/verifier, sealed predictions, native/learned axes, verdict. | PR05 đóng, đủ seals; Owner cấp TEST riêng. | Exact V02 scientific verdict và positive/negative/invalid/unresolved boundaries. | TEST LOCKED |
+| PR07 | Reaudit, consolidation và F1 disposition. | Kết quả/giới hạn PR01–PR06 được phân xử; valid negative có thể kết thúc theo scope được duyệt. | Distinct assessment, evidence/ledger/closeout, Owner acceptance, canonical settlement/merge tương ứng. | PENDING |
+
+PR01–PR07 là chỉ mục công việc trong F1, không phải bảy phase mới. Không thêm PR08 hoặc một chuỗi gate song song. Không mở F2 chỉ vì hoàn thành code, fixture hoặc một kết quả TRAIN.
+
+### Scientific Precode V02 — Phạm vi đã khóa
+
+| Tham số | Giá trị |
+|---|---|
+| Task | 3 Boolean operands; AND/XOR/IMP; ordered roles |
+| Reference | Dense affine 12 → 128, ReLU, affine 128 → 2, cả hai bias |
+| Trainable parameters | 1.922 |
+| Dữ liệu | 144 observations; TRAIN 96 / held-out 48; exact legal split V02 |
+| Seeds | 17, 42, 91 |
+| Acquisition | FP64; full-batch Adam; 2.000 updates/seed, tổng 6.000 |
+| Giới hạn assay tương lai (chưa cấp quyền chạy) | 576.864 logical example forwards theo protocol; Machine-1 CPU; ≤4 worker threads; ≤2 GiB peak worker RSS; ≤1.800 s active operation wall; ≤256 MiB artifacts |
+| Kết luận | Native và learned tách riêng; giữ exact V02 aggregate verdict, strict correctness và valid negatives |
+
+Không đổi model, seed, split, optimizer, threshold hoặc budget trong assay đang khóa. Các con số chỉ là tham chiếu đến exact protocol, không phải quyền thực thi.
+
+## 4. PR03 — Checkpoint và đường đi ngắn nhất
+
+**Checkpoint 05/12/2026:** L1 FORMALLY ACCEPTED — L2 OPEN HOLD — L3 LOCKED.
+
+- V03 source: `63583e00e4263f4f495541cbed7349b2d8aa4dd5`. Fixture Manifest V03 SHA-256: `88c19d9b5431f0c71068014a79577701d0f27ac6f0268896eac44a493d64e0be`. Không tạo V04 để xử lý vấn đề quản trị.
+- H2 prospective contract EFFECTIVE. Historical resource compliance NOT_ESTABLISHED; historical remaining UNKNOWN; không hồi tố PASS hoặc tái cấp ngân sách.
+- C-only OWNER_MANUAL và phân loại ledger đã được Owner chấp thuận có điều kiện. Owner xác nhận chưa thao tác ICC ngoài phiên ChatGPT. Gateway trace trước đó chưa ghi nhận dispatch mới sau H2 trong phạm vi snapshot. Không suy ra tổng tài nguyên còn lại hoặc hard enforcement đã đạt.
+- F01–F05: 0/5; model forward/training chưa thực hiện; TEST LOCKED.
+
+| Thứ tự trong PR03 | Việc duy nhất cần hoàn tất | Điều kiện kết thúc |
+|---|---|---|
+| L1 — Static acceptance | Bảo toàn nghiệm thu source V03 đã có. | DONE; không review lại. |
+| C — Documentary custody | Xác minh đúng checkout ICC tại Machine-1, ưu tiên exact snapshot đã tồn tại; chỉ đồng bộ nếu cần và đủ điều kiện. | Exact V03 identity, 10/10 source/config/manifest hashes, preservation, resource receipt. |
+| P — Bounded preflight | Chỉ đối chiếu các điều kiện thực tế còn thiếu: isolation, RSS/thread/time/output/cleanup, runtime/FP và entry gate. | C PASS; evidence đủ cho pre-launch và cơ chế fail-closed trước fixture body; actual entry evidence gắn đúng worker theo grant Q có điều kiện. |
+| Q — Synthetic technical qualification | F01 FP64 arithmetic; F02 rows/verifier; F03 sealing/evidence; F04 verdict precedence; F05 control/chronology. | Exact Owner conditional Q grant, đủ entry predicates từng worker, 5 case results/terminal evidence, distinct acceptance L2; dừng khi điều kiện không đạt. |
+| PR03 closeout | Tổng hợp technical evidence đã có, residual disposition và Owner acceptance. | PR03 đóng theo scope đã duyệt; PR04 chỉ mở riêng sau đó. |
+
+C/P/Q chỉ là các phạm vi thẩm quyền trong PR03, không phải phase hay operation nghiên cứu mới. S là scientific admission/execution đã nằm trong PR04–PR06, không phải một bước bổ sung.
+
+### Ràng buộc ngân sách H2 đã duyệt (không mở rộng)
+
+Outer prospective ≤300 s = 120 s preparation + 120 s inner + 60 s reserve. C-only có điều kiện ≤90 s (75 s công việc + 15 s kết thúc) và ≤1 MiB technical evidence, trong preparation và outer evidence cap; không suy ra đã có đủ số dư. Inner: 18 s preflight cộng dồn + 86 s bodies + 16 s cleanup. Giữ outer technical worker ≤1 thread, ≤1 GiB RSS, ≤32 MiB technical evidence; inner worker ≤1 thread, ≤256 MiB RSS, ≤2 MiB persisted/live output theo manifest; tối đa 5 launches, 5 case invocations, 1 concurrent worker, 0 retry, 0 scientific computation. C-only Git/tài liệu ghi nhận số đo khả dụng, không tuyên bố hard-cap compliance chưa chứng minh; không áp dụng ngoại lệ C cho P/Q. Ghi chi phí thực tế và evidence đúng phạm vi ledger; không dùng reserve cho việc thường. Entry gate feasibility chưa xác lập; không launch để kiểm tra khi chưa đủ điều kiện bảo vệ.
+
+**Bước tiếp theo duy nhất:** tiếp tục `ICC_F1_PR03_L2_H2_C_DOCUMENTARY_CUSTODY_SETTLEMENT`, hoàn tất C thực tế khi đủ điều kiện đã duyệt; nếu không đủ, chỉ nêu blocker có căn cứ và cách giải quyết tối thiểu trong operation hiện hữu. Không tạo thêm proposal/receipt chỉ để xác nhận lại quyết định cũ. Không mở P/Q/S trước điều kiện tương ứng.
+
+## 5. Kỷ luật chống phát sinh
+
+Áp dụng Charter §07–09 và F1 Opening Contract. Mục tiêu là đi tới evidence khoa học, không tối đa hóa số operation, tài liệu hay gate.
+
+1. **Một bước hiện hành, một mục tiêu phân xử.** Bám đúng F0–F7 và PR01–PR07. Mọi phần việc phải ánh xạ tới một nghĩa vụ đã tồn tại và một bằng chứng đầu ra. Không mở operation nghiên cứu mới để xử lý cùng blocker.
+2. **Reuse first — Adapt second — Build only what is missing.** Dùng exact evidence/receipt/candidate đã được nghiệm thu; chỉ xử lý phần thiếu hoặc lỗi mới có ảnh hưởng trực tiếp. Không lặp H1/L1/F0, không cấp lại quyền đã duyệt, không nghiên cứu lại hạ tầng nếu không cần cho claim.
+3. **Không phát sinh gate, framework, benchmark, training arm, phase hoặc scope ngoài roadmap.** Nếu một công việc không phục vụ exit hiện hành, hoãn về phase phù hợp hoặc loại bỏ. Không biến tài liệu hành chính thành điều kiện khoa học mới.
+4. **Không bỏ nghĩa vụ kiểm chứng để chạy nhanh.** Thiếu authority, dữ liệu, cận tài nguyên, isolation, verifier, parity hoặc bằng chứng bắt buộc: HOLD đúng phạm vi. Tách scientific failure khỏi execution/custody failure. Không tự tăng ngân sách hoặc đổi protocol.
+5. **Blocker thực sự:** nêu điều khoản gốc, bằng chứng thiếu, tác động tới exit và hành động tối thiểu; tận dụng quyền hiện hữu nếu đủ. Chỉ trình Owner khi cần quyết định mới về scope, budget, authority hoặc contract. Nếu chưa có bằng chứng mới và không có hành động hợp lệ, giữ HOLD thay vì lặp vòng phê duyệt.
+6. **Hoàn thành trước khi mở tiếp.** Exit theo scope đã duyệt, reaudit có trọng tâm, consolidation và merge evidence được Owner chấp thuận. Không tạo thêm gate đóng phase ngoài yêu cầu Charter. Giữ đầy đủ negative results, invalid/unresolved, provenance và resource ledger.
+7. **Thay đổi roadmap:** chỉ khi có lý do khoa học hoặc dependency thực sự, phân tích impact và Owner duyệt version riêng. Không tự mở F2–F7, không tự bổ sung PR08; cập nhật trạng thái khi có evidence mới, không viết lại lộ trình chỉ vì gặp HOLD.
+
+Mọi báo cáo tiếp theo nên nêu ngắn: phase/PR hiện hành → nghĩa vụ đang xử lý → kết quả/bằng chứng → blocker (nếu có) → một bước kế tiếp. Không tạo thêm tài liệu cho chính định dạng báo cáo này.
+
+## 6. Nguồn thẩm quyền bất biến
+
+- [Charter v0.2 — §07–09](https://github.com/minhtri22/icc/blob/190eaead46f0743ee61f6c1635b1368adb56b0af/docs/NEURAL_FOUNDATIONS_CHARTER_V02_TARGETED_SUCCESSOR_VI.md)
+- [F0-R Roadmap Reassessment](https://github.com/minhtri22/icc/blob/190eaead46f0743ee61f6c1635b1368adb56b0af/docs/ICC_F0_R_ROADMAP_REASSESSMENT_V01_VI.md)
+- [F0 Final Closeout](https://github.com/minhtri22/icc/blob/190eaead46f0743ee61f6c1635b1368adb56b0af/docs/ICC_F0_FINAL_DISTINCT_ACCEPTANCE_AND_CLOSEOUT_RECEIPT_V01_VI.md)
+- [Scientific Precode CC03 V02](https://github.com/minhtri22/icc/blob/f32fa24f342d19e4d86e9e7b09115c19b64cfcf4/docs/ICC_F0_6_CC03_SCIENTIFIC_PRECODE_V02_VI.md)
+- [F1 Opening Contract — PR01–PR07](https://github.com/minhtri22/icc/blob/94426c8a69ae6edc81553d047fdd3d20b33b4e6e/docs/ICC_F1_PRIMITIVE_RESEARCH_OPENING_CONTRACT_V01_VI.md)
+- [L1 Formal Acceptance](https://github.com/minhtri22/icc/blob/da4ddb007ec58ab07e1c0944d2ba954c330ff1f2/docs/ICC_F1_PR03_V03_L1_FORMAL_ACCEPTANCE_AND_L2_ADMISSION_PREREQUISITE_SETTLEMENT_RECEIPT_V01_VI.md)
+- [Manifest V03](https://github.com/minhtri22/icc/blob/63583e00e4263f4f495541cbed7349b2d8aa4dd5/docs/ICC_F1_PR03_CC03_NON_ROSTER_FIXTURE_MANIFEST_V03.json)
+- [H2 Formal Owner Acceptance](https://github.com/minhtri22/icc/blob/f832b022c4eba07ae9de9386749eb6b624bcab17/docs/ICC_F1_PR03_L2_H2_PROSPECTIVE_CONTRACT_FORMAL_OWNER_ACCEPTANCE_RECEIPT_V01_VI.md)
+- [C Owner Manual Acceptance & Admission Settlement](https://github.com/minhtri22/icc/blob/3422485be758726436b72cb370783aac6673e2fc/docs/ICC_F1_PR03_L2_H2_C_OWNER_MANUAL_ACCEPTANCE_AND_ADMISSION_SETTLEMENT_RECEIPT_V01_VI.md)
+
+Nếu cách diễn đạt trong roadmap khác exact source, exact approved source và Owner receipt tương ứng có hiệu lực; chỉ sửa diễn đạt cần thiết, không tự thay đổi hợp đồng.
+
+**ICC — Science of Building Intelligence.**
