@@ -27,6 +27,8 @@ def rounded_decimal(value):
 def exp_shift(x):
     if not math.isfinite(x) or x > 0:
         raise ArithmeticError("invalid max-shift operand")
+    if x == 0.0:
+        return 1.0
     if x < -800.0:
         return 0.0
     return rounded_decimal(Context(prec=90).exp(Decimal.from_float(x)))
