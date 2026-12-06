@@ -1,0 +1,41 @@
+{
+  "schema": "icc-pr05-preacquisition-correction/1",
+  "decision": "OWNER_CORRECTION_APPROVED",
+  "owner_decision": "Owner approved pre-acquisition invocation correction in ICC conversation on 2026-12-06; preserve original scientific grant, protocol, total budget; only first scientific acquisition; no scientific retry; TEST LOCKED.",
+  "owner_grant_sha256": "6694be3503d27c6a12c4dc841bd843a7e6d37646e933f6c969c2a530bd745b17",
+  "original_integration_candidate": "65e33fe603e5bb30ff55aca71756a8da1b7b2190",
+  "correction_candidate": "250dafad12f26e93ae7e664477cafc3419136986",
+  "controller_sha256": "c566f510b2797c470517db62bd11b244edaac52ebc24a512c703c526e54d26a7",
+  "prior_terminal_sha256": "8d31f7d69dab7f0d9aff96bc4814617517f27dfd9c9f8c9fdae261e8f23621b6",
+  "prior_stderr_sha256": "de5cd04c34ffc3bcefdf5266ac312353c0f03474a79164cc4c48af6099533ae6",
+  "prior_seconds": 0.7695128,
+  "prior_control_bytes": 6111,
+  "prior_learner_bytes": 0,
+  "scientific_runs_started": 0,
+  "scientific_retry": 0,
+  "test": "LOCKED",
+  "heldout_release_authorized": false,
+  "scientific_grant_changed": false,
+  "correction_count_limit": 1,
+  "acceptance": {
+    "scope": "AUTHOR_SCOPED_NO_MODEL",
+    "job": "rjob_c2e9f9b4da32edfc9d9c8cbfe1f82ed7",
+    "terminal_event": 6222,
+    "exit_code": 0,
+    "fixture_sha256": "00809a2f03f462969ab04e8e12840572766cd3b342748fb227e657a7b86a2a5a",
+    "witness": [
+      "POWERSHELL_PARSER",
+      "PRIOR_WALL_CHARGE",
+      "ARCHIVE_AND_MARKER",
+      "PRIOR_ARTIFACT_CHARGE",
+      "NEW_CONTROL_CHARGE",
+      "CREATE_NEW_MARKER_DENIES_REPEAT",
+      "ACTUAL_REPEAT_GUARD",
+      "TERMINAL_BYTE_RESERVE",
+      "LEARNER_CAP"
+    ],
+    "limitation": "Synthetic isolated directory; ACL check mocked in transition fixture; real custody, original control artifact roster/hash and exact authority prechecks must pass at Owner execution. No model or private inputs; not a distinct independent acceptance. No-model technical QA external to private acquisition allocation."
+  },
+  "transition": "Create-new consumed marker, then same-parent archive move with hash readback; never delete or overwrite prior evidence. No second correction if interrupted.",
+  "execution": "OWNER_MANUAL; only absolute GrantPath and CorrectionReceiptPath; no parallel invocation; cumulative observed budgets include prior invocation and correction execution."
+}
