@@ -1,0 +1,80 @@
+{
+  "schema": "icc-cc03/pr06-owner-manual-binding-qualification/1",
+  "operation": "ICC_PR06_MINIMAL_EVALUATION_INTEGRATION_AND_TEST_ADMISSION_SETTLEMENT",
+  "date": "2026-12-06",
+  "parent": "724f3702086f53ccf8a959e6c934ede10a36b8ba",
+  "source_candidate": "8194b14669d17931771ee9e2c300309fad655836",
+  "status": "PASS_SCOPED_AUTHOR_NO_MODEL",
+  "owner_scope": "Owner accepted exact 724f successor, existing seven-case qualification and ac39cb50 proposal design; actual owner-manual supervisor binding only, TEST remains locked.",
+  "source_pins": {
+    "cc03/pr06_owner_manual.py": {
+      "bytes": 33007,
+      "sha256": "23692ed457f8086d28c084ed330aa07858e87789f4488fffbdd10e388b9c174e"
+    },
+    "cc03/pr06_owner_manual_no_model.py": {
+      "bytes": 8074,
+      "sha256": "eb5a3a3a4885e1eb8961f1d1b32289882e42f415547ccc29ee23ba2ca39c3d80"
+    },
+    "docs/ICC_F1_PR06_OWNER_MANUAL_BINDING_MANIFEST_V01.json": {
+      "bytes": 951,
+      "sha256": "2ab5f946849250f748b0d005168f955ac114f28f00d3c95dccb3dd2213cc2979"
+    }
+  },
+  "source_custody": "Exact CAS and full EOF content/digest readback for 3 added paths; original V04 and proposal source/runtime pins verified by targeted fixture. Byte-level binding, not checked-out successor Git HEAD.",
+  "machine": "Machine-1",
+  "task_id": "tsk_94e53238c245a9076f934f19",
+  "connection": "Primary",
+  "initial_candidate": {
+    "source_commit": "050715876802d9a7dde8c8f922f7c9ac82d5b8da",
+    "tests_passed": 6,
+    "job": "rjob_a74f81249fafec7301e23400b439f858",
+    "terminal_event": 6282,
+    "disposition": "Superseded only by added preflight receipt byte charge and local path guard."
+  },
+  "final_execution": {
+    "argv": [
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-I",
+      "-S",
+      "-B",
+      "cc03/pr06_owner_manual_no_model.py",
+      "2ab5f946849250f748b0d005168f955ac114f28f00d3c95dccb3dd2213cc2979"
+    ],
+    "job": "rjob_f42e2471ff55ff6821e1f55424fc48f7",
+    "node_job": "job_5d54d2d5846ffca0dd18f531b74fa196",
+    "terminal_event": 6284,
+    "state": "SUCCEEDED",
+    "exit_code": 0,
+    "acked_event_id": 0,
+    "stdout_eof": true,
+    "stderr_eof": true,
+    "stdout": "NO_MODEL NO_PRIVATE_CUSTODY NO_TEST\r\n",
+    "stderr": "test_exact_source_and_runtime (__main__.BindingChecks.test_exact_source_and_runtime) ... ok\r\ntest_observed_direct_process_and_post_exit_bytes (__main__.BindingChecks.test_observed_direct_process_and_post_exit_bytes) ... ok\r\ntest_predecessor_only_metadata_and_digests (__main__.BindingChecks.test_predecessor_only_metadata_and_digests) ... ok\r\ntest_prior_preflight_bytes_charged_once (__main__.BindingChecks.test_prior_preflight_bytes_charged_once) ... ok\r\ntest_release_plan_stable_and_observed_scope (__main__.BindingChecks.test_release_plan_stable_and_observed_scope) ... ok\r\ntest_single_use_and_role_order (__main__.BindingChecks.test_single_use_and_role_order) ... ok\r\ntest_timeout_and_observed_output_breach_retained (__main__.BindingChecks.test_timeout_and_observed_output_breach_retained) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 7 tests in 1.168s\r\n\r\nOK\r\n",
+    "stdout_sha256": "1225cccfc888841655562398a356be02eaba621f066160217ff8f23b8af03649",
+    "stderr_sha256": "e7ee516d3c2c95f18af2a433d27363fc168877d46f072c6f74771a3769fee357",
+    "unittest_seconds": 1.168
+  },
+  "tests": [
+    "exact_source_and_runtime",
+    "observed_direct_process_and_post_exit_bytes",
+    "predecessor_only_metadata_and_digests",
+    "prior_preflight_bytes_charged_once",
+    "release_plan_stable_and_observed_scope",
+    "single_use_and_role_order",
+    "timeout_and_observed_output_breach_retained"
+  ],
+  "passed": 7,
+  "failed": 0,
+  "prior_qualification": "7/7 PASS from 724f successor preserved; not rerun.",
+  "scientific_counts": {
+    "actual_model_forwards": 0,
+    "optimizer_updates": 0,
+    "training_runs": 0,
+    "private_heldout_payload_reads": 0,
+    "private_originals_read_by_Core": 0
+  },
+  "assurance": "Scientific Pilot B; direct sequential processes and file high-water only; actual role custody not yet checked. Synthetic observer uses real benign Windows child processes, no model. No hard enforcement, full process tree, exact cumulative I/O/writes, FP register, OS role separation or independent reviewer attestation. Actual read-only Owner preflight required before exact release digest and separate TEST grant. No live scientific feasibility claim.",
+  "preflight": "PENDING_OWNER_MANUAL",
+  "test": "LOCKED",
+  "execution_authorized": false
+}
