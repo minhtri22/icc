@@ -1,0 +1,92 @@
+{
+  "schema": "icc-cc03/pr06-targeted-no-model-qualification/1",
+  "date": "2026-12-06",
+  "operation": "ICC_PR06_MINIMAL_EVALUATION_INTEGRATION_AND_TEST_ADMISSION_SETTLEMENT",
+  "status": "PASS_SCOPED_AUTHOR_NO_MODEL",
+  "source_commit": "07eee52dd9db2258d6c7987de759f1f362cb5c9c",
+  "parent": "fed80342060068478afb6f69fe2eae2a8b37705b",
+  "workspace": {
+    "machine": "Machine-1",
+    "connection": "Primary",
+    "existing_task": "tsk_94e53238c245a9076f934f19",
+    "project": "prj_e41d10043c0e87d137ff9dcb",
+    "device": "dev_dd73ebfa742f468f2d212bade88c175b",
+    "observed_checkout_head": "7f68e91b74ae18301844fbcf10648035f69cec18",
+    "qualification_input": "Exact added file bytes written and verified with compare-and-set. Test rehashed all V04 files declared by its manifest, the exact PR05 closeout and the exact Owner PR06 scope proposal. The qualification ran against this file set in the pre-existing task, not against a checked-out successor commit."
+  },
+  "staged_source": {
+    "cc03/pr06_control.py": {
+      "bytes": 16454,
+      "sha256": "952ab019fc6d25ffbfd27a70143a492a7c503d007f8c13d6e87ce89bfa16e100"
+    },
+    "cc03/pr06_custody.py": {
+      "bytes": 1239,
+      "sha256": "aea4ea093ae6a3d54b655f5ed37e4cda6510deb907a073f7fed682c12a2900c2"
+    },
+    "cc03/pr06_evaluate.py": {
+      "bytes": 3005,
+      "sha256": "a7ca90db884753de1d2fcdbb682ed890015443bce1598ca4a782ed660cdb8a6e"
+    },
+    "cc03/pr06_no_model.py": {
+      "bytes": 15549,
+      "sha256": "a5c2f0c4b23a6118b8168ff5579f477001bd436575a5dd222dfbd7bef0152687"
+    },
+    "cc03/pr06_verify.py": {
+      "bytes": 1761,
+      "sha256": "cd766b40871d9d46dbbfc8097046e7322ed2f87cf63841451705c958cef005d0"
+    }
+  },
+  "execution": {
+    "argv": [
+      "python",
+      "-B",
+      "-m",
+      "cc03.pr06_no_model"
+    ],
+    "cwd": ".",
+    "proxy_job_id": "rjob_45ec44b0162a72ada8ddb9222ebbda20",
+    "node_job_id": "job_8e0419548f565e57fd2f6e934079e8ce",
+    "terminal_event_id": 6276,
+    "state": "SUCCEEDED",
+    "exit_code": 0,
+    "terminal_cache_acked_event_id": 0,
+    "runtime": "CPython 3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "unittest_seconds": 1.929,
+    "readback_eof": true
+  },
+  "tests": {
+    "passed": 7,
+    "failed": 0,
+    "names": [
+      "test_corrupted_panel_invalidates_its_dependents",
+      "test_frozen_sources_and_published_scope",
+      "test_overrun_only_one_dispatch_and_terminal",
+      "test_preventive_reservation_stop_before_access",
+      "test_six_checkpoints_and_all_contrasts",
+      "test_ungranted_and_bad_chronology_open_nothing",
+      "test_valid_negative_and_ties_are_retained"
+    ],
+    "planned_checkpoint_slots": 6,
+    "successful_fixture_stub_calls": 864,
+    "contrasts_per_valid_checkpoint": 268
+  },
+  "observed_boundary": {
+    "model_forwards": 0,
+    "optimizer_updates": 0,
+    "train_runs": 0,
+    "scientific_runs_dispatched": 0,
+    "private_heldout_reads": 0,
+    "test": "LOCKED"
+  },
+  "evidence": {
+    "stdout": "{\"heldout_access\": 0, \"live_model_forwards\": 0, \"platform\": \"Windows-11-10.0.26300-SP0\", \"runtime\": \"3.12.10\", \"scope\": \"synthetic fixtures only\"}\r\n",
+    "stderr": "test_corrupted_panel_invalidates_its_dependents (__main__.Qualification.test_corrupted_panel_invalidates_its_dependents) ... ok\r\ntest_frozen_sources_and_published_scope (__main__.Qualification.test_frozen_sources_and_published_scope) ... ok\r\ntest_overrun_only_one_dispatch_and_terminal (__main__.Qualification.test_overrun_only_one_dispatch_and_terminal) ... ok\r\ntest_preventive_reservation_stop_before_access (__main__.Qualification.test_preventive_reservation_stop_before_access) ... ok\r\ntest_six_checkpoints_and_all_contrasts (__main__.Qualification.test_six_checkpoints_and_all_contrasts) ... ok\r\ntest_ungranted_and_bad_chronology_open_nothing (__main__.Qualification.test_ungranted_and_bad_chronology_open_nothing) ... ok\r\ntest_valid_negative_and_ties_are_retained (__main__.Qualification.test_valid_negative_and_ties_are_retained) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 7 tests in 1.929s\r\n\r\nOK\r\n"
+  },
+  "limitations": [
+    "Phép thử dùng checkpoint nhân tạo và hàm giả lập logits. Phân hoạch giả lập khác mọi phân hoạch PR04 hợp lệ.",
+    "Giới hạn tài nguyên và quyền truy cập được kiểm tra bằng quan sát giả lập. Chưa xác nhận giới hạn cứng, quyền hệ điều hành, chế độ FP hoặc dấu vết thư viện của một tiến trình đánh giá thật.",
+    "Receipt và nhật ký PR05 riêng tư, checkpoint thật và TEST không được mở lại trong qualification. Các kết luận PR05 được kế thừa trong đúng phạm vi.",
+    "State SUCCEEDED và log EOF xác nhận job kiểm thử. Terminal cache có acked_event_id bằng 0 và không được dùng làm attest độc lập về quá trình thực thi live."
+  ]
+}
