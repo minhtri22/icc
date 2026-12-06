@@ -1,0 +1,30 @@
+{
+  "schema": "icc-cc03/pilot-pr05-owner-grant/1",
+  "phase": "PR05",
+  "decision": "PENDING_OWNER_APPROVAL",
+  "acquisition_authorized": false,
+  "learner_delivery_authorized": false,
+  "test": "LOCKED",
+  "authority": "4c836df97ff1fbc352791038a9cd643759906084",
+  "candidate": "7f68e91b74ae18301844fbcf10648035f69cec18",
+  "public_receipt": "8f964e0e80e2731c51b6a2fab3a6cb19892318478ee6f6e5a4ae32ca94fa18a4",
+  "train_seal": "0426e942acc9c8628b21859e2e38a79da3aa6de16227bad488dd49b5810e8079",
+  "audit_seal": "8419fce5c5cfb95a0e8814e8d9d05226ec5728b5332db56fa263b6cf480c8800",
+  "integration_acceptance": "cbb3b7a1dd43b21ce559e4481a3e3d0b5cc08aee3e54b2874c09f69466e922fd",
+  "integration_candidate": "65e33fe603e5bb30ff55aca71756a8da1b7b2190",
+  "integration_source": {
+    "cc03/pilot_admission.py": "a34248938f5b623583a5f6728bbb9f2e00f873e489a51bd36c8ba9b9c1466eec",
+    "cc03/pilot_learner.py": "2d8e70a3b05a25a9923529200f2cd3460be448812a6ae323b673bfcaf7441720",
+    "cc03/pilot_acquisition.ps1": "2029bf91073a3e3909c256931637a5f5d173359cae282cc53bdf65a43c3acf8c"
+  },
+  "preparation_charge_seconds": 90,
+  "acquisition_cap_seconds": 1500,
+  "evaluation_reserve_seconds": 210,
+  "preparation_byte_charge": 4194304,
+  "acquisition_byte_cap": 201326592,
+  "evaluation_byte_reserve": 62914560,
+  "terminal_reserve_ns": 15000000000,
+  "terminal_byte_reserve": 1048576,
+  "step_reserve_ns": 5000000000,
+  "ghi_chu": "Chỉ là đề xuất, không phải grant. Owner phải phê duyệt riêng exact đề xuất; đồng bộ và đọc lại exact source trước khi chạy. Không cấp TEST; không tăng ngân sách; không retry."
+}
