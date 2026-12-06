@@ -38,7 +38,7 @@ function CheckPrivate([string]$p){
         if($ace.AccessControlType -eq 'Allow'){Need ($ace.IdentityReference.Value -in $Allowed) 'Unexpected private allow principal'}
     }
 }
-function Measure {
+function MeasurePilotArtifacts {
     $live=0L;$learnerLive=0L;$controlLive=0L
     foreach($r in @($Control,$Learner)){
         if(-not (Test-Path -LiteralPath $r)){continue}
@@ -64,7 +64,7 @@ function CheckRoom($u,[long]$reserve){
 # Logs stay in private control allocation; no raw TRAIN data is printed.
 function RunStage([string]$Name,[string[]]$Arguments,[string]$Working,[double]$Limit,[double]$GlobalDeadline){
     Need ($Watch.Elapsed.TotalSeconds -lt $GlobalDeadline) 'No stage time remains'
-    CheckRoom (Measure) 1048576
+    CheckRoom (MeasurePilotArtifacts) 1048576
     $info=[Diagnostics.ProcessStartInfo]::new()
     $info.FileName=$Python
     $info.Arguments=(($Arguments | ForEach-Object {Q $_}) -join ' ')
@@ -100,7 +100,7 @@ function RunStage([string]$Name,[string[]]$Arguments,[string]$Working,[double]$L
                 $p.Refresh();$rss=[long]$p.WorkingSet64;$pk=[long]$p.PeakWorkingSet64;$th=[int]$p.Threads.Count
                 $peak=[Math]::Max($peak,$pk);$threads=[Math]::Max($threads,$th)
             }catch{if($p.HasExited){break}else{throw}}
-            $u=Measure
+            $u=MeasurePilotArtifacts
             $qpc=[Diagnostics.Stopwatch]::GetTimestamp()
             if($samples -eq 0){$firstSample=$now;$maxGap=$now-$begin}else{$maxGap=[Math]::Max($maxGap,$now-$lastSample)}
             $lastSample=$now;$samples++
@@ -133,7 +133,7 @@ function RunStage([string]$Name,[string[]]$Arguments,[string]$Working,[double]$L
     try{
         Need ($started -and $exited -and $exit -eq 0 -and $samples -gt 0) 'Missing successful process terminal or observations'
         Need ($end-$begin -le $Limit -and $end -le $GlobalDeadline) 'Stage terminal deadline exceeded'
-        CheckRoom (Measure) 1048576
+        CheckRoom (MeasurePilotArtifacts) 1048576
         Need ((Get-Item -LiteralPath $out).Length -le 65536) 'Unexpected process summary size'
     }catch{if($null -eq $fault){$fault=$_.Exception.Message}}
     if($null -ne $lastSample){$maxGap=[Math]::Max($maxGap,$end-$lastSample)}
@@ -168,9 +168,10 @@ try{
     $Records+=@($r.Record);Need ($null -eq $r.Fault) 'CLOCK failed'
     $ClockNs=[long](Get-Content -LiteralPath $r.OutputPath -Raw)
     Need ($ClockNs -gt 0) 'Clock observation invalid'
-    # End observation gives conservative shared deadline; 30 s reserved for
-    # controller readback/terminal, plus learner's 15 s within its own deadline.
-    $Deadline=$ClockNs+[long]((1470-$Watch.Elapsed.TotalSeconds)*1000000000)
+    # End observation gives conservative shared deadline. Learner ends by 1460 s;
+    # readback ends by 1480 s; 5 s control overhead and 15 s terminal reserve remain.
+    # The learner's own 15 s terminal reserve is inside its deadline.
+    $Deadline=$ClockNs+[long]((1460-$Watch.Elapsed.TotalSeconds)*1000000000)
     $Stage='ADMISSION'
     $r=RunStage 'ADMISSION' @('-I','-S','-B',(Join-Path $PSScriptRoot 'pilot_admission.py'),$Repo,$Root,$GrantPath,$GrantSHA256,([string]$Deadline)) $Control 15 1460
     $Records+=@($r.Record);Need ($null -eq $r.Fault) 'ADMISSION failed'
@@ -179,13 +180,13 @@ try{
     CheckPrivate $Learner;CheckPrivate (Join-Path $Learner 'cc03')
     Need ((HashFile (Join-Path $Learner 'permit.json')) -ceq $D.permit_sha256) 'Permit readback'
     Need (Test-Path -LiteralPath (Join-Path $Control 'admission.json') -PathType Leaf) 'Admission receipt absent'
-    Need ($Watch.Elapsed.TotalSeconds+15+($Grant.step_reserve_ns/1000000000) -lt 1470) 'Insufficient learner reserve'
+    Need ($Watch.Elapsed.TotalSeconds+15+($Grant.step_reserve_ns/1000000000) -lt 1460) 'Insufficient learner reserve'
     $Stage='LEARNER'
-    $r=RunStage 'LEARNER' @('-I','-S','-B',(Join-Path $Learner 'pilot_learner.py'),$D.permit_sha256) $Learner 1470 1470
+    $r=RunStage 'LEARNER' @('-I','-S','-B',(Join-Path $Learner 'pilot_learner.py'),$D.permit_sha256) $Learner 1460 1460
     $Records+=@($r.Record);Need ($null -eq $r.Fault) 'LEARNER failed; preserve reached work'
     $Stage='READBACK'
-    Need ($Watch.Elapsed.TotalSeconds -lt 1470) 'Readback reserve exhausted'
-    $r=RunStage 'READBACK' @('-I','-S','-B',(Join-Path $PSScriptRoot 'pilot_admission.py'),'verify',$Repo,$Learner,$Control,$GrantSHA256,$D.permit_sha256) $Control 20 1490
+    Need ($Watch.Elapsed.TotalSeconds -lt 1460) 'Readback reserve exhausted'
+    $r=RunStage 'READBACK' @('-I','-S','-B',(Join-Path $PSScriptRoot 'pilot_admission.py'),'verify',$Repo,$Learner,$Control,$GrantSHA256,$D.permit_sha256) $Control 20 1480
     $Records+=@($r.Record);Need ($null -eq $r.Fault) 'READBACK failed'
     $Verified=Get-Content -LiteralPath $r.OutputPath -Raw | ConvertFrom-Json
     Need ($Verified.test -ceq 'LOCKED' -and $Verified.verified_sha256 -ceq (HashFile (Join-Path $Control 'verified-acquisition.json'))) 'Verified acquisition binding'
@@ -203,9 +204,9 @@ try{
 # gate must bind the exact receipt SHA to the observed post-write witness.
 try{
     if(-not $ControlCreated){throw 'No authorized control allocation; no work launched'}
-    $u=Measure
+    $u=MeasurePilotArtifacts
     CheckRoom $u 1048576
-    Need ($Watch.Elapsed.TotalSeconds -lt 1495) 'Terminal reserve exhausted'
+    Need ($Watch.Elapsed.TotalSeconds -le 1485) 'Terminal reserve exhausted'
     $workerPath=Join-Path $Learner 'worker-terminal.json'
     $workerHash=if(Test-Path -LiteralPath $workerPath){HashFile $workerPath}else{$null}
     $admissionPath=Join-Path $Control 'admission.json'
@@ -219,7 +220,7 @@ try{
     $hash=HashFile $path
     $actual=[IO.File]::ReadAllBytes($path)
     Need ([Convert]::ToBase64String($actual) -ceq [Convert]::ToBase64String($data)) 'Terminal readback mismatch'
-    $final=Measure;CheckRoom $final 0
+    $final=MeasurePilotArtifacts;CheckRoom $final 0
     $elapsed=$Watch.Elapsed.TotalSeconds
     Need ($elapsed -le 1500) 'Terminal time cap exceeded'
     # Mandatory separate observation, emitted only after receipt and accounting.

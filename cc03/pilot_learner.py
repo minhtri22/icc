@@ -71,6 +71,7 @@ def run(root, permit_digest):
     seed_states = {str(s):{"status":"NOT_STARTED","attempted":0,"completed":0,
                            "reason":"not reached"} for s in SEEDS}
     stop = None
+    unit_started = None
     current_seed = None
     status, reason = "INVALID", "worker interrupted"
     def event(kind, **fields):
@@ -84,6 +85,7 @@ def run(root, permit_digest):
             os.fsync(f.fileno())
         return sequence
     def reserve(bound, seed, update, action, output=65536):
+        nonlocal unit_started
         causes = []
         used = disk_used()
         now = time.monotonic_ns()
@@ -96,6 +98,7 @@ def run(root, permit_digest):
                   binding_caps=causes, now_ns=now, live_bytes=used,
                   attempted_updates=attempted, completed_updates=completed)
             return causes
+        unit_started = now
         event("RESERVATION", seed=seed, update=update, action=action,
               bound_ns=bound, artifact_bound=output, deadline_ns=deadline, now_ns=now, live_bytes=used,
               attempted_updates=attempted, completed_updates=completed)
@@ -134,7 +137,7 @@ def run(root, permit_digest):
                 ss.update(status="WITHHELD",reason=reason)
                 break
             ss.update(status="IN_PROGRESS",reason=None)
-            init_started = time.monotonic_ns()
+            init_started = unit_started
             event("INITIALIZATION_START", seed=seed, update=0)
             state = reference.initialize(seed)
             previous = checkpoint(seed, 0, state)
@@ -153,7 +156,7 @@ def run(root, permit_digest):
                 require(attempted < MAX_UPDATES and completed == attempted, "work cap/order")
                 attempted += 1
                 ss["attempted"] += 1
-                begin = time.monotonic_ns()
+                begin = unit_started
                 event("OPTIMIZER_START", seed=seed, update=step, parameters=previous, state_sha256=previous_state, attempted_rows=attempted*96, attempted_updates=attempted)
                 loss, candidate = reference.update(state, rows, y, step)
                 after = sha(struct.pack("<1922d", *candidate[0]))
@@ -176,7 +179,7 @@ def run(root, permit_digest):
                 stop = {"seed":seed,"update":2000,"withheld":"FINAL_SEAL","binding_caps":caps}
                 ss.update(status="RESOURCE_LIMIT_UNRESOLVED",reason=reason)
                 break
-            seal_started = time.monotonic_ns()
+            seal_started = unit_started
             checkpoint(seed, 2000, state)
             event("ACQUISITION_TERMINAL", seed=seed, update=2000, status="COMPLETE", initial_seal=initial, final_seal=seals[-1]["receipt"])
             require(time.monotonic_ns()-seal_started <= step_ns, "final seal reserve overrun")
