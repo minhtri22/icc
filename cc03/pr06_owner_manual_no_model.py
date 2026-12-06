@@ -105,6 +105,18 @@ class BindingChecks(unittest.TestCase):
         v["closure"]["sequence"]=18021
         with self.assertRaises(PermissionError):m.release_plan(p,v04,MANIFEST_SHA,"e"*64,m.canonical(v),m.canonical(a))
 
+    def test_prior_preflight_bytes_charged_once(self):
+        run=self.root/"control-pr06"
+        sup=m.OwnerSupervisor(m.REPO,self.root,run,MANIFEST_SHA,"a"*64,{}, {},time.monotonic_ns(),1234)
+        live,high=sup._measure()
+        self.assertEqual((live,high),(0,1234))
+        run.mkdir()
+        m.write(run/"new.bin",b"abc")
+        self.assertEqual(sup._measure(),(3,1237))
+        self.assertEqual(sup._measure(),(3,1237))
+        with self.assertRaises(PermissionError):
+            m.OwnerSupervisor(m.REPO,self.root,run,MANIFEST_SHA,"a"*64,{}, {},time.monotonic_ns(),0)
+
     def monitor(self,stage,code,wall=3*m.NS,byte_bound=m.MIB):
         return m.monitor_stage([sys.executable,"-I","-S","-B","-c",code],os.environ.copy(),
             self.root,self.marker,self.seen,stage,wall,byte_bound,time.monotonic_ns(),sum(self.seen.values()))

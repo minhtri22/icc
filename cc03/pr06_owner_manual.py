@@ -44,6 +44,8 @@ def sha(x):
 
 def ordinary(path, directory=False, single_link=False):
     need(path.is_absolute() and ".." not in path.parts, "absolute ordinary path required")
+    if os.name=="nt":
+        need(len(path.drive)==2 and path.drive[1]==":" and all(":" not in p for p in path.parts[1:]),"local drive path required")
     for p in (*reversed(path.parents),path):
         st=p.lstat()
         is_dir=p!=path or directory
@@ -437,12 +439,13 @@ def monitor_stage(argv,env,root,marker,seen,stage,wall_bound,byte_bound,started,
     return record
 
 class OwnerSupervisor:
-    def __init__(self,repo,private,root,binding_sha,grant_sha,authority,report,started):
+    def __init__(self,repo,private,root,binding_sha,grant_sha,authority,report,started,prior_report_bytes):
         self.repo,self.private,self.root=repo,private,root
         self.binding_sha,self.grant_sha=binding_sha,grant_sha
         self.authority,self.report,self.started=authority,report,started
         self.marker=private/"pr06-release-consumed.json"
-        self.seen={};self.charged_bytes=0;self.active=False
+        need(type(prior_report_bytes) is int and 0<prior_report_bytes<=MIB,"bounded original preflight receipt bytes required")
+        self.seen={"prior_preflight_report":prior_report_bytes};self.charged_bytes=0;self.active=False
 
     def bind(self,release,root):
         need(root==self.root and sha(canonical(release))==self.report["release_sha256"],"release drift")
@@ -546,7 +549,7 @@ def main():
              and g["evaluation_execution_authorized"] is True
              and g["proposal_sha256"]==PROPOSAL_SHA
              and g["binding_manifest_sha256"]==a.binding_sha256,"exact live authority missing")
-        prior_raw=read(a.preflight_report,g["preflight_report_sha256"])
+        prior_raw=read(a.preflight_report,g["preflight_report_sha256"],MIB)
         prior=json.loads(prior_raw)
         charge=g["preflight_charge_ns"]
         need(canonical(prior)==prior_raw and prior["status"]=="PREFLIGHT_PASS_TEST_LOCKED"
@@ -568,7 +571,7 @@ def main():
     need(time.monotonic_ns()-started+45*NS<=210*NS,"insufficient cumulative live and terminal reserve")
     authority.update(grant=grant,trusted_grant_sha256=a.grant_sha256)
     from cc03 import pr06_control
-    supervisor=OwnerSupervisor(REPO,private,root,a.binding_sha256,a.grant_sha256,authority,report,started)
+    supervisor=OwnerSupervisor(REPO,private,root,a.binding_sha256,a.grant_sha256,authority,report,started,len(prior_raw))
     result=pr06_control.run(root,supervisor,**authority)
     live,high=supervisor._measure()
     elapsed=time.monotonic_ns()-started
@@ -576,7 +579,8 @@ def main():
     witness={"schema":"icc-cc03/pr06-postwrite-witness/1","terminal_sha256":result["terminal_sha256"],
              "status":result["status"] if ok else "INVALID","elapsed_ns":elapsed,"observed_file_high_water":high,
              "live_bytes":live,"release_sha256":report["release_sha256"],"grant_sha256":a.grant_sha256,
-             "retry":0,"prior_preflight_charge_ns":charge,"direct_worker_active":supervisor.active,**FLAGS}
+             "retry":0,"prior_preflight_charge_ns":charge,"prior_preflight_report_bytes":len(prior_raw),
+             "direct_worker_active":supervisor.active,**FLAGS}
     print("PR06 POSTWRITE WITNESS: "+canonical(witness).decode("ascii").rstrip())
     need(witness["status"]=="COMPLETE","PR06 incomplete; no retry")
 
