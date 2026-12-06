@@ -1,0 +1,135 @@
+{
+  "schema": "icc-cc03/pr07-distinct-scientific-acceptance-handoff/1",
+  "date": "2026-12-06",
+  "operation": "ICC_PR07_DISTINCT_SCIENTIFIC_ACCEPTANCE_AND_F1_CONSOLIDATION",
+  "status": "OWNER_ADMITTED_DISTINCT_REVIEW_PENDING",
+  "publication_role": "AUTHOR_HANDOFF_NOT_REVIEWER_B_ACCEPTANCE",
+  "parent": "1bc3ca5701cbbf737c67e786419558964d47789b",
+  "owner_approval": {
+    "scope": "Distinct scientific acceptance via Reviewer B and OWNER_MANUAL, Scientific Pilot B; combine actual evidence review, consolidation and F1 disposition; preserve reported scoped negative; no training, retry, F2 or infrastructure research",
+    "accepted_readback_settlement_sha256": "bf90bc65a8d4f3a876e3eaa0a147c9b0463366ea3db455257b248cb24c4981fe"
+  },
+  "authority": {
+    "scientific_precode_commit": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+    "scientific_precode_sha256": "e78dde9a428882f0262f1fb4fcc2dec454976d27fb9bd8cf8de2bcce1dc1a844",
+    "pilot_b_addendum_commit": "4c836df97ff1fbc352791038a9cd643759906084",
+    "pr05_closeout_sha256": "c496d4fc0c73b2b1258a54a90c8ccfda2043a9957941e156cf6b9430bb83208d",
+    "approved_final_proposal_sha256": "ebc230e421d5c1e7157085f8822f04977fafa3da176ddc3b69a75d7c5f85c73e",
+    "owner_grant_sha256": "50676dd16609550de4163cb1d66cc0a89c6a959c1f4d43c603a4b4904632f396",
+    "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+    "terminal_seal_sha256": "d057cc2a8d58ca20902c5b6ca2b09f6ec79d3b3e236886ef674195361676be3e",
+    "terminal_member_sha256": "4c9ceac33a1c96e66cbb119d496827acccd80822f151e4df78da1f2a1bb20815",
+    "outcome_sha256": "0f376d2f4e7c945ecea05040aa3a18d6d45917733ddf9da58e1bec83d467c84e",
+    "scientific_readback_sha256": "eb963e515f31eb919cd041ddff014081846390d47b38db0e86397e4c9f802b30",
+    "preflight_report_sha256": "2f99c1bcf7ae995c5853a33be8f1c5075230e2fd2f1d7ebdd920b108deb1ae50"
+  },
+  "custody": {
+    "route": "OWNER_MANUAL only; prior distinct procedural review model; no separate authenticated identity or OS isolation claim",
+    "workspace": "ICC existing Machine-1 workspace",
+    "private_root": "%LOCALAPPDATA%/ICC_CC03_PILOT_PR04_V01",
+    "evaluation_root": "control-pr06",
+    "original_terminal": "control-pr06/terminal/seal.json, terminal.json, outcome.json",
+    "role_evidence": "control-pr06 stage start/complete/monitor/log records, released-panels.json, pred-{seed}-{update}/{train,test}/, verify-{seed}-{update}/",
+    "single_use_marker": "pr06-release-consumed.json",
+    "predecessor": "control-pr05, learner-pr05, control-pr05-invalid-8d31f7d6; prior acceptance not reopened; only material preservation/dependency checks",
+    "data_boundary": "Review existing authorized evaluation records locally; no raw keys, labels, features, predictions, roster, checkpoints or per-row correctness exported. No new TEST release, no raw roster read unless strictly necessary under existing Owner-approved verifier custody; no learner access. Return only safe aggregate counts, chronology, hashes, resource observations, dispositions."
+  },
+  "review_obligations": [
+    {
+      "id": "R01",
+      "scope": "Authority, preflight and single-use custody",
+      "required": "Exact grant, release and consumed marker; original preflight report and original postwrite witness; PR05 closure, six checkpoints and three seed terminals bound before release; source/runtime pins; verify original terminal seal and outcome binding."
+    },
+    {
+      "id": "R02",
+      "scope": "Role chronology and prediction custody",
+      "required": "All 8 sequential role stages; all twelve prediction seals for six scheduled checkpoints before independent verification; sealed bytes and provenance, no labels in evaluator projection, no training/feedback/retry. Check actual stage/monitor timestamps and sequence semantics against source, not invented stricter rules."
+    },
+    {
+      "id": "R03",
+      "scope": "Correctness and contrast evidence",
+      "required": "Read-only independent truth-table/strict tie and finite-logit arithmetic over already sealed predictions, independently validate joins and all 268 contrasts per checkpoint against original ledgers; no additional model forward; compare denominators, member digests and exact recorded ledgers; accepted roster provenance and lawful custody retained."
+    },
+    {
+      "id": "R04",
+      "scope": "Resource and terminal observations",
+      "required": "Read original monitor/log evidence, process exit status and sampling gaps, observed RSS/thread/elapsed/byte maxima, 864 rows and six score passes, zero optimizer/extra training, prior 422000000 ns and 4531 bytes charged once; check terminal reserve and total caps; distinguish observed compliance from hard/exhaustive enforcement."
+    },
+    {
+      "id": "R05",
+      "scope": "V02 scientific adjudication",
+      "required": "Independently apply validity/dependency rules first, then per-seed N/L decisions and aggregate precedence; compare exact outcome, preserve every valid negative; no silent replacement of invalid/missing evidence or post hoc threshold."
+    },
+    {
+      "id": "R06",
+      "scope": "F1 scientific and custody consolidation",
+      "required": "Preserve F0 through PR06 exact claim/evidence lineage, prior accepted scope and limitations; distinguish expressive sufficiency, finite learned joint competence, untested causal explanation and untested alternative mechanisms; scoped recommendation for negative closure/HOLD, exact residuals, no automatic F2."
+    }
+  ],
+  "reported_results": {
+    "counts": {
+      "0": {
+        "TRAIN": {
+          "correct": 145,
+          "total": 288
+        },
+        "TEST": {
+          "correct": 62,
+          "total": 144
+        },
+        "contrasts": {
+          "correct": 213,
+          "total": 804
+        }
+      },
+      "2000": {
+        "TRAIN": {
+          "correct": 288,
+          "total": 288
+        },
+        "TEST": {
+          "correct": 92,
+          "total": 144
+        },
+        "contrasts": {
+          "correct": 630,
+          "total": 804
+        }
+      }
+    },
+    "decisions": [
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "diagnostics": [],
+        "seed": 17,
+        "verdict": "RECOMBINATION_FAILURE"
+      },
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "diagnostics": [],
+        "seed": 42,
+        "verdict": "RECOMBINATION_FAILURE"
+      },
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "diagnostics": [],
+        "seed": 91,
+        "verdict": "RECOMBINATION_FAILURE"
+      }
+    ],
+    "protocol_verdict": "FALSIFIED_SCOPED_REPORTED",
+    "pilot_assurance_verdict": "PILOT_FALSIFIED_SCOPED_IF_REQUIRED_ACTUAL_EVIDENCE_ACCEPTED",
+    "full_v02_assurance": "NOT_CLAIMED"
+  },
+  "reviewer_authority": "Existing distinct procedural Reviewer B must independently select/perform read-only checks via Owner. Author summary and this handoff do not substitute for actual original evidence or Reviewer B verdict. Do not self-certify independence; do not request a second admission.",
+  "disposition_rules": "Apply exact V02 validity precedence under prospective Pilot B substitutions. Shared invalidity overrides negative; preserve surviving valid negatives under isolated faults. If all relevant evidence accepted, recommend F1 negative closure with conventional reference retained as finite negative baseline, F2 unopened; no causal or architecture necessity claim. If material unresolved obligations remain, report exact scope and HOLD or applicable INVALID/UNRESOLVED disposition. Formal F1 closeout requires Owner acceptance of consolidated distinct findings and canonical/workspace settlement per opening contract.",
+  "scientific_execution_authorized": false,
+  "retry_authorized": false,
+  "additional_test_release_authorized": false,
+  "pr07": "OPEN",
+  "f1": "OPEN",
+  "f2_f7": "UNOPENED"
+}
