@@ -1,0 +1,232 @@
+{
+  "schema": "icc-cc03/pr06-owner-manual-scientific-readback-settlement/1",
+  "date": "2026-12-06",
+  "operation": "ICC_PR06_MINIMAL_EVALUATION_INTEGRATION_AND_TEST_ADMISSION_SETTLEMENT",
+  "parent": "e258313ff2681325b57cbb363fbc7b869dba1bba",
+  "status": "EXECUTION_COMPLETE_AND_SCOPED_NEGATIVE_REPORTED_PENDING_PR07_DISTINCT_ACCEPTANCE",
+  "approved_final_proposal_sha256": "ebc230e421d5c1e7157085f8822f04977fafa3da176ddc3b69a75d7c5f85c73e",
+  "evidence_origin": "Owner manual console witness and sealed ledger readback; exact canonical report digest recomputed from supplied bytes; Agent did not read private originals.",
+  "exit_code": 0,
+  "witness": {
+    "direct_worker_active": false,
+    "elapsed_ns": 4157000000,
+    "exact_cumulative_writes_proven": false,
+    "full_process_tree_observation": false,
+    "grant_sha256": "50676dd16609550de4163cb1d66cc0a89c6a959c1f4d43c603a4b4904632f396",
+    "hard_enforcement_proven": false,
+    "live_bytes": 409685,
+    "network_enforced": false,
+    "observed_file_high_water": 414216,
+    "os_role_isolation_proven": false,
+    "prior_preflight_charge_ns": 422000000,
+    "prior_preflight_report_bytes": 4531,
+    "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+    "retry": 0,
+    "same_worker_fp_flags_proven": false,
+    "schema": "icc-cc03/pr06-postwrite-witness/1",
+    "status": "COMPLETE",
+    "terminal_sha256": "d057cc2a8d58ca20902c5b6ca2b09f6ec79d3b3e236886ef674195361676be3e"
+  },
+  "report_sha256": "eb963e515f31eb919cd041ddff014081846390d47b38db0e86397e4c9f802b30",
+  "report_bytes": 1890,
+  "report": {
+    "additional_model_forwards": 0,
+    "additional_optimizer_updates": 0,
+    "aggregate_match": true,
+    "completed_work": {
+      "active_ns": 3172000000,
+      "artifact_bytes": 400552,
+      "backward_batches": 0,
+      "forward_batches": 0,
+      "score_passes": 6,
+      "score_rows": 864,
+      "train_rows": 0,
+      "updates": 0
+    },
+    "execution_status": "COMPLETE",
+    "outcome_sha256": "0f376d2f4e7c945ecea05040aa3a18d6d45917733ddf9da58e1bec83d467c84e",
+    "panels": [
+      {
+        "TEST": {
+          "correct": 22,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 53,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 76,
+          "total": 268
+        },
+        "seed": 17,
+        "update": 0
+      },
+      {
+        "TEST": {
+          "correct": 31,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 96,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 211,
+          "total": 268
+        },
+        "seed": 17,
+        "update": 2000
+      },
+      {
+        "TEST": {
+          "correct": 19,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 43,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 64,
+          "total": 268
+        },
+        "seed": 42,
+        "update": 0
+      },
+      {
+        "TEST": {
+          "correct": 32,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 96,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 213,
+          "total": 268
+        },
+        "seed": 42,
+        "update": 2000
+      },
+      {
+        "TEST": {
+          "correct": 21,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 49,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 73,
+          "total": 268
+        },
+        "seed": 91,
+        "update": 0
+      },
+      {
+        "TEST": {
+          "correct": 29,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 96,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 206,
+          "total": 268
+        },
+        "seed": 91,
+        "update": 2000
+      }
+    ],
+    "recomputed_aggregate": "FALSIFIED_SCOPED",
+    "recorded_aggregate": "FALSIFIED_SCOPED",
+    "resource_peaks": {
+      "disk": 396021,
+      "rss": 24670208,
+      "threads": 4
+    },
+    "schema": "icc-pr06-scientific-readback/1",
+    "seed_decisions": [
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "diagnostics": [],
+        "seed": 17,
+        "verdict": "RECOMBINATION_FAILURE"
+      },
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "diagnostics": [],
+        "seed": 42,
+        "verdict": "RECOMBINATION_FAILURE"
+      },
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "diagnostics": [],
+        "seed": 91,
+        "verdict": "RECOMBINATION_FAILURE"
+      }
+    ],
+    "terminal_seal_sha256": "d057cc2a8d58ca20902c5b6ca2b09f6ec79d3b3e236886ef674195361676be3e",
+    "terminal_sha256": "4c9ceac33a1c96e66cbb119d496827acccd80822f151e4df78da1f2a1bb20815"
+  },
+  "descriptive_counts": {
+    "0": {
+      "TRAIN": {
+        "correct": 145,
+        "total": 288
+      },
+      "TEST": {
+        "correct": 62,
+        "total": 144
+      },
+      "contrasts": {
+        "correct": 213,
+        "total": 804
+      }
+    },
+    "2000": {
+      "TRAIN": {
+        "correct": 288,
+        "total": 288
+      },
+      "TEST": {
+        "correct": 92,
+        "total": 144
+      },
+      "contrasts": {
+        "correct": 630,
+        "total": 804
+      }
+    }
+  },
+  "adjudication": "V02 section 6: all three initial joints nonexact, all final TRAIN exact, final TEST and required contrasts nonexact; each RECOMBINATION_FAILURE / CRITERION_NOT_MET. Any surviving valid negative suffices for FALSIFIED_SCOPED. No assay-wide validity determination claimed from this summary alone.",
+  "interpretation": "Exact finite comparator protocol prediction falsified as reported; improved TRAIN and TEST scores do not satisfy learned joint competence criterion. No architecture impossibility, causal mechanism, population-level estimate, superiority or novelty claim.",
+  "resource_accounting": {
+    "reported_total_active_ns": 4157000000,
+    "reported_live_invocation_ns": 3735000000,
+    "reported_cumulative_file_high_water": 414216,
+    "reported_prior_preflight_bytes": 4531,
+    "reported_live_bytes": 409685,
+    "arithmetic": "MATCH",
+    "assurance": "PILOT_B_OBSERVED_ONLY",
+    "qualification": "Pending distinct original monitor and resource readback"
+  },
+  "next": "PR07 distinct technical/scientific reaudit and consolidation using existing Owner-mediated read-only custody; verify actual grant/release consumption, prediction seals and role order, verifier ledgers, V02 decision replay, original resource logs and predecessor preservation. No rerun, no new TEST release, no model forward, no training. PR07 disposition requires Owner acceptance before F1 closeout; F2-F7 unopened.",
+  "scientific_verdict_reported": "FALSIFIED_SCOPED",
+  "distinct_acceptance": "PENDING",
+  "retry_authorized": false,
+  "additional_evaluation_authorized": false,
+  "pr05": "CLOSED_SCOPED",
+  "pr06": "EXECUTION_COMPLETE_REPORTED",
+  "pr07": "PENDING_DISTINCT_REVIEW",
+  "f1": "OPEN",
+  "f2_f7": "UNOPENED"
+}
