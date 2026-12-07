@@ -1,0 +1,346 @@
+{
+  "schema": "icc-cc03/pr07-reviewer-b-owner-manual-result-receipt/1",
+  "date": "2026-12-07",
+  "operation": "ICC_PR07_DISTINCT_SCIENTIFIC_ACCEPTANCE_AND_F1_CONSOLIDATION",
+  "parent": "88ba7476f45b6442cf59c93c383734fba2109efb",
+  "publication_role": "AUTHOR_CUSTODY_OF_OWNER_SUPPLIED_REVIEWER_INSTRUMENT_RESULT_NOT_DISTINCT_ACCEPTANCE",
+  "status": "R01_R05_CHECKS_COMPLETE_R06_REVIEWER_DISPOSITION_PENDING",
+  "handoff_sha256": "89884de6043407762552ad79530ab7bab35135925a2d3b1a9ae5af9eabdbb6ae",
+  "pr06_settlement_sha256": "bf90bc65a8d4f3a876e3eaa0a147c9b0463366ea3db455257b248cb24c4981fe",
+  "instrument_sha256": "036f6f1ef69ac8f974558f5e401ed0bc013cf4f811f752d9d99c325ee892619b",
+  "instrument_execution_identity": "OWNER_MANUAL_REPORTED_NOT_SEPARATELY_ATTESTED",
+  "review_exit_code": 0,
+  "report_digest_kind": "SHA256_OF_CANONICAL_JSON_RECONSTRUCTED_FROM_OWNER_SUPPLIED_CONSOLE_LINE_PLUS_LF; NOT_A_MACHINE_GENERATED_DIGEST",
+  "report_sha256": "999612980b4c4db3c6cf575d1613150c8d53a7cc3414e32996018315196939b2",
+  "report_bytes": 4208,
+  "report": {
+    "additional_model_forwards": 0,
+    "additional_optimizer_updates": 0,
+    "raw_export": false,
+    "results": {
+      "R01": {
+        "checkpoints": 6,
+        "document_pins": 7,
+        "original_preflight_verified": true,
+        "residual": "Review original runtime/role provenance and preflight witness; absent original preflight is HOLD.",
+        "seed_terminals": 3,
+        "source_file_pins": 12,
+        "status": "CHECKS_COMPLETE",
+        "terminal_seal_sha256": "d057cc2a8d58ca20902c5b6ca2b09f6ec79d3b3e236886ef674195361676be3e"
+      },
+      "R02": {
+        "last_stage_end_ns": 3969000000,
+        "prediction_seals": 12,
+        "residual": "Procedural isolation/actual access and stage records require reviewer inspection; no OS isolation claim.",
+        "sequential_observed_intervals": true,
+        "stages": 8,
+        "status": "CHECKS_COMPLETE",
+        "verifier_seals": 6
+      },
+      "R03": {
+        "arithmetic_independent": true,
+        "joint_contrasts": 1608,
+        "panels": [
+          {
+            "TEST": {
+              "correct": 22,
+              "total": 48
+            },
+            "TRAIN": {
+              "correct": 53,
+              "total": 96
+            },
+            "contrasts": {
+              "correct": 76,
+              "total": 268
+            },
+            "seed": 17,
+            "update": 0
+          },
+          {
+            "TEST": {
+              "correct": 31,
+              "total": 48
+            },
+            "TRAIN": {
+              "correct": 96,
+              "total": 96
+            },
+            "contrasts": {
+              "correct": 211,
+              "total": 268
+            },
+            "seed": 17,
+            "update": 2000
+          },
+          {
+            "TEST": {
+              "correct": 19,
+              "total": 48
+            },
+            "TRAIN": {
+              "correct": 43,
+              "total": 96
+            },
+            "contrasts": {
+              "correct": 64,
+              "total": 268
+            },
+            "seed": 42,
+            "update": 0
+          },
+          {
+            "TEST": {
+              "correct": 32,
+              "total": 48
+            },
+            "TRAIN": {
+              "correct": 96,
+              "total": 96
+            },
+            "contrasts": {
+              "correct": 213,
+              "total": 268
+            },
+            "seed": 42,
+            "update": 2000
+          },
+          {
+            "TEST": {
+              "correct": 21,
+              "total": 48
+            },
+            "TRAIN": {
+              "correct": 49,
+              "total": 96
+            },
+            "contrasts": {
+              "correct": 73,
+              "total": 268
+            },
+            "seed": 91,
+            "update": 0
+          },
+          {
+            "TEST": {
+              "correct": 29,
+              "total": 48
+            },
+            "TRAIN": {
+              "correct": 96,
+              "total": 96
+            },
+            "contrasts": {
+              "correct": 206,
+              "total": 268
+            },
+            "seed": 91,
+            "update": 2000
+          }
+        ],
+        "prediction_rows": 864,
+        "residual": "Review accepted original entropy/split provenance; this script does not re-read entropy draw.",
+        "sealed_ledgers_recomputed": 18,
+        "status": "CHECKS_COMPLETE"
+      },
+      "R04": {
+        "completed_work": {
+          "active_ns": 3172000000,
+          "artifact_bytes": 400552,
+          "backward_batches": 0,
+          "forward_batches": 0,
+          "score_passes": 6,
+          "score_rows": 864,
+          "train_rows": 0,
+          "updates": 0
+        },
+        "hard_enforcement_proven": false,
+        "maxima": {
+          "max_gap_ns": 110000000,
+          "rss": 24670208,
+          "sample_high_water": 399871,
+          "threads": 4
+        },
+        "postwrite_witness_supplied_and_checked": false,
+        "residual": "Original postwrite witness custody, terminal reserve and accounting review remain manual; no full process tree or exact write claim.",
+        "stages": [
+          {
+            "begin_ns": 907000000,
+            "end_ns": 1157000000,
+            "high_water": 40814,
+            "max_gap_ns": 94000000,
+            "rss": 24059904,
+            "samples": 3,
+            "stage": "custodian",
+            "threads": 4
+          },
+          {
+            "begin_ns": 1204000000,
+            "end_ns": 1469000000,
+            "high_water": 61414,
+            "max_gap_ns": 94000000,
+            "rss": 24367104,
+            "samples": 3,
+            "stage": "eval-17-0",
+            "threads": 4
+          },
+          {
+            "begin_ns": 1500000000,
+            "end_ns": 1766000000,
+            "high_water": 82024,
+            "max_gap_ns": 94000000,
+            "rss": 24129536,
+            "samples": 3,
+            "stage": "eval-17-2000",
+            "threads": 3
+          },
+          {
+            "begin_ns": 1797000000,
+            "end_ns": 2079000000,
+            "high_water": 102628,
+            "max_gap_ns": 94000000,
+            "rss": 24178688,
+            "samples": 3,
+            "stage": "eval-42-0",
+            "threads": 3
+          },
+          {
+            "begin_ns": 2110000000,
+            "end_ns": 2391000000,
+            "high_water": 123246,
+            "max_gap_ns": 94000000,
+            "rss": 24346624,
+            "samples": 3,
+            "stage": "eval-42-2000",
+            "threads": 4
+          },
+          {
+            "begin_ns": 2422000000,
+            "end_ns": 2704000000,
+            "high_water": 143855,
+            "max_gap_ns": 94000000,
+            "rss": 24272896,
+            "samples": 3,
+            "stage": "eval-91-0",
+            "threads": 4
+          },
+          {
+            "begin_ns": 2735000000,
+            "end_ns": 3032000000,
+            "high_water": 164472,
+            "max_gap_ns": 110000000,
+            "rss": 24334336,
+            "samples": 3,
+            "stage": "eval-91-2000",
+            "threads": 4
+          },
+          {
+            "begin_ns": 3204000000,
+            "end_ns": 3969000000,
+            "high_water": 399982,
+            "max_gap_ns": 94000000,
+            "rss": 24670208,
+            "samples": 8,
+            "stage": "verify",
+            "threads": 4
+          }
+        ],
+        "status": "CHECKS_COMPLETE"
+      },
+      "R05": {
+        "assay_validity": "PENDING_REVIEWER_INVALIDITY_PRECEDENCE",
+        "conditional_arithmetic_verdict": "FALSIFIED_SCOPED",
+        "pilot_verdict": "NOT_AUTOMATICALLY_ASSIGNED",
+        "seed_decisions": [
+          {
+            "L": "CRITERION_NOT_MET",
+            "N": "RECOMBINATION_FAILURE",
+            "seed": 17,
+            "verdict": "RECOMBINATION_FAILURE"
+          },
+          {
+            "L": "CRITERION_NOT_MET",
+            "N": "RECOMBINATION_FAILURE",
+            "seed": 42,
+            "verdict": "RECOMBINATION_FAILURE"
+          },
+          {
+            "L": "CRITERION_NOT_MET",
+            "N": "RECOMBINATION_FAILURE",
+            "seed": 91,
+            "verdict": "RECOMBINATION_FAILURE"
+          }
+        ],
+        "status": "CHECKS_COMPLETE"
+      },
+      "R06": {
+        "f1": "OPEN",
+        "f2_f7": "UNOPENED",
+        "full_v02_assurance": "NOT_CLAIMED",
+        "status": "REVIEWER_CONSOLIDATION_REQUIRED"
+      }
+    },
+    "reviewer_instrument": "CANDIDATE_NOT_AUTOMATIC_ACCEPTANCE",
+    "schema": "icc-pr07-reviewer-b-local-readonly/1",
+    "scope": "OWNER_MANUAL_PILOT_B"
+  },
+  "original_owner_postwrite_witness": {
+    "direct_worker_active": false,
+    "elapsed_ns": 4157000000,
+    "exact_cumulative_writes_proven": false,
+    "full_process_tree_observation": false,
+    "grant_sha256": "50676dd16609550de4163cb1d66cc0a89c6a959c1f4d43c603a4b4904632f396",
+    "hard_enforcement_proven": false,
+    "live_bytes": 409685,
+    "network_enforced": false,
+    "observed_file_high_water": 414216,
+    "os_role_isolation_proven": false,
+    "prior_preflight_charge_ns": 422000000,
+    "prior_preflight_report_bytes": 4531,
+    "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+    "retry": 0,
+    "same_worker_fp_flags_proven": false,
+    "schema": "icc-cc03/pr06-postwrite-witness/1",
+    "status": "COMPLETE",
+    "terminal_sha256": "d057cc2a8d58ca20902c5b6ca2b09f6ec79d3b3e236886ef674195361676be3e"
+  },
+  "postwrite_witness_custody": "Owner supplied original console transcript earlier in this operation; separate original witness file not provided to reviewer instrument. Preserve its false flag. Reviewer B may inspect original console transcript under approved OWNER_MANUAL; this receipt is not a replacement original witness file.",
+  "reconciliation": {
+    "panels": "EXACT_MATCH_6_OF_6",
+    "completed_work": "EXACT_MATCH",
+    "terminal_seal": "MATCH",
+    "aggregate": "MATCH_FALSIFIED_SCOPED",
+    "resource_arithmetic": "MATCH_OBSERVED",
+    "totals": {
+      "samples": 29,
+      "max_rss": 24670208,
+      "max_threads": 4,
+      "max_gap_ns": 110000000,
+      "last_stage_end_ns": 3969000000,
+      "post_stage_elapsed_ns": 188000000,
+      "post_stage_high_water_delta_bytes": 14234,
+      "prior_preflight_charge_ns": 422000000,
+      "prior_preflight_report_bytes": 4531,
+      "cumulative_elapsed_ns": 4157000000,
+      "cumulative_high_water_bytes": 414216,
+      "completed_work_bytes": 400552,
+      "terminal_peak_disk_bytes": 396021
+    },
+    "scope": "Post-stage delta is an upper bound for subsequent elapsed and observed high-water increase, not isolated terminal usage."
+  },
+  "residuals_for_reviewer_b": {
+    "R01": "Original preflight verified by instrument; pinned runtime and role provenance inherited from accepted preflight/live source checks; no separate native loaded-library or FP attestation.",
+    "R02": "Eight sequential intervals, role seals and label-free projection independently checked. Trusted procedural isolation only; no OS isolation claim.",
+    "R03": "Accepted PR04 entropy/split audit inherited; independent actual roster domain, split, truth table and pair join verified; no redraw or reopened prior stage.",
+    "R04": "Use original Owner console witness, not reconstructed original; compare exact terminal, release, grant, retry and observed caps with report. No hard enforcement or exact I/O claims. Manual reviewer must settle witness provenance and any material missing observations.",
+    "R05": "Independent arithmetic yields FALSIFIED_SCOPED; reviewer must apply V02 shared/isolated invalidity precedence before assigning Pilot B verdict.",
+    "R06": "Recommend F1 negative closure only if Reviewer B accepts actual evidence; preserve conventional comparator as negative reference, no new mechanism claimed, F2 unopened; Owner final disposition and canonical/workspace settlement remain."
+  },
+  "limitations": "No private original bytes independently read by Author in this turn. No self-certified Reviewer B acceptance. Full V02 assurance not established. No raw exports, new TEST release, training, retry or model forward.",
+  "scientific_verdict": "FALSIFIED_SCOPED_RECOMPUTED_PENDING_DISTINCT_ACCEPTANCE",
+  "pilot_verdict": "PENDING_REVIEWER_B_DISPOSITION",
+  "pr07": "OPEN",
+  "f1": "OPEN",
+  "f2_f7": "UNOPENED",
+  "additional_scientific_execution_authorized": false
+}

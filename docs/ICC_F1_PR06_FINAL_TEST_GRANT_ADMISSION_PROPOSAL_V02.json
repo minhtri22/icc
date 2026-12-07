@@ -1,0 +1,71 @@
+{
+  "schema": "icc-cc03/pr06-final-test-grant-admission-proposal/2",
+  "date": "2026-12-06",
+  "operation": "ICC_PR06_MINIMAL_EVALUATION_INTEGRATION_AND_TEST_ADMISSION_SETTLEMENT",
+  "phase": "PR06",
+  "status": "EXACT_PROPOSAL_NOT_GRANTED",
+  "parent": "1de8fcd26145016bb406bb158b92a56a2f4d35e9",
+  "prior_proposal_sha256": "886e75e57f525fb83cc2ada71db32990ea40d44570cfa033e0f70f91f788132c",
+  "original_test_release_proposal_sha256": "ac39cb505e40efca24925397fe12900d6a9fe6f2af2a403137d0549cde26f3fa",
+  "preflight_settlement_sha256": "78aedfc6253a77bfc452d8525fc3bcc61c616eb840acd25d2e0be85054e39075",
+  "preflight_report_sha256": "2f99c1bcf7ae995c5853a33be8f1c5075230e2fd2f1d7ebdd920b108deb1ae50",
+  "preflight_report_bytes": 4531,
+  "preflight_charge_ns": 422000000,
+  "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+  "binding_manifest_sha256": "2ab5f946849250f748b0d005168f955ac114f28f00d3c95dccb3dd2213cc2979",
+  "qualification_sha256": "f8e19ccaff049c0c4a9a767ca3862e518713bc67d842195b40386ffd7df1d23b",
+  "pr05_closeout_sha256": "c496d4fc0c73b2b1258a54a90c8ccfda2043a9957941e156cf6b9430bb83208d",
+  "source_candidate": "8194b14669d17931771ee9e2c300309fad655836",
+  "source_pins": {
+    "cc03/pr06_owner_manual.py": {
+      "bytes": 33007,
+      "sha256": "23692ed457f8086d28c084ed330aa07858e87789f4488fffbdd10e388b9c174e"
+    },
+    "cc03/pr06_owner_manual_no_model.py": {
+      "bytes": 8074,
+      "sha256": "eb5a3a3a4885e1eb8961f1d1b32289882e42f415547ccc29ee23ba2ca39c3d80"
+    },
+    "docs/ICC_F1_PR06_OWNER_MANUAL_BINDING_MANIFEST_V01.json": {
+      "bytes": 951,
+      "sha256": "2ab5f946849250f748b0d005168f955ac114f28f00d3c95dccb3dd2213cc2979"
+    }
+  },
+  "accepted_release_sequence": 18022,
+  "allocation": {
+    "checkpoints": 6,
+    "logical_forwards": 864,
+    "evaluation_seconds": 210,
+    "evaluation_artifact_bytes": 62914560,
+    "terminal_reserve_seconds": 15,
+    "terminal_reserve_bytes": 1048576,
+    "peak_worker_rss": 2147483648,
+    "max_worker_threads": 4,
+    "max_concurrent_workers": 1,
+    "extra_optimizer_updates": 0,
+    "retry": 0,
+    "acquisition_headroom_transfer": false
+  },
+  "remaining_after_original_preflight": {
+    "active_ns": 209578000000,
+    "artifact_bytes": 62910029
+  },
+  "requested_owner_decision": "Authorize one actual PR06 evaluation under the exact release digest, via existing OWNER_MANUAL route, no training or retry. Only after explicit Owner approval may a separate canonical grant be issued with the exact fields required by the unchanged adapter. This proposal is not the grant.",
+  "future_grant_binding": {
+    "schema": "icc-cc03/pr06-owner-test-grant/1",
+    "phase": "PR06",
+    "decision": "REQUIRES_SEPARATE_OWNER_APPROVAL",
+    "test_release_authorized": false,
+    "evaluation_execution_authorized": false,
+    "proposal_sha256": "ac39cb505e40efca24925397fe12900d6a9fe6f2af2a403137d0549cde26f3fa",
+    "binding_manifest_sha256": "2ab5f946849250f748b0d005168f955ac114f28f00d3c95dccb3dd2213cc2979",
+    "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+    "preflight_report_sha256": "2f99c1bcf7ae995c5853a33be8f1c5075230e2fd2f1d7ebdd920b108deb1ae50",
+    "preflight_charge_ns": 422000000
+  },
+  "execution_conditions": "Original report exact readback, absolute grant/report paths, unchanged source and runtime, rebind private preflight without TEST, then one-shot consumption and sequential roles per existing controller. Charge original preflight and all live time/bytes. Preserve terminal reserve, original protocol and resource limits. On any failure retain evidence, no retry; no scope expansion. Owner channel must supply exact grant digest independently.",
+  "assurance": "SCIENTIFIC_PILOT_B; TRUSTED_OWNER_PROCEDURAL_ISOLATION; DIRECT_SEQUENTIAL_PROCESS_AND_FILE_HIGH_WATER",
+  "test": "LOCKED",
+  "heldout_release_authorized": false,
+  "evaluation_execution_authorized": false,
+  "scientific_verdict": "PENDING"
+}

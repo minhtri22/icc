@@ -1,0 +1,469 @@
+{
+  "schema": "icc-cc03/pr04-admission-binding-candidate/1",
+  "phase": "F1",
+  "step": "PR04",
+  "date": "2026-12-05",
+  "status": "OWNER_OPENED_PR04_STATIC_BINDING_COMPLETE_ACTUAL_CUSTODIAN_ADMISSION_HOLD",
+  "authority": {
+    "owner_grant": "Owner approved PR04 — Actual Assay Admission & TRAIN Preparation in current conversation; scope as presented after PR03 closeout. No acquisition, held-out evaluator release, model forward or training.",
+    "pr03_closeout": {
+      "commit": "1f3ab832fa660580a61310899e49c611f9dbd19e",
+      "sha256": "322c6d35e0fce90bb227e58ca458c73b2fcbf6104a8710e56056bd4cd21093fc",
+      "bytes": 7739
+    },
+    "candidate": "7f68e91b74ae18301844fbcf10648035f69cec18",
+    "fixture_manifest_v04_sha256": "eb961eea2b91cf4099accc7b2769a3b3e850ea91b58f6de90639e2686d9c755d",
+    "q_terminal_receipt_sha256": "cae788b4b887d7dcd5ff84af7a6c7247a948d3aabf630a6f8c2e05e778c958bd",
+    "precode": {
+      "commit": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+      "sha256": "e78dde9a428882f0262f1fb4fcc2dec454976d27fb9bd8cf8de2bcce1a844"
+    },
+    "pr02": {
+      "commit": "a79b370b6f9740a6a9b3f3cb1d1a345d98f3b2fd",
+      "sha256": "18becabdfbfb5622642a4e1648d82fd35d7f2849e1768e7491a6074db4174033",
+      "formal_acceptance": "30c9cbf6806add7c2e730921a76f0fa2fdfbaa73"
+    }
+  },
+  "source_and_config": {
+    "cc03/adjudication.py": {
+      "bytes": 8833,
+      "sha256": "e31371714c1a2905b4f1ceb02b02e03e96a96199b93827df3aa981fbc546b831"
+    },
+    "cc03/control.py": {
+      "bytes": 13768,
+      "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+    },
+    "cc03/custodian.py": {
+      "bytes": 2131,
+      "sha256": "5b8ff8332303a9cef17cee90344c419e28bd84e945796124b05e16320c10d280"
+    },
+    "cc03/evidence.py": {
+      "bytes": 8543,
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+    },
+    "cc03/fixtures.py": {
+      "bytes": 19489,
+      "sha256": "08f0a684183bc41e44143e0349b7dd27982055fa2115515709f435cb54cfd0e7"
+    },
+    "cc03/forward.py": {
+      "bytes": 1179,
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    "cc03/reference.py": {
+      "bytes": 6688,
+      "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5"
+    },
+    "cc03/verifier.py": {
+      "bytes": 11867,
+      "sha256": "a40c3f4df3d5e3766c55239ea566ed80a8892c10c9c5fe09138e7dde9d42ce75"
+    },
+    "docs/ICC_F1_PR03_CC03_TECHNICAL_BINDING_V01.md": {
+      "bytes": 14941,
+      "sha256": "d1e34ec8d3c65f4579c89f3e03e65d00788ba65a75f95f16fbbe258e526faa5b"
+    }
+  },
+  "source_readback": {
+    "scope": "Exact GitHub PR03 closeout tree; all nine source/config SHA-256 and byte sizes recomputed MATCH; V04 manifest, V02, PR02 and closeout hash readback MATCH. Not actual per-role image or current physical workspace qualification.",
+    "match_count": 9
+  },
+  "role_source_contract": {
+    "status": "STATIC_CLOSURE_ONLY",
+    "roles": {
+      "custodian": {
+        "files": [
+          "custodian.py",
+          "evidence.py"
+        ],
+        "reads": [
+          "private-custody"
+        ],
+        "writes": [
+          "private-custody",
+          "train-release"
+        ],
+        "denials": [
+          "network",
+          "evaluator-feedback"
+        ],
+        "source_pins": {
+          "custodian.py": {
+            "bytes": 2131,
+            "sha256": "5b8ff8332303a9cef17cee90344c419e28bd84e945796124b05e16320c10d280"
+          },
+          "evidence.py": {
+            "bytes": 8543,
+            "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+          }
+        },
+        "actual_principal": null,
+        "actual_policy_receipt": null,
+        "actual_denial_receipt": null,
+        "actual_dependency_closure": null
+      },
+      "learner": {
+        "files": [
+          "forward.py",
+          "reference.py"
+        ],
+        "reads": [
+          "train-release"
+        ],
+        "writes": [
+          "acquisition-private"
+        ],
+        "denials": [
+          "network",
+          "heldout-read",
+          "heldout-list",
+          "custody-read",
+          "oracle-import",
+          "sibling-state",
+          "evaluator-feedback",
+          "sealed-checkpoint-write"
+        ],
+        "source_pins": {
+          "forward.py": {
+            "bytes": 1179,
+            "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+          },
+          "reference.py": {
+            "bytes": 6688,
+            "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5"
+          }
+        },
+        "actual_principal": null,
+        "actual_policy_receipt": null,
+        "actual_denial_receipt": null,
+        "actual_dependency_closure": null
+      },
+      "evaluator": {
+        "files": [
+          "evidence.py",
+          "forward.py"
+        ],
+        "reads": [
+          "sealed-checkpoints",
+          "released-eval-inputs"
+        ],
+        "writes": [
+          "predictions"
+        ],
+        "denials": [
+          "network",
+          "early-heldout-access",
+          "sealed-checkpoint-write",
+          "optimizer-state"
+        ],
+        "source_pins": {
+          "evidence.py": {
+            "bytes": 8543,
+            "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+          },
+          "forward.py": {
+            "bytes": 1179,
+            "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+          }
+        },
+        "actual_principal": null,
+        "actual_policy_receipt": null,
+        "actual_denial_receipt": null,
+        "actual_dependency_closure": null
+      },
+      "verifier": {
+        "files": [
+          "evidence.py",
+          "verifier.py"
+        ],
+        "reads": [
+          "authorized-audit-inputs",
+          "sealed-predictions"
+        ],
+        "writes": [
+          "verifier-output"
+        ],
+        "denials": [
+          "network",
+          "learner-source-import",
+          "prediction-write",
+          "checkpoint-write"
+        ],
+        "source_pins": {
+          "evidence.py": {
+            "bytes": 8543,
+            "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+          },
+          "verifier.py": {
+            "bytes": 11867,
+            "sha256": "a40c3f4df3d5e3766c55239ea566ed80a8892c10c9c5fe09138e7dde9d42ce75"
+          }
+        },
+        "actual_principal": null,
+        "actual_policy_receipt": null,
+        "actual_denial_receipt": null,
+        "actual_dependency_closure": null
+      },
+      "control": {
+        "files": [
+          "adjudication.py",
+          "control.py",
+          "evidence.py"
+        ],
+        "reads": [
+          "authority",
+          "role-receipts",
+          "resource-receipts"
+        ],
+        "writes": [
+          "control-journal"
+        ],
+        "denials": [
+          "network",
+          "learner-private-tensors",
+          "unreleased-heldout"
+        ],
+        "source_pins": {
+          "adjudication.py": {
+            "bytes": 8833,
+            "sha256": "e31371714c1a2905b4f1ceb02b02e03e96a96199b93827df3aa981fbc546b831"
+          },
+          "control.py": {
+            "bytes": 13768,
+            "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+          },
+          "evidence.py": {
+            "bytes": 8543,
+            "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+          }
+        },
+        "actual_principal": null,
+        "actual_policy_receipt": null,
+        "actual_denial_receipt": null,
+        "actual_dependency_closure": null
+      }
+    },
+    "fixture_only": "fixtures.py excluded from actual role images; no full repository mounted into learner.",
+    "guard": "control.admit_live() intentionally raises PermissionError; preserve. No direct kernel execution in lieu of admission."
+  },
+  "runtime_candidate": {
+    "inherited_pins": {
+      "stdlib_python_sources": {
+        "files": 1807,
+        "sha256": "10710d61fec4d7879e21689ed5f70c81b2cc85219829e9874ab8b5a7a8484524"
+      },
+      "python_dynamic_modules": {
+        "files": 38,
+        "sha256": "35a1080470e7484c64881fbde96a3fe8e258c43dedbc596fa62acada322fa193"
+      },
+      "python_files": {
+        "python.exe": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+        "python312.dll": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+        "vcruntime140.dll": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4",
+        "vcruntime140_1.dll": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8",
+        "DLLs/_decimal.pyd": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d",
+        "DLLs/_hashlib.pyd": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba",
+        "DLLs/libcrypto-3.dll": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+      },
+      "windows_files": {
+        "ucrtbase.dll": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+      },
+      "platform": "Microsoft Windows AMD64 10.0.26300.9974",
+      "cpu_signature": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+      "python_build": "CPython 3.12.10 tags/v3.12.10:0cc8128 MSC v.1943 AMD64",
+      "fp": "binary64 RNE, FTZ=DAZ=0, phép toán vô hướng tách riêng và một luồng số học.",
+      "python_cache": "Vùng bộ nhớ đệm riêng, ban đầu rỗng, và -B.",
+      "environment": "Giữ nguyên -I -S, phạm vi mã/runtime chỉ đọc và biến môi trường tối thiểu.",
+      "status": "METADATA_ONLY — Chờ xác nhận thư viện thực tế được nạp, cờ FP và kiểm định độc lập."
+    },
+    "scope": "PR03 metadata and scoped numerical fixture acceptance only; actual loaded libraries, FP flags, aggregate dependency closure, same-worker and hard enforcement remain unestablished for scientific execution."
+  },
+  "dataset_contract": {
+    "status": "ANALYTIC_INVARIANTS_ONLY_NO_ACTUAL_DRAW_OR_ROSTER",
+    "draw": {
+      "method": "Custodian independent entropy, first unsigned byte <252 then mod6 into lexicographic permutations of the three unordered role pairs; one accepted draw, private commitment before materialization. No selection by seed or result.",
+      "accepted_index": null,
+      "entropy_receipt": null,
+      "commitment": null
+    },
+    "counts": {
+      "observations": 144,
+      "train": 96,
+      "heldout": 48,
+      "families": 12,
+      "train_families": 8,
+      "heldout_families": 4,
+      "train_per_operator": 32,
+      "heldout_per_operator": 16,
+      "contexts": 18,
+      "observations_per_ordered_context": 8,
+      "train_selected_boolean_pairs_per_operator": 4
+    },
+    "labels_negative_positive": {
+      "train": {
+        "AND": [
+          24,
+          8
+        ],
+        "XOR": [
+          16,
+          16
+        ],
+        "IMP": [
+          8,
+          24
+        ]
+      },
+      "heldout": {
+        "AND": [
+          12,
+          4
+        ],
+        "XOR": [
+          8,
+          8
+        ],
+        "IMP": [
+          4,
+          12
+        ]
+      }
+    },
+    "train_payload": {
+      "X": {
+        "dtype": "<f8",
+        "shape": [
+          96,
+          12
+        ],
+        "bytes": 9216
+      },
+      "y": {
+        "dtype": "u1",
+        "shape": [
+          96
+        ],
+        "bytes": 96
+      },
+      "total_raw_bytes": 9312,
+      "private_release_digest": null,
+      "learner_access_authorized": false
+    },
+    "heldout_payload_expected_raw_bytes": 4656,
+    "contrast_expected_per_seed_checkpoint": {
+      "implication_reversal": {
+        "heldout_only": 4
+      },
+      "symmetry": {
+        "train_only": 32,
+        "heldout_only": 16
+      },
+      "irrelevant_flip": {
+        "train_only": 48,
+        "heldout_only": 24
+      },
+      "operator_substitution": {
+        "train_only": 48,
+        "cross_partition": 96
+      },
+      "total": 268,
+      "train_only": 128,
+      "heldout_only": 44,
+      "cross_partition": 96
+    },
+    "audit_path": [
+      "custodian.split_index",
+      "custodian.roster",
+      "verifier.audit_roster",
+      "verifier.pair_keys",
+      "custodian.train_payload",
+      "evidence.seal_bytes",
+      "evidence.publish",
+      "evidence.readback"
+    ],
+    "note": "Counts derived analytically from exact V02 and PR02; no concrete keys, assignments, entropy, actual digest, labels or held-out release materialized. Actual independent verifier must confirm all counts, key/encoding/label parity, pair endpoints and leakage in authorized private roles."
+  },
+  "scientific_contract": {
+    "architecture": [
+      12,
+      128,
+      2
+    ],
+    "parameters": 1922,
+    "adam_moments": 3844,
+    "seeds": [
+      17,
+      42,
+      91
+    ],
+    "updates_per_seed": 2000,
+    "total_updates": 6000,
+    "train_presentations": 576000,
+    "scoring_forwards": 864,
+    "max_logical_forwards": 576864,
+    "worker_threads_max": 4,
+    "worker_rss_max_bytes": 2147483648,
+    "active_wall_max_seconds": 1800,
+    "artifact_max_bytes": 268435456,
+    "terminal_reserve_reference": {
+      "seconds": 15,
+      "bytes": 1048576
+    },
+    "analytic_work": {
+      "train_forward_multiply_terms": 1032192000,
+      "train_vjp_weight_and_hidden_dot_multiply_terms": 1179648000,
+      "combined_excludes_loss_bias_adam_scoring": 2211840000,
+      "nominal_average_total_active_seconds_per_update_upper_before_other_overhead": 0.3,
+      "note": "Derived from exact scalar graph. Not runtime benchmark, not wall/RSS feasibility proof. Do not change backend or budget post hoc."
+    }
+  },
+  "node_snapshot": {
+    "source": "Remote-MCP device_capacity_status / project_status / task_status",
+    "device": "machine-1",
+    "release": "07b852b9b7609665eba1facd2a4171aa83f061e7",
+    "physical_process_snapshot_sha256": "64f578f4ac1ee29df5a0235a6a80d7a0825845b1636c53b01623b92d93bc4b1f",
+    "authoritative_active_jobs": 0,
+    "physical_process_blockers": 0,
+    "project_id": "prj_e41d10043c0e87d137ff9dcb",
+    "project_kind": "NON_GIT",
+    "existing_task_id": "tsk_94e53238c245a9076f934f19",
+    "task_state": "RECOVERABLE",
+    "lease_epoch": 2,
+    "scope": "Metadata snapshot only; no current private role isolation, execution root, permission, hard cap or future capacity established."
+  },
+  "actual_admission": {
+    "custodian_private_root": null,
+    "actual_custodian_principal": null,
+    "actual_verifier_principal": null,
+    "actual_isolation_receipts": null,
+    "actual_role_images": null,
+    "actual_roster": null,
+    "actual_independent_audit": null,
+    "actual_train_release": null,
+    "actual_runtime_binding": null,
+    "actual_resource_enforcement": null,
+    "actual_feasibility_bound": null,
+    "actual_admission_manifest": null,
+    "reason": "PR04 grant is effective but lawful private assignment requires real custodian/verifier access boundary before draw. No evidence of preexisting qualified OS role bindings or resource supervisor in current source/receipts. Current role_policy validates externally supplied evidence, not OS enforcement. Do not create fake receipts, put assignment or held-out in chat/GitHub/shared workspace, or bypass admit_live. No assumption that Owner manual PR03 observation exception applies to scientific V02."
+  },
+  "next_action": "Establish whether existing approved OS custody/role and resource controls on Machine-1 can satisfy PR04, using existing evidence or authorized narrowly scoped checks only. Once actual custodian/verifier private roles and PR04 preparation bounds are established, perform one lawful private draw, independent full roster audit and seal the TRAIN release. Admission for PR05 additionally requires exact runtime and hard-resource binding. If existing mechanisms cannot satisfy V02, stop and explicitly settle prospective contract before any scientific workload; no automatic downgrade. No new framework, no requalification of PR03.",
+  "counters": {
+    "actual_assignment_draws": 0,
+    "actual_rosters": 0,
+    "train_releases": 0,
+    "actual_heldout_releases": 0,
+    "seed_tensors": 0,
+    "model_forwards": 0,
+    "optimizer_updates": 0,
+    "fixture_reruns": 0,
+    "node_jobs_submitted": 0
+  },
+  "permissions": {
+    "pr04_open": true,
+    "actual_custody_preparation_scope_approved": true,
+    "actual_custodian_launch_ready": false,
+    "pr05": "LOCKED",
+    "pr06": "LOCKED",
+    "scientific_execution_authorized": false,
+    "test": "LOCKED"
+  },
+  "publication_scope": "Single additive static binding candidate; no changes to scientific precode, source, roadmap or canonical main. Not the live evidence.record('admission', ...) and not authorization to run."
+}

@@ -1,0 +1,362 @@
+{
+  "schema": "icc-cc03/pr07-final-distinct-scientific-acceptance-and-f1-disposition/1",
+  "date": "2026-12-07",
+  "operation": "ICC_PR07_DISTINCT_SCIENTIFIC_ACCEPTANCE_AND_F1_CONSOLIDATION",
+  "parent": "e13759dea7b1a99c1958fb3a9fb145acc5d7a82f",
+  "role": "REVIEWER_B_DISTINCT_PROCEDURAL_DISPOSITION_OWNER_MANUAL",
+  "status": "DISTINCT_ACCEPTANCE_PASS_SCOPED_F1_NEGATIVE_CLOSURE_RECOMMENDED_OWNER_SETTLEMENT_PENDING",
+  "authority": {
+    "scientific_precode_commit": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+    "scientific_precode_sha256": "e78dde9a428882f0262f1fb4fcc2dec454976d27fb9bd8cf8de2bcce1dc1a844",
+    "pilot_b_addendum_commit": "4c836df97ff1fbc352791038a9cd643759906084",
+    "pr05_closeout_sha256": "c496d4fc0c73b2b1258a54a90c8ccfda2043a9957941e156cf6b9430bb83208d",
+    "approved_final_proposal_sha256": "ebc230e421d5c1e7157085f8822f04977fafa3da176ddc3b69a75d7c5f85c73e",
+    "owner_grant_sha256": "50676dd16609550de4163cb1d66cc0a89c6a959c1f4d43c603a4b4904632f396",
+    "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+    "terminal_seal_sha256": "d057cc2a8d58ca20902c5b6ca2b09f6ec79d3b3e236886ef674195361676be3e",
+    "terminal_member_sha256": "4c9ceac33a1c96e66cbb119d496827acccd80822f151e4df78da1f2a1bb20815",
+    "outcome_sha256": "0f376d2f4e7c945ecea05040aa3a18d6d45917733ddf9da58e1bec83d467c84e",
+    "scientific_readback_sha256": "eb963e515f31eb919cd041ddff014081846390d47b38db0e86397e4c9f802b30",
+    "preflight_report_sha256": "2f99c1bcf7ae995c5853a33be8f1c5075230e2fd2f1d7ebdd920b108deb1ae50",
+    "actual_readback_receipt_sha256": "eaa657ebd4e19d6ef722672687bf532f01e66ea4e49d4307346f867543b3d1aa",
+    "handoff_sha256": "89884de6043407762552ad79530ab7bab35135925a2d3b1a9ae5af9eabdbb6ae",
+    "review_instrument_sha256": "036f6f1ef69ac8f974558f5e401ed0bc013cf4f811f752d9d99c325ee892619b",
+    "review_report_sha256": "999612980b4c4db3c6cf575d1613150c8d53a7cc3414e32996018315196939b2",
+    "review_report_digest_scope": "SHA256_OF_CANONICAL_JSON_RECONSTRUCTED_FROM_OWNER_SUPPLIED_CONSOLE_LINE_PLUS_LF; NOT_A_MACHINE_GENERATED_DIGEST"
+  },
+  "review_provenance": "Disposition based on original locally evaluated evidence via the previously established Reviewer B instrument, Owner-supplied aggregate output and original postwrite console transcript, accepted predecessor receipts and independently reconciled exact repository documents. Current assistant is assigned procedural review role, not separately authenticated reviewer; does not claim direct private original access or independent OS identity. Distinctness is of arithmetic procedure, not independently verified agent identity.",
+  "obligations": {
+    "R01": {
+      "status": "PASS_SCOPED",
+      "basis": "7 document and 12 source pins; original preflight verified; exact grant, release, consumed marker, closure, 6 checkpoint hashes and 3 seed terminals, sealed terminal/outcome. Runtime inherited from pinned accepted preflight and live adapter checks; no separate native attestation."
+    },
+    "R02": {
+      "status": "PASS_SCOPED",
+      "basis": "8 sequential observed role stages, 12 prediction seals, 6 verifier seals; label-free projection independently compared to accepted roster. No feedback or retry reported; trusted procedural isolation only."
+    },
+    "R03": {
+      "status": "PASS_SCOPED",
+      "basis": "Independent truth table and strict FP64 logit comparison, 864 prediction rows, 1608 contrast joins, 18 sealed ledgers. Actual roster domain and semantic split checked; inherit PR04 accepted commitment and audit, no entropy redraw or re-read required."
+    },
+    "R04": {
+      "status": "PASS_SCOPED",
+      "basis": "29 original samples, observed maxima and process exit, work counts, original Owner console postwrite witness reconciled to exact terminal/grant/release. Preflight time and bytes charged once. Witness file flag remains false; no fabricated original or machine attestation. Post-stage observed upper bounds below terminal reserves."
+    },
+    "R05": {
+      "status": "PASS_SCOPED",
+      "basis": "V02 validity precedence applied under prospective Pilot B. No material assay-wide or isolated invalidity identified in supplied evidence; three surviving finite negative seed results. No resource stop."
+    },
+    "R06": {
+      "status": "COMPLETE",
+      "basis": "Consolidate exact finite negative, preserve conventional reference, recommend negative F1 closure; final Owner disposition and canonical/workspace settlement remain."
+    }
+  },
+  "invalidity": {
+    "shared": "NONE_IDENTIFIED_IN_ACCEPTED_SCOPE",
+    "isolated": "NONE_IDENTIFIED_IN_ACCEPTED_SCOPE",
+    "resource_stop": false,
+    "limitations_not_promoted_to_hard_assurance": true
+  },
+  "scientific": {
+    "hypothesis": "H0-CC03-REF",
+    "protocol_verdict": "FALSIFIED_SCOPED",
+    "pilot_assurance_verdict": "PILOT_FALSIFIED_SCOPED",
+    "full_v02_assurance": "NOT_ESTABLISHED",
+    "initial_and_final_panels": [
+      {
+        "TEST": {
+          "correct": 22,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 53,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 76,
+          "total": 268
+        },
+        "seed": 17,
+        "update": 0
+      },
+      {
+        "TEST": {
+          "correct": 31,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 96,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 211,
+          "total": 268
+        },
+        "seed": 17,
+        "update": 2000
+      },
+      {
+        "TEST": {
+          "correct": 19,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 43,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 64,
+          "total": 268
+        },
+        "seed": 42,
+        "update": 0
+      },
+      {
+        "TEST": {
+          "correct": 32,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 96,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 213,
+          "total": 268
+        },
+        "seed": 42,
+        "update": 2000
+      },
+      {
+        "TEST": {
+          "correct": 21,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 49,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 73,
+          "total": 268
+        },
+        "seed": 91,
+        "update": 0
+      },
+      {
+        "TEST": {
+          "correct": 29,
+          "total": 48
+        },
+        "TRAIN": {
+          "correct": 96,
+          "total": 96
+        },
+        "contrasts": {
+          "correct": 206,
+          "total": 268
+        },
+        "seed": 91,
+        "update": 2000
+      }
+    ],
+    "seed_decisions": [
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "seed": 17,
+        "verdict": "RECOMBINATION_FAILURE"
+      },
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "seed": 42,
+        "verdict": "RECOMBINATION_FAILURE"
+      },
+      {
+        "L": "CRITERION_NOT_MET",
+        "N": "RECOMBINATION_FAILURE",
+        "seed": 91,
+        "verdict": "RECOMBINATION_FAILURE"
+      }
+    ],
+    "final_descriptive": {
+      "TRAIN": {
+        "correct": 288,
+        "total": 288
+      },
+      "TEST": {
+        "correct": 92,
+        "total": 144
+      },
+      "contrasts": {
+        "correct": 630,
+        "total": 804
+      }
+    },
+    "knowledge": [
+      "Analytic expressive sufficiency is not learned competence.",
+      "Exact final TRAIN is established for all three fixed seeds under this assay.",
+      "Heldout and joint contrast scores improve but all three seeds fail exact recombination; learned joint criterion not met.",
+      "No mechanism identification, architecture impossibility, alternative primitive necessity, population inference, transfer or superiority claim."
+    ],
+    "scope": "Single frozen reference, one committed split, three fixed seeds, fixed budget and update schedule. Retain comparator as finite negative reference."
+  },
+  "resource": {
+    "pr05_accepted": {
+      "observed_seconds": 932.9295981,
+      "prior_seconds_charged": 0.7695128,
+      "prior_archive_bytes": 6111,
+      "current_control_bytes": 2229791,
+      "correction_marker_bytes": 2367,
+      "control_high_water": 2238269,
+      "learner_high_water": 8309193,
+      "total_high_water": 10547462,
+      "observation_samples": {
+        "CLOCK": 1,
+        "ADMISSION": 5,
+        "LEARNER": 9734,
+        "READBACK": 6
+      },
+      "prior_floor_delta": 0,
+      "scope": "DIRECT_SEQUENTIAL_PROCESSES_AND_FILE_HIGH_WATER"
+    },
+    "pr05_completed": {
+      "scientific_acquisitions": 1,
+      "seeds": 3,
+      "updates": 6000,
+      "train_row_presentations": 576000,
+      "journal_events": 18021,
+      "heldout_forwards": 0,
+      "score_forwards": 0,
+      "scientific_retry": 0
+    },
+    "pr06_observed": {
+      "samples": 29,
+      "max_rss": 24670208,
+      "max_threads": 4,
+      "max_gap_ns": 110000000,
+      "last_stage_end_ns": 3969000000,
+      "post_stage_elapsed_ns": 188000000,
+      "post_stage_high_water_delta_bytes": 14234,
+      "prior_preflight_charge_ns": 422000000,
+      "prior_preflight_report_bytes": 4531,
+      "cumulative_elapsed_ns": 4157000000,
+      "cumulative_high_water_bytes": 414216,
+      "completed_work_bytes": 400552,
+      "terminal_peak_disk_bytes": 396021
+    },
+    "pr06_completed": {
+      "active_ns": 3172000000,
+      "artifact_bytes": 400552,
+      "backward_batches": 0,
+      "forward_batches": 0,
+      "score_passes": 6,
+      "score_rows": 864,
+      "train_rows": 0,
+      "updates": 0
+    },
+    "pr06_stage_observations": [
+      {
+        "begin_ns": 907000000,
+        "end_ns": 1157000000,
+        "high_water": 40814,
+        "max_gap_ns": 94000000,
+        "rss": 24059904,
+        "samples": 3,
+        "stage": "custodian",
+        "threads": 4
+      },
+      {
+        "begin_ns": 1204000000,
+        "end_ns": 1469000000,
+        "high_water": 61414,
+        "max_gap_ns": 94000000,
+        "rss": 24367104,
+        "samples": 3,
+        "stage": "eval-17-0",
+        "threads": 4
+      },
+      {
+        "begin_ns": 1500000000,
+        "end_ns": 1766000000,
+        "high_water": 82024,
+        "max_gap_ns": 94000000,
+        "rss": 24129536,
+        "samples": 3,
+        "stage": "eval-17-2000",
+        "threads": 3
+      },
+      {
+        "begin_ns": 1797000000,
+        "end_ns": 2079000000,
+        "high_water": 102628,
+        "max_gap_ns": 94000000,
+        "rss": 24178688,
+        "samples": 3,
+        "stage": "eval-42-0",
+        "threads": 3
+      },
+      {
+        "begin_ns": 2110000000,
+        "end_ns": 2391000000,
+        "high_water": 123246,
+        "max_gap_ns": 94000000,
+        "rss": 24346624,
+        "samples": 3,
+        "stage": "eval-42-2000",
+        "threads": 4
+      },
+      {
+        "begin_ns": 2422000000,
+        "end_ns": 2704000000,
+        "high_water": 143855,
+        "max_gap_ns": 94000000,
+        "rss": 24272896,
+        "samples": 3,
+        "stage": "eval-91-0",
+        "threads": 4
+      },
+      {
+        "begin_ns": 2735000000,
+        "end_ns": 3032000000,
+        "high_water": 164472,
+        "max_gap_ns": 110000000,
+        "rss": 24334336,
+        "samples": 3,
+        "stage": "eval-91-2000",
+        "threads": 4
+      },
+      {
+        "begin_ns": 3204000000,
+        "end_ns": 3969000000,
+        "high_water": 399982,
+        "max_gap_ns": 94000000,
+        "rss": 24670208,
+        "samples": 8,
+        "stage": "verify",
+        "threads": 4
+      }
+    ],
+    "postwrite_witness_source": "Original Owner console transcript in conversation; no separate file supplied.",
+    "postwrite_witness_supplied_and_checked_by_instrument": false,
+    "scope": "Observed direct sequential process and file high-water; no hard enforcement, complete process-tree observation, exact cumulative writes, network enforcement, OS isolation or loaded-library/FP register attestation."
+  },
+  "f1_disposition": {
+    "recommendation": "NEGATIVE_SCIENTIFIC_CLOSURE",
+    "reason": "Exact first finite hypothesis answered negatively under accepted Pilot B; no further hypothesis or candidate has been admitted and no automatic F2 or architecture selection justified.",
+    "pr01_pr05": "CLOSED_PRESERVED",
+    "pr06": "DISTINCT_EVIDENCE_ACCEPTED_SCOPED",
+    "pr07": "DISTINCT_SCIENTIFIC_DISPOSITION_COMPLETE_OWNER_CLOSEOUT_PENDING",
+    "f1": "OPEN_PENDING_OWNER_FINAL_SETTLEMENT",
+    "f2_f7": "UNOPENED",
+    "final_architecture": "NOT_SELECTED",
+    "canonical_main": "UNCHANGED_BY_THIS_PUBLICATION",
+    "next": "Owner accepts consolidated disposition and authorizes exact canonical/workspace closeout only; no new scientific execution."
+  },
+  "additional_model_forwards": 0,
+  "additional_optimizer_updates": 0,
+  "training_authorized": false,
+  "retry_authorized": false,
+  "additional_test_release_authorized": false
+}

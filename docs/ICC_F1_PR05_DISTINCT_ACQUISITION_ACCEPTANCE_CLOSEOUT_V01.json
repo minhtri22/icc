@@ -1,0 +1,133 @@
+{
+  "schema": "icc-cc03/pr05-distinct-acceptance-publication/1",
+  "date": "2026-12-06",
+  "operation": "ICC_PR05_DISTINCT_ACQUISITION_ACCEPTANCE_AND_PR06_ADMISSION_SETTLEMENT",
+  "source_contract_commit": "07a094efada9acc8b12693e7aedaa1f6039c62ea",
+  "publication_role": "AUTHOR_CUSTODY_OF_OWNER_SUPPLIED_DISTINCT_REVIEWER_B_VERDICT_NOT_SELF_REVIEW",
+  "reviewer_disposition": "ACCEPTED_PASS_SCOPED",
+  "pr05": "CLOSED_SCOPED",
+  "reviewer_independence": "DISTINCT_PROCEDURAL_REVIEW_OWNER_APPROVED",
+  "access": "OWNER_MANUAL_READ_ONLY",
+  "report_sha256": "35131e4f5f5519a877dc117c82009fa22eccafbefcd90843a5acfb47b0151915",
+  "report_digest_check": "EXACT_MATCH_ON_OWNER_SUPPLIED_JSON_LINE_PLUS_LF",
+  "uploaded_verifier_sha256": "3d3d41065a6d777dde09714bd386bb8998d60cd62b20b00f55e28d9dc84fd5c6",
+  "uploaded_verifier_bytes": 51585,
+  "verifier_execution_byte_identity": "NOT_SEPARATELY_ATTESTED",
+  "reviewer_exit_code": 0,
+  "checks": {
+    "A01": "PASS_SCOPED",
+    "A02": "PASS_SCOPED",
+    "A03": "PASS_SCOPED",
+    "A04": "PASS_SCOPED",
+    "A05": "PASS_SCOPED",
+    "A06": "PASS_SCOPED",
+    "inventory": "PASS_SCOPED",
+    "read_stability": "PASS_SCOPED"
+  },
+  "inventory_count": 50,
+  "unresolved_findings": 0,
+  "authority": {
+    "owner_grant_sha256": "6694be3503d27c6a12c4dc841bd843a7e6d37646e933f6c969c2a530bd745b17",
+    "correction_sha256": "1b67c0be6b7c5c61c6967b45661a33d88c1a5b7a59db1eaf43c198461f8347af",
+    "prior_terminal_sha256": "8d31f7d69dab7f0d9aff96bc4814617517f27dfd9c9f8c9fdae261e8f23621b6",
+    "terminal_sha256": "5fbc53a09be476081025ce60fb83f0b01bce067dc4ad20f6ffe399869a58e366",
+    "verified_acquisition_sha256": "dba479bda25cdcb9626c3c70e77983b5199a6c6d93bc34e35b556aff7e177289",
+    "admission_sha256": "8084743a4ce2f28caaea96172a385a4a7a81acb8fc0a1a4b79063f02a725fd95",
+    "worker_terminal_sha256": "b62b8bcb5976862a9a36f9bdc58b7c3228ebc7f4c562993c2c9d06e9b59d99c9",
+    "permit_sha256": "2d658053677dc7dad2d55bb89ce9c88c8c6ab8fae26fb576b926db69e2d6a5e0",
+    "journal_snapshot_sha256": "ac21be79cc6b1a2d677c78e71716382b4a124b0ec8347545cc656b4839f65bf1",
+    "closure_sha256": "38fa2f582c05121f4a8492c9d4fcbd4843efd4e5d0287f96b31100c24c1fa9c4"
+  },
+  "checkpoint_seals": [
+    {
+      "seed": 17,
+      "update": 0,
+      "receipt_sha256": "8e9afdc1213969026a427d31b0602a5c06335d40835914ea47c9a26c9644aa42",
+      "checkpoint_sha256": "f0595c5a76c7666aa09fe5785eacf55bafc672bc042be229f92b39f0cf61322c"
+    },
+    {
+      "seed": 17,
+      "update": 2000,
+      "receipt_sha256": "43c8f4b43495ebe507c97e99c828e1fb2d01056bbd42442690313b693aa38080",
+      "checkpoint_sha256": "b0241f04278976ba602b8d696177dd61bde9adc3a2e85cfb24a1197cbd4768e5"
+    },
+    {
+      "seed": 42,
+      "update": 0,
+      "receipt_sha256": "7ba805587007e7e9abc940404d2db25e31f5b4eacc14932ae4da7cbc62a4b014",
+      "checkpoint_sha256": "dca746531d36629ffd6a404e6cf8bab2354bf2e2a624eabda8791e03bc93085c"
+    },
+    {
+      "seed": 42,
+      "update": 2000,
+      "receipt_sha256": "9a5d91b9a0e30bc50ae2070cd649e71d8d43fff248132f094911356d0effc205",
+      "checkpoint_sha256": "0373a4aea0d5c6f003771a884681cb90ac0c97edd087858b50c9c92b8334f7e2"
+    },
+    {
+      "seed": 91,
+      "update": 0,
+      "receipt_sha256": "2d629d202afac5fb93f9dea73dc38762cdb52ce95915eb93ce3a3d2e2024efd8",
+      "checkpoint_sha256": "c5fc646b12060ab472d14e29cf8f48654f6cbbca389402f854984211f0f75ed9"
+    },
+    {
+      "seed": 91,
+      "update": 2000,
+      "receipt_sha256": "70812d8b404f743cf49d6c2f8b5225dcb4e5be95fbd5d5440dcb28767d9d3528",
+      "checkpoint_sha256": "8d2a331c27353bd523d68a6c712bbd4cee588cafdf5b29b9fbddabf36f2e91fe"
+    }
+  ],
+  "seed_terminal_receipts": [
+    {
+      "seed": 17,
+      "receipt_sha256": "e1c877cb6db0efe9fefcabf708698711d72f5ddb5393ba77da0ad588bdfe294d"
+    },
+    {
+      "seed": 42,
+      "receipt_sha256": "7f8c000bc493f1d47761b4bca7c7ca0ca7bb686547fbf4074783bd4e24154d1d"
+    },
+    {
+      "seed": 91,
+      "receipt_sha256": "493c5f56ba5a4f65c1dedb41b67d53701556229cb96437a32ea6232b4e7686e8"
+    }
+  ],
+  "completed": {
+    "scientific_acquisitions": 1,
+    "seeds": 3,
+    "updates": 6000,
+    "train_row_presentations": 576000,
+    "journal_events": 18021,
+    "heldout_forwards": 0,
+    "score_forwards": 0,
+    "scientific_retry": 0
+  },
+  "resources": {
+    "observed_seconds": 932.9295981,
+    "prior_seconds_charged": 0.7695128,
+    "prior_archive_bytes": 6111,
+    "current_control_bytes": 2229791,
+    "correction_marker_bytes": 2367,
+    "control_high_water": 2238269,
+    "learner_high_water": 8309193,
+    "total_high_water": 10547462,
+    "observation_samples": {
+      "CLOCK": 1,
+      "ADMISSION": 5,
+      "LEARNER": 9734,
+      "READBACK": 6
+    },
+    "prior_floor_delta": 0,
+    "scope": "DIRECT_SEQUENTIAL_PROCESSES_AND_FILE_HIGH_WATER"
+  },
+  "assurance": "SCIENTIFIC_PILOT_B",
+  "limitations": [
+    "Trusted Owner mediated evidence, not direct reviewer Core access or separately authenticated reviewer signature.",
+    "No claim of hard resource enforcement, full process tree observation, exact cumulative writes, same-worker FP flags, network enforcement or OS-enforced isolation.",
+    "No gradient or numerical training replay. Runtime scope pinned files and recorded worker identity. TRAIN scope sealed SHA256 and lengths only.",
+    "Report SHA verified from supplied transcript, not an independent local-machine attestation. Uploaded verifier hash identifies supplied file only."
+  ],
+  "learning_competence": "NOT_EVALUATED",
+  "pr06_eligibility": "SATISFIED_ON_PR05_ACQUISITION_EVIDENCE_BASIS",
+  "pr06_execution_authorized": false,
+  "test": "LOCKED",
+  "heldout_release_authorized": false
+}

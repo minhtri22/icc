@@ -1,0 +1,123 @@
+{
+  "schema": "icc-cc03/pr06-owner-evaluation-admission-proposal/1",
+  "date": "2026-12-06",
+  "phase": "PR06",
+  "status": "PROPOSED_NOT_GRANTED",
+  "parent_contract": "07a094efada9acc8b12693e7aedaa1f6039c62ea",
+  "pr05_acceptance_sha256": "c496d4fc0c73b2b1258a54a90c8ccfda2043a9957941e156cf6b9430bb83208d",
+  "pr05_authority": {
+    "owner_grant_sha256": "6694be3503d27c6a12c4dc841bd843a7e6d37646e933f6c969c2a530bd745b17",
+    "correction_sha256": "1b67c0be6b7c5c61c6967b45661a33d88c1a5b7a59db1eaf43c198461f8347af",
+    "prior_terminal_sha256": "8d31f7d69dab7f0d9aff96bc4814617517f27dfd9c9f8c9fdae261e8f23621b6",
+    "terminal_sha256": "5fbc53a09be476081025ce60fb83f0b01bce067dc4ad20f6ffe399869a58e366",
+    "verified_acquisition_sha256": "dba479bda25cdcb9626c3c70e77983b5199a6c6d93bc34e35b556aff7e177289",
+    "admission_sha256": "8084743a4ce2f28caaea96172a385a4a7a81acb8fc0a1a4b79063f02a725fd95",
+    "worker_terminal_sha256": "b62b8bcb5976862a9a36f9bdc58b7c3228ebc7f4c562993c2c9d06e9b59d99c9",
+    "permit_sha256": "2d658053677dc7dad2d55bb89ce9c88c8c6ab8fae26fb576b926db69e2d6a5e0",
+    "journal_snapshot_sha256": "ac21be79cc6b1a2d677c78e71716382b4a124b0ec8347545cc656b4839f65bf1",
+    "closure_sha256": "38fa2f582c05121f4a8492c9d4fcbd4843efd4e5d0287f96b31100c24c1fa9c4"
+  },
+  "reviewer_report_sha256": "35131e4f5f5519a877dc117c82009fa22eccafbefcd90843a5acfb47b0151915",
+  "checkpoint_seals": [
+    {
+      "seed": 17,
+      "update": 0,
+      "receipt_sha256": "8e9afdc1213969026a427d31b0602a5c06335d40835914ea47c9a26c9644aa42"
+    },
+    {
+      "seed": 17,
+      "update": 2000,
+      "receipt_sha256": "43c8f4b43495ebe507c97e99c828e1fb2d01056bbd42442690313b693aa38080"
+    },
+    {
+      "seed": 42,
+      "update": 0,
+      "receipt_sha256": "7ba805587007e7e9abc940404d2db25e31f5b4eacc14932ae4da7cbc62a4b014"
+    },
+    {
+      "seed": 42,
+      "update": 2000,
+      "receipt_sha256": "9a5d91b9a0e30bc50ae2070cd649e71d8d43fff248132f094911356d0effc205"
+    },
+    {
+      "seed": 91,
+      "update": 0,
+      "receipt_sha256": "2d629d202afac5fb93f9dea73dc38762cdb52ce95915eb93ce3a3d2e2024efd8"
+    },
+    {
+      "seed": 91,
+      "update": 2000,
+      "receipt_sha256": "70812d8b404f743cf49d6c2f8b5225dcb4e5be95fbd5d5440dcb28767d9d3528"
+    }
+  ],
+  "seed_terminal_receipts": [
+    {
+      "seed": 17,
+      "receipt_sha256": "e1c877cb6db0efe9fefcabf708698711d72f5ddb5393ba77da0ad588bdfe294d"
+    },
+    {
+      "seed": 42,
+      "receipt_sha256": "7f8c000bc493f1d47761b4bca7c7ca0ca7bb686547fbf4074783bd4e24154d1d"
+    },
+    {
+      "seed": 91,
+      "receipt_sha256": "493c5f56ba5a4f65c1dedb41b67d53701556229cb96437a32ea6232b4e7686e8"
+    }
+  ],
+  "protocol": {
+    "scientific_precode": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+    "reference_specification": "a79b370b6f9740a6a9b3f3cb1d1a345d98f3b2fd",
+    "numerical_candidate": "7f68e91b74ae18301844fbcf10648035f69cec18",
+    "assurance_addendum": "4c836df97ff1fbc352791038a9cd643759906084",
+    "seeds": [
+      17,
+      42,
+      91
+    ],
+    "updates": [
+      0,
+      2000
+    ],
+    "score_passes": 6,
+    "train_per_pass": 96,
+    "test_per_pass": 48,
+    "logical_score_forwards": 864,
+    "total_logical_forwards_max": 576864,
+    "required_contrasts_per_seed_checkpoint": {
+      "imp_reversal": 4,
+      "symmetry": 48,
+      "irrelevant_flip": 72,
+      "operator_substitution": 144
+    },
+    "extra_training_updates": 0,
+    "retry": 0,
+    "verdict": "V02 sections 5-6, PR02, existing adjudication.py; strict finite logits; ties incorrect; preserve valid negative outcomes, distinguish native competence from learned acquisition."
+  },
+  "budget": {
+    "evaluation_seconds": 210,
+    "evaluation_artifact_bytes": 62914560,
+    "terminal_reserve_seconds": 15,
+    "terminal_reserve_bytes": 1048576,
+    "peak_worker_rss": 2147483648,
+    "max_worker_threads": 4,
+    "max_concurrent_workers": 1,
+    "total_assay_seconds": 1800,
+    "total_assay_artifact_bytes": 268435456,
+    "acquisition_headroom_transfer": false
+  },
+  "scope_requested": "Owner approval of exact PR06 scope and minimal evaluation integration preparation only; existing components first, no new framework. Scientific eligibility is accepted. No TEST release or live execution until exact PR06 controller/evaluator source and prospective resource reservation are bound, actual closure/terminal/seal chronology validated and separate Owner TEST grant is recorded before access.",
+  "existing_components": [
+    "cc03/forward.py",
+    "cc03/evidence.py",
+    "cc03/verifier.py",
+    "cc03/control.py",
+    "cc03/adjudication.py",
+    "cc03/custodian.py"
+  ],
+  "remaining_execution_binding": "No live PR06 controller exists in exact research tree. Reuse existing qualified modules; add only minimal phase integration for lawful custodian release, immutable checkpoint evaluation, prediction seals before independent scoring, resource/terminal receipts and V02 adjudication. No numerical source change; no extra evaluation gate or model run. Exact source pins and no-model targeted checks before live grant. Preserve control.admit_live() fail-closed.",
+  "release_conditions": "Bind actual journal identity/snapshot, closure and seed receipts, ordered six seals, prospective release receipt and sequence after acquisition closure per control.require_test_release(); trusted Owner procedural roles; evaluator inputs only after separate TEST grant; never provide raw roster/TEST or scores to learner. Independent verifier joins all panels and 268 contrasts per checkpoint with no extra forward. Owner-mediated private execution if lawful Core scope unavailable.",
+  "test": "LOCKED",
+  "heldout_release_authorized": false,
+  "evaluation_execution_authorized": false,
+  "scientific_verdict": "PENDING"
+}

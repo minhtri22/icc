@@ -1,0 +1,277 @@
+{
+  "schema": "icc-cc03/pr06-test-release-admission-proposal/1",
+  "operation": "ICC_PR06_MINIMAL_EVALUATION_INTEGRATION_AND_TEST_ADMISSION_SETTLEMENT",
+  "date": "2026-12-06",
+  "phase": "PR06",
+  "status": "PROPOSED_NOT_GRANTED",
+  "test": "LOCKED",
+  "execution_authorized": false,
+  "heldout_release_authorized": false,
+  "scientific_verdict": "PENDING",
+  "parent": "fed80342060068478afb6f69fe2eae2a8b37705b",
+  "source_commit": "07eee52dd9db2258d6c7987de759f1f362cb5c9c",
+  "owner_proposal_sha256": "1aa49452a948c4d7158443188214877a06ac6d916b0bd19b81beffc3d7b2fa30",
+  "pr05_closeout_sha256": "c496d4fc0c73b2b1258a54a90c8ccfda2043a9957941e156cf6b9430bb83208d",
+  "pr05_disposition": "CLOSED_SCOPED",
+  "assurance": "SCIENTIFIC_PILOT_B",
+  "source_manifest_sha256": "134da2c67134ec95a33f7e8bf3870ed9c0f4632e972fd4534762e65f6ef1589f",
+  "source_manifest_serialization": "ASCII JSON, sorted keys, no optional whitespace, one final LF as in cc03/evidence.py canonical()",
+  "source_files": {
+    "cc03/adjudication.py": {
+      "bytes": 8833,
+      "sha256": "e31371714c1a2905b4f1ceb02b02e03e96a96199b93827df3aa981fbc546b831"
+    },
+    "cc03/control.py": {
+      "bytes": 13768,
+      "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+    },
+    "cc03/custodian.py": {
+      "bytes": 2131,
+      "sha256": "5b8ff8332303a9cef17cee90344c419e28bd84e945796124b05e16320c10d280"
+    },
+    "cc03/evidence.py": {
+      "bytes": 8543,
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+    },
+    "cc03/forward.py": {
+      "bytes": 1179,
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    "cc03/pr06_control.py": {
+      "bytes": 16454,
+      "sha256": "952ab019fc6d25ffbfd27a70143a492a7c503d007f8c13d6e87ce89bfa16e100"
+    },
+    "cc03/pr06_custody.py": {
+      "bytes": 1239,
+      "sha256": "aea4ea093ae6a3d54b655f5ed37e4cda6510deb907a073f7fed682c12a2900c2"
+    },
+    "cc03/pr06_evaluate.py": {
+      "bytes": 3005,
+      "sha256": "a7ca90db884753de1d2fcdbb682ed890015443bce1598ca4a782ed660cdb8a6e"
+    },
+    "cc03/pr06_verify.py": {
+      "bytes": 1761,
+      "sha256": "cd766b40871d9d46dbbfc8097046e7322ed2f87cf63841451705c958cef005d0"
+    },
+    "cc03/verifier.py": {
+      "bytes": 11867,
+      "sha256": "a40c3f4df3d5e3766c55239ea566ed80a8892c10c9c5fe09138e7dde9d42ce75"
+    }
+  },
+  "qualification": {
+    "path": "docs/ICC_F1_PR06_CC03_TARGETED_NO_MODEL_QUALIFICATION_V01.json",
+    "sha256": "8399f4846eeef8aee3b5ee47fc2157b3b09a50317531e0fce38544e4876c5f15",
+    "scope": "PASS_SCOPED_AUTHOR_NO_MODEL",
+    "tests_passed": 7,
+    "terminal_event_id": 6276,
+    "job": "rjob_45ec44b0162a72ada8ddb9222ebbda20",
+    "model_forwards": 0,
+    "heldout_reads": 0
+  },
+  "protocol": {
+    "scientific_precode": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+    "reference_specification": "a79b370b6f9740a6a9b3f3cb1d1a345d98f3b2fd",
+    "numerical_candidate": "7f68e91b74ae18301844fbcf10648035f69cec18",
+    "assurance_addendum": "4c836df97ff1fbc352791038a9cd643759906084",
+    "seeds": [
+      17,
+      42,
+      91
+    ],
+    "updates": [
+      0,
+      2000
+    ],
+    "score_passes": 6,
+    "train_per_pass": 96,
+    "test_per_pass": 48,
+    "logical_score_forwards": 864,
+    "total_logical_forwards_max": 576864,
+    "required_contrasts_per_seed_checkpoint": {
+      "imp_reversal": 4,
+      "symmetry": 48,
+      "irrelevant_flip": 72,
+      "operator_substitution": 144
+    },
+    "extra_training_updates": 0,
+    "retry": 0,
+    "verdict": "V02 sections 5-6, PR02, existing adjudication.py; strict finite logits; ties incorrect; preserve valid negative outcomes, distinguish native competence from learned acquisition.",
+    "verify_only_after_all_twelve_prediction_panels_sealed": true
+  },
+  "allocation": {
+    "checkpoints": 6,
+    "logical_forwards": 864,
+    "evaluation_seconds": 210,
+    "evaluation_artifact_bytes": 62914560,
+    "terminal_reserve_seconds": 15,
+    "terminal_reserve_bytes": 1048576,
+    "peak_worker_rss": 2147483648,
+    "max_worker_threads": 4,
+    "max_concurrent_workers": 1,
+    "extra_optimizer_updates": 0,
+    "retry": 0,
+    "acquisition_headroom_transfer": false
+  },
+  "prospective_reservations": [
+    {
+      "unit": "custodian release",
+      "count": 1,
+      "seconds_each": 30,
+      "bytes_each": 4194304
+    },
+    {
+      "unit": "sealed checkpoint scoring",
+      "count": 6,
+      "seconds_each": 20,
+      "bytes_each": 4194304,
+      "rows_each": 144
+    },
+    {
+      "unit": "independent verification",
+      "count": 1,
+      "seconds_each": 45,
+      "bytes_each": 32505856
+    },
+    {
+      "unit": "terminal",
+      "count": 1,
+      "seconds_each": 15,
+      "bytes_each": 1048576
+    }
+  ],
+  "outer_assay": {
+    "seconds_ceiling": 1800,
+    "artifact_bytes_ceiling": 268435456,
+    "preparation_seconds_charged": 90,
+    "acquisition_seconds_reserved": 1500,
+    "evaluation_seconds_reserved": 210,
+    "preparation_bytes_charged": 4194304,
+    "acquisition_bytes_reserved": 201326592,
+    "evaluation_bytes_reserved": 62914560
+  },
+  "release_predecessor": {
+    "checkpoint_seals": [
+      {
+        "seed": 17,
+        "update": 0,
+        "receipt_sha256": "8e9afdc1213969026a427d31b0602a5c06335d40835914ea47c9a26c9644aa42",
+        "checkpoint_sha256": "f0595c5a76c7666aa09fe5785eacf55bafc672bc042be229f92b39f0cf61322c"
+      },
+      {
+        "seed": 17,
+        "update": 2000,
+        "receipt_sha256": "43c8f4b43495ebe507c97e99c828e1fb2d01056bbd42442690313b693aa38080",
+        "checkpoint_sha256": "b0241f04278976ba602b8d696177dd61bde9adc3a2e85cfb24a1197cbd4768e5"
+      },
+      {
+        "seed": 42,
+        "update": 0,
+        "receipt_sha256": "7ba805587007e7e9abc940404d2db25e31f5b4eacc14932ae4da7cbc62a4b014",
+        "checkpoint_sha256": "dca746531d36629ffd6a404e6cf8bab2354bf2e2a624eabda8791e03bc93085c"
+      },
+      {
+        "seed": 42,
+        "update": 2000,
+        "receipt_sha256": "9a5d91b9a0e30bc50ae2070cd649e71d8d43fff248132f094911356d0effc205",
+        "checkpoint_sha256": "0373a4aea0d5c6f003771a884681cb90ac0c97edd087858b50c9c92b8334f7e2"
+      },
+      {
+        "seed": 91,
+        "update": 0,
+        "receipt_sha256": "2d629d202afac5fb93f9dea73dc38762cdb52ce95915eb93ce3a3d2e2024efd8",
+        "checkpoint_sha256": "c5fc646b12060ab472d14e29cf8f48654f6cbbca389402f854984211f0f75ed9"
+      },
+      {
+        "seed": 91,
+        "update": 2000,
+        "receipt_sha256": "70812d8b404f743cf49d6c2f8b5225dcb4e5be95fbd5d5440dcb28767d9d3528",
+        "checkpoint_sha256": "8d2a331c27353bd523d68a6c712bbd4cee588cafdf5b29b9fbddabf36f2e91fe"
+      }
+    ],
+    "seed_terminal_receipts": [
+      {
+        "seed": 17,
+        "receipt_sha256": "e1c877cb6db0efe9fefcabf708698711d72f5ddb5393ba77da0ad588bdfe294d"
+      },
+      {
+        "seed": 42,
+        "receipt_sha256": "7f8c000bc493f1d47761b4bca7c7ca0ca7bb686547fbf4074783bd4e24154d1d"
+      },
+      {
+        "seed": 91,
+        "receipt_sha256": "493c5f56ba5a4f65c1dedb41b67d53701556229cb96437a32ea6232b4e7686e8"
+      }
+    ],
+    "pr05_pins": {
+      "owner_grant_sha256": "6694be3503d27c6a12c4dc841bd843a7e6d37646e933f6c969c2a530bd745b17",
+      "correction_sha256": "1b67c0be6b7c5c61c6967b45661a33d88c1a5b7a59db1eaf43c198461f8347af",
+      "prior_terminal_sha256": "8d31f7d69dab7f0d9aff96bc4814617517f27dfd9c9f8c9fdae261e8f23621b6",
+      "terminal_sha256": "5fbc53a09be476081025ce60fb83f0b01bce067dc4ad20f6ffe399869a58e366",
+      "verified_acquisition_sha256": "dba479bda25cdcb9626c3c70e77983b5199a6c6d93bc34e35b556aff7e177289",
+      "admission_sha256": "8084743a4ce2f28caaea96172a385a4a7a81acb8fc0a1a4b79063f02a725fd95",
+      "worker_terminal_sha256": "b62b8bcb5976862a9a36f9bdc58b7c3228ebc7f4c562993c2c9d06e9b59d99c9",
+      "permit_sha256": "2d658053677dc7dad2d55bb89ce9c88c8c6ab8fae26fb576b926db69e2d6a5e0",
+      "journal_snapshot_sha256": "ac21be79cc6b1a2d677c78e71716382b4a124b0ec8347545cc656b4839f65bf1",
+      "closure_sha256": "38fa2f582c05121f4a8492c9d4fcbd4843efd4e5d0287f96b31100c24c1fa9c4"
+    },
+    "reviewer_report_sha256": "35131e4f5f5519a877dc117c82009fa22eccafbefcd90843a5acfb47b0151915",
+    "journal_events": 18021,
+    "current_originals_reread": false,
+    "prospective_sequence_rule": "Greater than closure sequence plus one and all preceding PR05 events. Derive from the authenticated verified-acquisition receipt and record durably before held-out access."
+  },
+  "runtime_contract": {
+    "v04_manifest": "docs/ICC_F1_PR03_CC03_NON_ROSTER_FIXTURE_MANIFEST_V04.json",
+    "v04_sha256": "eb961eea2b91cf4099accc7b2769a3b3e850ea91b58f6de90639e2686d9c755d",
+    "no_model_observed": {
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26300-SP0"
+    },
+    "future_live_binding": "Verify loaded code, runtime and numerical environment against V04 and supply exact role, resource and configuration receipts."
+  },
+  "execution_binding": {
+    "controller": "cc03.pr06_control.run",
+    "custodian": "cc03.pr06_custody.release_panels",
+    "evaluator": "cc03.pr06_evaluate.evaluate_checkpoint",
+    "verifier": "cc03.pr06_verify.verify_checkpoint",
+    "live_dispatch_standalone": false,
+    "original_admission_check": "cc03.control.admit_live() remains fail-closed",
+    "route": "Separate Owner-approved lawful private supervision. Core Primary only if admitted for private custody, otherwise the existing Owner-mediated process.",
+    "authority_inputs": "Supply exact proposal bytes, exact separate Owner grant bytes with digest independently trusted by the Owner channel, exact prospective release bytes and exact PR05 closeout, verified-acquisition and admission bytes. Prior acquisition receipts stay read-only.",
+    "supervisor_bind": "Reserve a unique durable one-shot run allocation. Attest actual role/source/runtime/config/custody and preventive hard resource boundaries. Return pinned role and resource receipt digests plus the ordered six read-back checkpoint binary digests before any private release.",
+    "supervisor_release": "Release from the already committed and audited roster after the gate. Bind roster seal to PR05 admission, projection of TRAIN features to the prior X seal, evaluator inputs to the ordered panel digests, and verifier keys to independently authorized audit inputs.",
+    "supervisor_evaluate": "Dispatch exactly one read-only checkpoint pass at a time with only released feature inputs. Feed keys only to the prediction ledger wrapper, never to the forward kernel. Return observed work and immutable TRAIN and TEST prediction seals.",
+    "supervisor_verify": "After all twelve seals, dispatch the independent verifier against the actual authorized expected keys. Publish separate sealed correctness and contrast ledgers and return scoped observations.",
+    "supervisor_finalize": "Use terminal reserve, check no further run remains active, account externally for all bounded observations and verify the terminal and absent evidence. The caller preserves any invalid or partial allocation and never retries.",
+    "release_receipt_keys": [
+      "schema",
+      "phase",
+      "sequence",
+      "journal",
+      "journal_snapshot",
+      "closure_receipt",
+      "acquisition_receipts",
+      "seal_digests",
+      "source",
+      "runtime",
+      "config",
+      "roster",
+      "train_x",
+      "resource_receipt",
+      "role_receipt",
+      "principals",
+      "allocation",
+      "retry"
+    ]
+  },
+  "pending_live_evidence": [
+    "Exact separate Owner TEST grant for these proposal bytes and an exact prospective release receipt.",
+    "Read back actual private PR05 admission, verified-acquisition and six checkpoints against the inherited pins before touching TEST. Bind observed journal identity, closure, seed terminals and post-acquisition order to the release.",
+    "Actual one-shot reservation, bounded lawful role execution, same-worker numerical/runtime pins and observed access/isolation boundary. Synthetic tests do not establish them."
+  ],
+  "limitations": [
+    "Qualification không phải nghiệm thu khoa học hoặc nghiệm thu độc lập. Không có số đo năng lực học hay tổng quát hóa.",
+    "Giới hạn 210 giây và 60 MiB được kiểm tra như sổ đặt trước trên dữ liệu giả lập. Chưa xác nhận mức dùng của luồng đánh giá thật.",
+    "Controller nhận supervisor tin cậy do Owner chỉ định. Chưa xác nhận một live adapter, quyền truy cập TEST hoặc cách ly principal ở cấp hệ điều hành trong phiên này.",
+    "PR05 giữ trạng thái CLOSED_SCOPED theo closeout đã có."
+  ]
+}

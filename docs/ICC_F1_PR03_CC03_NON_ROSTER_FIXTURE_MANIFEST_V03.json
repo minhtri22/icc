@@ -1,0 +1,285 @@
+{
+  "schema": "icc-cc03/pr03-synthetic-fixture-manifest/2",
+  "operation": "ICC_F1_PR03_CC03_TARGETED_RESIDUAL_REMEDIATION_V03",
+  "disposition": "PROPOSED_OWNER_APPROVAL_REQUIRED; ZERO_CASES_EXECUTED",
+  "quyen_thuc_thi_fixture": false,
+  "quyen_thuc_thi_khoa_hoc": false,
+  "test": "LOCKED",
+  "predecessor": "04095d477e076a4c737daf8ae359461caef4c762",
+  "authority": {
+    "receipt_sha256": "3a7c3f070a8a22aff52175895b7b7f06ca0895ec7229ae08cc4397632ffd7b01",
+    "precode": "f32fa24f342d19e4d86e9e7b09115c19b64cfcf4",
+    "precode_sha256": "e78dde9a428882f0262f1fb4fcc2dec454976d27fb9bd8cf8de2bcce1dc1a844",
+    "pr02": "a79b370b6f9740a6a9b3f3cb1d1a345d98f3b2fd",
+    "pr02_sha256": "18becabdfbfb5622642a4e1648d82fd35d7f2849e1768e7491a6074db4174033",
+    "formal_pr02_commit": "30c9cbf6806add7c2e730921a76f0fa2fdfbaa73",
+    "fixture_manifest_v01_sha256": "35d5d63f3b8ae0f2c88593256548f5a8a26793d46548111eb7f715a885e62b07",
+    "formal_opening": {
+      "sha256": "0c0dc3a3ed9733f2390cf8d6e122a8cfde7136fb87253bbe09b7b6db66e1520e",
+      "event": 6064,
+      "bytes": 3736
+    },
+    "wp01": {
+      "sha256": "5b151dc709c036689a828e1aa2f92d5a67ec9d8c87c2ca9d25d934f168bb0fa9",
+      "event": 6066,
+      "bytes": 23184
+    },
+    "existing_pr03_task": "tsk_94e53238c245a9076f934f19",
+    "fixture_manifest_v02_sha256": "228380384fe807ae02913650b0d7f18e775039ef3292a1dfa86a34c56cd46e74"
+  },
+  "source_and_config": {
+    "cc03/adjudication.py": {
+      "bytes": 8833,
+      "sha256": "e31371714c1a2905b4f1ceb02b02e03e96a96199b93827df3aa981fbc546b831"
+    },
+    "cc03/control.py": {
+      "bytes": 13768,
+      "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+    },
+    "cc03/custodian.py": {
+      "bytes": 2131,
+      "sha256": "5b8ff8332303a9cef17cee90344c419e28bd84e945796124b05e16320c10d280"
+    },
+    "cc03/evidence.py": {
+      "bytes": 8543,
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+    },
+    "cc03/fixtures.py": {
+      "bytes": 19489,
+      "sha256": "08f0a684183bc41e44143e0349b7dd27982055fa2115515709f435cb54cfd0e7"
+    },
+    "cc03/forward.py": {
+      "bytes": 1179,
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    "cc03/reference.py": {
+      "bytes": 6652,
+      "sha256": "27dc9fd2c2d102180d1e7958a5d974ea68b4f5ab2d62505d75be528403e1dbe5"
+    },
+    "cc03/verifier.py": {
+      "bytes": 11867,
+      "sha256": "a40c3f4df3d5e3766c55239ea566ed80a8892c10c9c5fe09138e7dde9d42ce75"
+    },
+    "docs/ICC_F1_PR03_CC03_TECHNICAL_BINDING_V01.md": {
+      "bytes": 14941,
+      "sha256": "d1e34ec8d3c65f4579c89f3e03e65d00788ba65a75f95f16fbbe258e526faa5b"
+    }
+  },
+  "runtime": {
+    "stdlib_python_sources": {
+      "files": 1807,
+      "sha256": "10710d61fec4d7879e21689ed5f70c81b2cc85219829e9874ab8b5a7a8484524"
+    },
+    "python_dynamic_modules": {
+      "files": 38,
+      "sha256": "35a1080470e7484c64881fbde96a3fe8e258c43dedbc596fa62acada322fa193"
+    },
+    "python_files": {
+      "python.exe": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+      "python312.dll": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+      "vcruntime140.dll": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4",
+      "vcruntime140_1.dll": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8",
+      "DLLs/_decimal.pyd": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d",
+      "DLLs/_hashlib.pyd": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba",
+      "DLLs/libcrypto-3.dll": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+    },
+    "windows_files": {
+      "ucrtbase.dll": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+    },
+    "platform": "Microsoft Windows AMD64 10.0.26300.9974",
+    "cpu_signature": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+    "python_build": "CPython 3.12.10 tags/v3.12.10:0cc8128 MSC v.1943 AMD64",
+    "fp": "binary64 RNE, FTZ=DAZ=0, phép toán vô hướng tách riêng và một luồng số học.",
+    "python_cache": "Vùng bộ nhớ đệm riêng, ban đầu rỗng, và -B.",
+    "environment": "Giữ nguyên -I -S, phạm vi mã/runtime chỉ đọc và biến môi trường tối thiểu.",
+    "status": "METADATA_ONLY — Chờ xác nhận thư viện thực tế được nạp, cờ FP và kiểm định độc lập."
+  },
+  "driver": {
+    "argv": [
+      "-I",
+      "-S",
+      "-B",
+      "-X",
+      "pycache_prefix={private_empty_root}",
+      "-c",
+      "import os,sys\nfrom pathlib import Path\nsource,case,allocation=sys.argv[1:]\nsys.path.insert(0,source)\nfrom cc03.fixtures import run_case\nroot=Path(allocation)\ndata=run_case(case,root)\nwith (root/'evidence.bin').open('xb') as out:\n    if out.write(data)!=len(data): raise OSError('short fixture output')\n    out.flush()\n    os.fsync(out.fileno())\nif (root/'evidence.bin').read_bytes()!=data: raise OSError('fixture readback differs')\n",
+      "{read_only_candidate_root}",
+      "{case_id}",
+      "{fresh_case_allocation}"
+    ],
+    "entry": "cc03.fixtures.run_case(case_id, allocation)",
+    "assertions": "Bật assert.",
+    "cwd": "Vùng làm việc riêng, rỗng, tách biệt khỏi mã nguồn và dữ liệu thật.",
+    "execution": "Tối đa một worker, năm lượt theo thứ tự. F01 có hai lượt nội bộ đã định. Không chạy lại.",
+    "operator": "Chỉ môi trường đã được phê duyệt cho Machine-1 qua Remote-MCP Core nếu yêu cầu chạy được cấp sau này."
+  },
+  "budget": {
+    "max_worker_launches": 5,
+    "max_concurrent_workers": 1,
+    "max_case_invocations": 5,
+    "max_numeric_passes_f01": 2,
+    "max_retries": 0,
+    "active_wall_s": 120,
+    "preflight_s": 18,
+    "terminal_and_cleanup_reserve_s": 16,
+    "worker_tree_max_threads": 1,
+    "worker_tree_peak_resident_bytes": 268435456,
+    "cumulative_persisted_bytes": 2097152,
+    "max_live_output_bytes": 2097152,
+    "terminal_and_cleanup_reserve_bytes": 524288,
+    "preflight_max_output_bytes": 524288,
+    "per_case_max_output_bytes": 131072,
+    "per_case_stdout_plus_stderr_bytes_inside_output_cap": 16384,
+    "network_calls": 0,
+    "assay_rosters_assignments_states_seed_tensors_model_forwards_batches_training_steps_test_releases": 0
+  },
+  "ngan_sach_hop_nhat_de_xuat": {
+    "status": "CHỜ CHỦ SỞ HỮU PHÂN XỬ",
+    "opening_outer": {
+      "aggregate_active_wall_s": 300,
+      "worker_threads": 1,
+      "peak_rss_bytes": 1073741824,
+      "technical_evidence_bytes": 33554432,
+      "termination_reserve_s": 60,
+      "scope": "Toàn bộ công việc kỹ thuật PR03 trong phạm vi Opening WP01–WP08/TQ01–TQ10 và chi phí phải tính vào đó."
+    },
+    "fixture_inner": {
+      "scope": "Phong bì riêng F01–F05. Giữ 120 giây gồm 18 giây tiền kiểm, 86 giây cho ca và 16 giây kết thúc; áp dụng chặn 1 luồng của Opening. Giữ 256 MiB RSS và 2 MiB hiện vật.",
+      "accounting": "Một lượt tiêu thụ được ghi một lần ở sổ gốc và chiếu vào cả hạn mức liên quan. Giữ riêng dự trữ kết thúc 60 giây của toàn operation và 16 giây trong phong bì fixture; chưa cấp quyền dùng phần dự trữ."
+    },
+    "ledger": {
+      "opening_6064": {
+        "status": "SUCCEEDED",
+        "exit_code": 0,
+        "artifact_bytes": 3736,
+        "active_wall_s": null,
+        "peak_rss_bytes": null,
+        "worker_threads": null
+      },
+      "wp01_6066": {
+        "status": "SUCCEEDED",
+        "exit_code": 0,
+        "artifact_bytes": 23184,
+        "reported_static_body_elapsed_s": 0.01599999999598367,
+        "active_wall_s": null,
+        "peak_rss_bytes": null,
+        "worker_threads": null
+      },
+      "confirmed_handoff_document_bytes": 26920,
+      "v01_fixture_dispatches": 0,
+      "v02_fixture_dispatches": 0,
+      "remaining_outer": null,
+      "reason": "Chưa đủ đồng hồ toàn operation, đỉnh RSS, số luồng và hiện vật tích lũy, gồm chi phí xuất bản nếu thuộc phạm vi. Thời lượng thân WP01 và byte của hai hồ sơ chỉ là số đo từng phần.",
+      "v03_fixture_dispatches": 0
+    },
+    "admission_rule": "Chỉ trình thực thi sau khi chốt sổ phần đã dùng, giữ đủ 60 giây kết thúc ở phạm vi Opening và còn đủ toàn bộ phong bì fixture 120 giây. Chứng minh các giới hạn chưa xác nhận bằng cùng biên nhận tiền kiểm. Không cộng ngân sách hoặc lấy chênh lệch làm quyền chạy."
+  },
+  "preflight": [
+    "Cần phê duyệt riêng của Chủ sở hữu cho đúng commit, mã băm manifest, sổ ngân sách hợp nhất và F01–F05.",
+    "Cần đọc lại nguồn, định danh/runtime hiệu lực, cách ly, chặn RSS, luồng, thời gian và đầu ra cho cùng worker. Bảo toàn giới hạn sai số trước kết quả và giữ đường đối chiếu độc lập.",
+    "Khi còn thiếu điều kiện, giữ HOLD và 0 lượt khởi chạy. Giữ nguyên có điều kiện của PR04–PR06 và TEST."
+  ],
+  "phan_dinh_so_hoc": {
+    "primitive": "F01 giữ các ca primitive V01 và chặn sai số đã khóa.",
+    "composition": "Phép thử thành phần mới khóa activation, cotangent và toán hạng khai báo trong mã. Oracle VJP từ phép tính tay/Fraction, Adam từ công thức Fraction và ô làm tròn độc lập. Yêu cầu đúng từng bit và so byte giữa hai lượt.",
+    "statics": "Chứng minh ánh xạ số thứ tự và vòng lặp thật 12→128→2; xác nhận 96 hàng và tỉ lệ chia vẫn cố định. Kết quả thành phần nhỏ chỉ có giá trị trong phạm vi toán hạng được thử."
+  },
+  "coverage": {
+    "TQ01": [
+      "F02",
+      "F03",
+      "Định danh, tuần tự chuẩn, metadata và liên kết bằng chứng. Điều kiện khóa nguồn và thư viện thực tế do tiền kiểm xác nhận."
+    ],
+    "TQ02": [
+      "F02",
+      "So nhãn/encoder từ hai đường độc lập và khóa ghép giả lập. Kiểm toán roster thật thuộc giai đoạn sau."
+    ],
+    "TQ03": [
+      "F03",
+      "Bảo vệ ghi đè và phát hiện tệp giả lập bị sửa. Cách ly, ACL, từ chối truy cập và quyền hiệu lực của worker vẫn chờ bằng chứng ngoài ca."
+    ],
+    "TQ04": [
+      "F01",
+      "Hai trọng số vô hướng với định danh giả lập 1009 và oracle SHA độc lập."
+    ],
+    "TQ05": [
+      "F01",
+      "Primitive FP64 và hợp thành VJP trên hai hàng toán hạng nhỏ cấp sẵn. Kiểm tra thứ tự và vị trí gradient bằng lập luận tĩnh."
+    ],
+    "TQ06": [
+      "F01",
+      "Adam vô hướng và chuyển đầy đủ theta/m/v giả lập 12 phần tử. So từng giá trị với oracle độc lập."
+    ],
+    "TQ07": [
+      "F01",
+      "Hai lượt đã định trước, so byte đầu ra và giữ ca từ chối giá trị không hữu hạn."
+    ],
+    "TQ08": [
+      "F02",
+      "F03",
+      "F05",
+      "Ghép khóa, sổ dự đoán lỗi, niêm phong, và thứ tự checkpoint theo nhật ký giả lập. Cách ly thực tế vẫn chờ chứng cứ."
+    ],
+    "TQ09": [
+      "F04",
+      "Ưu tiên verdict và phụ thuộc đã định phạm vi, giữ kết quả âm độc lập."
+    ],
+    "TQ10": [
+      "F05",
+      "Dự trữ, dừng dự phòng, vi phạm và biên nhận giả lập. Giới hạn thực tế cho cây worker và biên nhận kết thúc thuộc tiền kiểm và lúc thực thi."
+    ]
+  },
+  "cases": [
+    {
+      "id": "F01-FP64",
+      "wall_s": 60,
+      "passes": 2,
+      "contract": "Giữ các ca primitive V01. Thêm hai hàng VJP 2×2×2 cấp sẵn activation và đạo hàm đầu ra, tích lũy theo vị trí W1/b1/W2/b2 và chia hai. Đối chiếu 12 gradient bằng hằng số nhị phân tính tay/Fraction, 36 giá trị của theta/m/v bằng oracle Adam độc lập. Kiểm tra sai chiều và lỗi moment cuối. So byte trong hai lượt đã định. Không gọi forward hay update thực.",
+      "exact_inputs": "Hằng số và đường vào của đúng ca trong cc03/fixtures.py, theo mã băm bên dưới.",
+      "primary_artifact": "evidence.bin với byte và SHA-256. F03 thêm đúng hai vùng niêm phong giả lập."
+    },
+    {
+      "id": "F02-ROWS",
+      "wall_s": 6,
+      "passes": 1,
+      "contract": "Giữ tám khóa tổng hợp V01, hai đường tính nhãn, strict tie và sáu ghép cặp. So sổ giữ dòng thiếu, trùng, sai dạng, không hữu hạn và sai mã băm cùng phạm vi ảnh hưởng. Mã lỗi dòng/khóa sai dạng phải là MALFORMED_ROW_OR_KEY theo verifier.",
+      "exact_inputs": "Hằng số và đường vào của đúng ca trong cc03/fixtures.py, theo mã băm bên dưới.",
+      "primary_artifact": "evidence.bin với byte và SHA-256. F03 thêm đúng hai vùng niêm phong giả lập."
+    },
+    {
+      "id": "F03-SEAL",
+      "wall_s": 8,
+      "passes": 1,
+      "contract": "Giữ hai vùng niêm phong giả lập V01; đối chiếu metadata count/dtype/shape, từ chối nguồn sai, tạo sổ INVALID có phạm vi khi đọc bằng chứng thiếu thành phần. Dữ liệu giữ chỗ, không có 96 dự đoán thật. Seed 17 chỉ là trường metadata giữ chỗ đúng schema; không tạo tensor, roster hay dự đoán thật. Thêm đối chứng âm từ chối seed 1009; phạm vi sổ INVALID và claim dùng cùng seed metadata 17.",
+      "exact_inputs": "Hằng số và đường vào của đúng ca trong cc03/fixtures.py, theo mã băm bên dưới.",
+      "primary_artifact": "evidence.bin với byte và SHA-256. F03 thêm đúng hai vùng niêm phong giả lập."
+    },
+    {
+      "id": "F04-VERDICT",
+      "wall_s": 6,
+      "passes": 1,
+      "contract": "Bảo toàn ma trận V01. Thêm lỗi chỉ ảnh hưởng update-0, lỗi cắt đứt phụ thuộc TRAIN của kết quả âm, lỗi thiếu chứng minh cách ly và mã tham chiếu lan ra phạm vi chung.",
+      "exact_inputs": "Hằng số và đường vào của đúng ca trong cc03/fixtures.py, theo mã băm bên dưới.",
+      "primary_artifact": "evidence.bin với byte và SHA-256. F03 thêm đúng hai vùng niêm phong giả lập."
+    },
+    {
+      "id": "F05-CONTROL",
+      "wall_s": 6,
+      "passes": 1,
+      "contract": "Giữ dự trữ và dừng giả lập. Thêm nhật ký checkpoint một seed giả lập, từ chối niêm phong muộn hoặc ràng buộc tham số/seed sai. TEST và đường vận hành khoa học tiếp tục bị khóa.",
+      "exact_inputs": "Hằng số và đường vào của đúng ca trong cc03/fixtures.py, theo mã băm bên dưới.",
+      "primary_artifact": "evidence.bin với byte và SHA-256. F03 thêm đúng hai vùng niêm phong giả lập."
+    }
+  ],
+  "terminal": {
+    "required": "Ghi bằng chứng gốc, byte/SHA-256, định danh, giới hạn hiệu lực, số đếm, nguyên nhân và trạng thái từng ca, thời lượng và tài nguyên dự trữ, cùng kết luận đối chiếu độc lập.",
+    "stop": "Dừng trước khi thiếu khoản dự trữ hoặc khi có sai lệch đầu tiên. Giữ lại bằng chứng lỗi và mọi ca chưa tới.",
+    "scope": "Tách rà soát tĩnh, kiểm định tổng hợp và tiếp nhận khoa học thực tế. PR04–PR06 và TEST tiếp tục khóa."
+  },
+  "khac_phuc_ton_du_v03": {
+    "pham_vi": "Chỉ PR03-R02.a và PR03-R02.b. Sửa fixture, giữ nguyên schema khoa học và taxonomy verifier.",
+    "r02a": "Đối chiếu assertion F02 với mã MALFORMED_ROW_OR_KEY tại verifier.py.",
+    "r02b": "F03 dùng seed 17 chỉ làm metadata giả lập; giữ nguyên tập seed khoa học 17/42/91 và đặc tả đối chứng từ chối seed 1009. F01 dùng toán hạng seed giả lập 1009 như V02, không thay đổi.",
+    "trang_thai": "Đối chiếu tĩnh cấp tác giả; chưa chạy ca nào, chưa nghiệm thu độc lập. Ngân sách toàn PR03 còn lại chưa xác định; L2 HOLD, L3 LOCKED."
+  }
+}

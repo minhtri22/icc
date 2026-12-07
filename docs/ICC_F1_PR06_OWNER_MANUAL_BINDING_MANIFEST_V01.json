@@ -1,0 +1,18 @@
+{
+  "schema": "icc-cc03/pr06-owner-manual-binding-manifest/1",
+  "parent": "724f3702086f53ccf8a959e6c934ede10a36b8ba",
+  "proposal_sha256": "ac39cb505e40efca24925397fe12900d6a9fe6f2af2a403137d0549cde26f3fa",
+  "owner_approval": "2026-12-06 actual execution binding; preserve Scientific Pilot B, TEST locked",
+  "source_files": {
+    "cc03/pr06_owner_manual.py": {
+      "bytes": 33007,
+      "sha256": "23692ed457f8086d28c084ed330aa07858e87789f4488fffbdd10e388b9c174e"
+    },
+    "cc03/pr06_owner_manual_no_model.py": {
+      "bytes": 8074,
+      "sha256": "eb5a3a3a4885e1eb8961f1d1b32289882e42f415547ccc29ee23ba2ca39c3d80"
+    }
+  },
+  "scope": "PR06-only actual OWNER_MANUAL adapter; preflight reads original predecessor and seal metadata, not roster contents. No live grant. Direct sequential process sampling; not hard enforcement. Prior original preflight receipt bytes and active time are charged once at live evaluation.",
+  "test": "LOCKED"
+}

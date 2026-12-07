@@ -1,0 +1,181 @@
+{
+  "schema": "icc-cc03/pr06-actual-owner-manual-preflight-settlement/1",
+  "date": "2026-12-06",
+  "operation": "ICC_PR06_MINIMAL_EVALUATION_INTEGRATION_AND_TEST_ADMISSION_SETTLEMENT",
+  "parent": "1de8fcd26145016bb406bb158b92a56a2f4d35e9",
+  "source_candidate": "8194b14669d17931771ee9e2c300309fad655836",
+  "original_proposal_sha256": "ac39cb505e40efca24925397fe12900d6a9fe6f2af2a403137d0549cde26f3fa",
+  "conditional_final_grant_proposal_sha256": "886e75e57f525fb83cc2ada71db32990ea40d44570cfa033e0f70f91f788132c",
+  "pr05_closeout_sha256": "c496d4fc0c73b2b1258a54a90c8ccfda2043a9957941e156cf6b9430bb83208d",
+  "qualification_sha256": "f8e19ccaff049c0c4a9a767ca3862e518713bc67d842195b40386ffd7df1d23b",
+  "status": "PASS_SCOPED_OWNER_MANUAL_PREFLIGHT",
+  "evidence_origin": "Owner supplied original console report and local postwrite SHA256 match. Recomputed canonical bytes from supplied fields; no direct private custody read by Agent.",
+  "checks": {
+    "canonical_report_digest": "MATCH",
+    "report_bytes": "MATCH",
+    "release_digest": "MATCH",
+    "role_receipt_digest": "MATCH",
+    "resource_receipt_digest": "MATCH",
+    "configuration_digest": "MATCH",
+    "runtime_manifest_digest": "MATCH",
+    "source_manifest_digest": "MATCH",
+    "ordered_checkpoint_seals": "6/6 MATCH",
+    "seed_terminal_receipts": "3/3 MATCH",
+    "journal_snapshot": "MATCH",
+    "closure_receipt": "MATCH"
+  },
+  "report_sha256": "2f99c1bcf7ae995c5853a33be8f1c5075230e2fd2f1d7ebdd920b108deb1ae50",
+  "report_bytes": 4531,
+  "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+  "observed_preflight_active_ns": 422000000,
+  "remaining_active_ns": 209578000000,
+  "remaining_artifact_bytes": 62910029,
+  "release_sequence": 18022,
+  "report": {
+    "binding_manifest_sha256": "2ab5f946849250f748b0d005168f955ac114f28f00d3c95dccb3dd2213cc2979",
+    "checkpoint_count": 6,
+    "heldout_payload_reads": 0,
+    "model_forwards": 0,
+    "preflight_active_ns": 422000000,
+    "preflight_direct_process_peak_rss": 24907776,
+    "preflight_direct_process_threads": 3,
+    "proposal_sha256": "ac39cb505e40efca24925397fe12900d6a9fe6f2af2a403137d0549cde26f3fa",
+    "release_proposal": {
+      "acquisition_receipts": [
+        "e1c877cb6db0efe9fefcabf708698711d72f5ddb5393ba77da0ad588bdfe294d",
+        "7f8c000bc493f1d47761b4bca7c7ca0ca7bb686547fbf4074783bd4e24154d1d",
+        "493c5f56ba5a4f65c1dedb41b67d53701556229cb96437a32ea6232b4e7686e8"
+      ],
+      "allocation": {
+        "checkpoints": 6,
+        "logical_forwards": 864,
+        "evaluation_seconds": 210,
+        "evaluation_artifact_bytes": 62914560,
+        "terminal_reserve_seconds": 15,
+        "terminal_reserve_bytes": 1048576,
+        "peak_worker_rss": 2147483648,
+        "max_worker_threads": 4,
+        "max_concurrent_workers": 1,
+        "extra_optimizer_updates": 0,
+        "retry": 0,
+        "acquisition_headroom_transfer": false
+      },
+      "closure_receipt": "38fa2f582c05121f4a8492c9d4fcbd4843efd4e5d0287f96b31100c24c1fa9c4",
+      "config": "5587b3a1d4e1ca9a9e19f4eb3654ccafe795981808c8808af78532e2da7df7a2",
+      "journal": "515ed03053640d9b3132807f75b9937ab2b340bf4be648b97e8f2ec2a64b99b3",
+      "journal_snapshot": "ac21be79cc6b1a2d677c78e71716382b4a124b0ec8347545cc656b4839f65bf1",
+      "phase": "PR06",
+      "principals": {
+        "control": "owner-manual-pr06-control",
+        "custodian": "owner-manual-pr06-custodian",
+        "evaluator": "owner-manual-pr06-evaluator",
+        "verifier": "owner-manual-pr06-verifier"
+      },
+      "resource_receipt": "5ef34df1197f096eb8322db6790b66f5a2180ec76b01c5225c04672b39924aaa",
+      "retry": 0,
+      "role_receipt": "86afa6b3d82935266a1fd06e015eb0a4ce4041049f663411c3fb7b88df35d73b",
+      "roster": "fae82a16492fbf807b6af7a425542ba1120c32c4f515b4775461069e43f77319",
+      "runtime": "21451a0fc9586dae122f0f290f1d8355d028f429b23aa528bfd6a7b15f02581f",
+      "schema": "icc-cc03/pr06-test-release/1",
+      "seal_digests": [
+        "8e9afdc1213969026a427d31b0602a5c06335d40835914ea47c9a26c9644aa42",
+        "43c8f4b43495ebe507c97e99c828e1fb2d01056bbd42442690313b693aa38080",
+        "7ba805587007e7e9abc940404d2db25e31f5b4eacc14932ae4da7cbc62a4b014",
+        "9a5d91b9a0e30bc50ae2070cd649e71d8d43fff248132f094911356d0effc205",
+        "2d629d202afac5fb93f9dea73dc38762cdb52ce95915eb93ce3a3d2e2024efd8",
+        "70812d8b404f743cf49d6c2f8b5225dcb4e5be95fbd5d5440dcb28767d9d3528"
+      ],
+      "sequence": 18022,
+      "source": "134da2c67134ec95a33f7e8bf3870ed9c0f4632e972fd4534762e65f6ef1589f",
+      "train_x": "81805340109da70076cce3d1d51890a9bcdaa028e69a04dc5a8c3bf4a5208ae1"
+    },
+    "release_sha256": "bfd57c0db1aa081d4cde0a71a9e1237bce70a5fbc5d79975a957a1a49e4c37ae",
+    "resource_receipt": {
+      "exact_cumulative_writes_proven": false,
+      "full_process_tree_observation": false,
+      "hard_enforcement_proven": false,
+      "network_enforced": false,
+      "os_role_isolation_proven": false,
+      "same_worker_fp_flags_proven": false,
+      "allocation": {
+        "checkpoints": 6,
+        "logical_forwards": 864,
+        "evaluation_seconds": 210,
+        "evaluation_artifact_bytes": 62914560,
+        "terminal_reserve_seconds": 15,
+        "terminal_reserve_bytes": 1048576,
+        "peak_worker_rss": 2147483648,
+        "max_worker_threads": 4,
+        "max_concurrent_workers": 1,
+        "extra_optimizer_updates": 0,
+        "retry": 0,
+        "acquisition_headroom_transfer": false
+      },
+      "io_scope": "OBSERVED_NEW_FILE_HIGH_WATER_DELTA_NOT_EXACT_IO",
+      "observer": "OWNER_MANUAL_DIRECT_PROCESS_SAMPLING",
+      "reservations": [
+        {
+          "unit": "custodian release",
+          "count": 1,
+          "seconds_each": 30,
+          "bytes_each": 4194304
+        },
+        {
+          "unit": "sealed checkpoint scoring",
+          "count": 6,
+          "seconds_each": 20,
+          "bytes_each": 4194304,
+          "rows_each": 144
+        },
+        {
+          "unit": "independent verification",
+          "count": 1,
+          "seconds_each": 45,
+          "bytes_each": 32505856
+        },
+        {
+          "unit": "terminal",
+          "count": 1,
+          "seconds_each": 15,
+          "bytes_each": 1048576
+        }
+      ],
+      "retry": 0,
+      "schema": "icc-cc03/pr06-observed-resource-plan/1",
+      "scope": "DIRECT_SEQUENTIAL_PROCESSES_AND_FILE_HIGH_WATER"
+    },
+    "role_receipt": {
+      "exact_cumulative_writes_proven": false,
+      "full_process_tree_observation": false,
+      "hard_enforcement_proven": false,
+      "network_enforced": false,
+      "os_role_isolation_proven": false,
+      "same_worker_fp_flags_proven": false,
+      "evaluator_inputs": "released keys/features and one sealed checkpoint only; no labels",
+      "learner_invocation": false,
+      "mode": "TRUSTED_OWNER_PROCEDURAL_ISOLATION",
+      "principals": {
+        "control": "owner-manual-pr06-control",
+        "custodian": "owner-manual-pr06-custodian",
+        "evaluator": "owner-manual-pr06-evaluator",
+        "verifier": "owner-manual-pr06-verifier"
+      },
+      "private_acl_observation_sha256": "5b6935cf15c4dbd1a3835089ec4aada3c81a6923723448cb8da57679a4a500c5",
+      "schema": "icc-cc03/pr06-procedural-roles/1",
+      "verifier_inputs": "audited roster and immutable predictions only after all twelve seals"
+    },
+    "schema": "icc-cc03/pr06-owner-manual-preflight/1",
+    "status": "PREFLIGHT_PASS_TEST_LOCKED",
+    "test": "LOCKED"
+  },
+  "assurance": "SCIENTIFIC_PILOT_B; TRUSTED_OWNER_PROCEDURAL_ISOLATION; DIRECT_SEQUENTIAL_PROCESS_AND_FILE_HIGH_WATER",
+  "limitations": [
+    "Original private files and ACL observed by Owner, not direct Agent readback; report identity is not independently authenticated OS attestation.",
+    "Prospective release and resource plan are not actual heldout release or live observation. No claims of hard enforcement, full process-tree observation, exact cumulative writes, same-worker FP flags, network enforcement, OS role isolation or scientific competence.",
+    "Preserve original report in Owner custody; no rerun or reset; live preflight rebind required by unchanged adapter."
+  ],
+  "test": "LOCKED",
+  "execution_authorized": false,
+  "heldout_release_authorized": false,
+  "scientific_verdict": "PENDING"
+}
