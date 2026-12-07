@@ -4,7 +4,7 @@
 
 *Nghiên cứu nguyên lý — Xây dựng thành phần — Hợp thành trí tuệ — Kiểm chứng năng lực — Tối ưu hệ thống.*
 
-**Phiên bản:** V01 · 05/12/2026  
+**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 07/12/2026  
 **Phạm vi:** F0 nền tảng + 7 bước nghiên cứu F1–F7; chi tiết thực hiện F1 theo PR01–PR07.  
 **Vị trí:** Tài liệu điều hướng tại gốc repository, dùng để bám sát lộ trình và chống phát sinh phạm vi. Không phải execution admission, không thay thế Charter, Scientific Precode, manifest hoặc receipt đã phê duyệt.
 
@@ -19,7 +19,7 @@ F0 là nền tảng đã đóng. F1–F7 là bảy bước kế tiếp. Mỗi b�
 | Phase | Mục tiêu và phần việc chính | Dependency / điều kiện mở | Exit — bằng chứng cần có | Trạng thái tại checkpoint |
 |---|---|---|---|---|
 | F0 — Scientific Foundations | Nguyên lý tính toán, thông tin, cơ chế, học, hợp thành, chi phí; đánh giá lại roadmap; scientific precode; tổng hợp nền tảng. | Charter được duyệt. | Giả thuyết phân xử được, precode, oracle/đối chứng, budget, closeout scoped. | CLOSED — PASS SCOPED |
-| F1 — Primitive Research | Kiểm chứng năng lực thành phần cơ sở, equivalence hoặc advantage đúng claim; reference thông thường trước, assay nhỏ khi cần. | F0 closeout và Owner mở F1. | Core candidate/reference đủ căn cứ cho câu hỏi học tiếp theo; verdict khoa học và closeout. Không bắt buộc local superiority. | OPEN — PR03 HOLD |
+| F1 — Primitive Research | Kiểm chứng năng lực thành phần cơ sở, equivalence hoặc advantage đúng claim; reference thông thường trước, assay nhỏ khi cần. | F0 closeout và Owner mở F1. | Core candidate/reference đủ căn cứ cho câu hỏi học tiếp theo; verdict khoa học và closeout. Không bắt buộc local superiority. | CLOSED — NEGATIVE SCIENTIFIC CLOSURE (Pilot B) |
 | F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | UNOPENED |
 | F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | UNOPENED |
 | F4 — Temporal & Transfer | State chỉ khi cần; historical access/reset, delayed context, retention và source→target transfer, unseen roles/relations. | F3 closeout, câu hỏi temporal/transfer và đối chứng được duyệt. | Temporal/transfer competence có đối chứng, cost và failure boundaries. | UNOPENED |
@@ -54,11 +54,11 @@ F0 CLOSED PASS SCOPED: 444 mục đăng ký tri thức/tài liệu và 91 tham c
 |---|---|---|---|---|
 | PR01 | Mở phạm vi F1; custody Charter, F0 closeout, Scientific Precode V02. | F0 đóng. | Opening contract và nguồn chính thức, authorized workspace parity. | COMPLETE |
 | PR02 | Đặc tả reference implementation: component roles, numerical contract, data rights, isolation, seals, verifier, resource plan. | PR01 hoàn tất. | Specification được review, formal Owner acceptance. | CLOSED — PASS SCOPED |
-| PR03 | Implementation tối thiểu và technical qualification độc lập. | PR02 đóng; quyền implementation/fixture riêng theo phạm vi. | Exact source/config/manifest, independent oracle, numerical/Adam parity, checkpoint/evidence controls, isolation/enforcement, F01–F05 và technical closeout. | OPEN HOLD — V03 static accepted; L2 chưa chạy |
-| PR04 | Actual assay admission và TRAIN preparation: single lawful assignment, split, atomic coverage, roster/manifest, verifier và quyền dữ liệu. | PR03 đóng; Owner mở PR04 riêng. | Actual roster/custody/split audit và admission hợp lệ; không held-out learner access. | LOCKED |
-| PR05 | Acquisition: chạy đúng TRAIN protocol ba seed, checkpoint update 0/2000, đầy đủ step/loss/resource/stop evidence. | PR04 nghiệm thu; quyền TRAIN riêng. | Acquisition evidence và checkpoint seals; không held-out scoring, không thêm run/arm/tuning. | LOCKED |
-| PR06 | Held-out evaluation và scientific adjudication: independent evaluator/verifier, sealed predictions, native/learned axes, verdict. | PR05 đóng, đủ seals; Owner cấp TEST riêng. | Exact V02 scientific verdict và positive/negative/invalid/unresolved boundaries. | TEST LOCKED |
-| PR07 | Reaudit, consolidation và F1 disposition. | Kết quả/giới hạn PR01–PR06 được phân xử; valid negative có thể kết thúc theo scope được duyệt. | Distinct assessment, evidence/ledger/closeout, Owner acceptance, canonical settlement/merge tương ứng. | PENDING |
+| PR03 | Implementation tối thiểu và technical qualification độc lập. | PR02 đóng; quyền implementation/fixture riêng theo phạm vi. | Exact source/config/manifest, independent oracle, numerical/Adam parity, checkpoint/evidence controls, isolation/enforcement, F01–F05 và technical closeout. | CLOSED — TECHNICAL PASS SCOPED (V04) |
+| PR04 | Actual assay admission và TRAIN preparation: single lawful assignment, split, atomic coverage, roster/manifest, verifier và quyền dữ liệu. | PR03 đóng; Owner mở PR04 riêng. | Actual roster/custody/split audit và admission hợp lệ; không held-out learner access. | CLOSED — SCOPED |
+| PR05 | Acquisition: chạy đúng TRAIN protocol ba seed, checkpoint update 0/2000, đầy đủ step/loss/resource/stop evidence. | PR04 nghiệm thu; quyền TRAIN riêng. | Acquisition evidence và checkpoint seals; không held-out scoring, không thêm run/arm/tuning. | CLOSED — ACQUISITION ACCEPTED SCOPED |
+| PR06 | Held-out evaluation và scientific adjudication: independent evaluator/verifier, sealed predictions, native/learned axes, verdict. | PR05 đóng, đủ seals; Owner cấp TEST riêng. | Exact V02 scientific verdict và positive/negative/invalid/unresolved boundaries. | CLOSED — FALSIFIED_SCOPED / PILOT_FALSIFIED_SCOPED |
+| PR07 | Reaudit, consolidation và F1 disposition. | Kết quả/giới hạn PR01–PR06 được phân xử; valid negative có thể kết thúc theo scope được duyệt. | Distinct assessment, evidence/ledger/closeout, Owner acceptance, canonical settlement/merge tương ứng. | CLOSED — OWNER ACCEPTED DISTINCT DISPOSITION |
 
 PR01–PR07 là chỉ mục công việc trong F1, không phải bảy phase mới. Không thêm PR08 hoặc một chuỗi gate song song. Không mở F2 chỉ vì hoàn thành code, fixture hoặc một kết quả TRAIN.
 
@@ -77,7 +77,9 @@ PR01–PR07 là chỉ mục công việc trong F1, không phải bảy phase m�
 
 Không đổi model, seed, split, optimizer, threshold hoặc budget trong assay đang khóa. Các con số chỉ là tham chiếu đến exact protocol, không phải quyền thực thi.
 
-## 4. PR03 — Checkpoint và đường đi ngắn nhất
+## 4. PR03 — Historical checkpoint 05/12/2026 (preserved)
+
+**Historical snapshot — superseded for current status by the F1 closeout below.** Không phải chỉ thị hiện hành; PR03–PR07 đã đóng về phạm vi đã duyệt. Không mở lại C/P/Q/S.
 
 **Checkpoint 05/12/2026:** L1 FORMALLY ACCEPTED — L2 OPEN HOLD — L3 LOCKED.
 
@@ -101,6 +103,15 @@ C/P/Q chỉ là các phạm vi thẩm quyền trong PR03, không phải phase ha
 Outer prospective ≤300 s = 120 s preparation + 120 s inner + 60 s reserve. C-only có điều kiện ≤90 s (75 s công việc + 15 s kết thúc) và ≤1 MiB technical evidence, trong preparation và outer evidence cap; không suy ra đã có đủ số dư. Inner: 18 s preflight cộng dồn + 86 s bodies + 16 s cleanup. Giữ outer technical worker ≤1 thread, ≤1 GiB RSS, ≤32 MiB technical evidence; inner worker ≤1 thread, ≤256 MiB RSS, ≤2 MiB persisted/live output theo manifest; tối đa 5 launches, 5 case invocations, 1 concurrent worker, 0 retry, 0 scientific computation. C-only Git/tài liệu ghi nhận số đo khả dụng, không tuyên bố hard-cap compliance chưa chứng minh; không áp dụng ngoại lệ C cho P/Q. Ghi chi phí thực tế và evidence đúng phạm vi ledger; không dùng reserve cho việc thường. Entry gate feasibility chưa xác lập; không launch để kiểm tra khi chưa đủ điều kiện bảo vệ.
 
 **Bước tiếp theo duy nhất:** tiếp tục `ICC_F1_PR03_L2_H2_C_DOCUMENTARY_CUSTODY_SETTLEMENT`, hoàn tất C thực tế khi đủ điều kiện đã duyệt; nếu không đủ, chỉ nêu blocker có căn cứ và cách giải quyết tối thiểu trong operation hiện hữu. Không tạo thêm proposal/receipt chỉ để xác nhận lại quyết định cũ. Không mở P/Q/S trước điều kiện tương ứng.
+
+## 4a. F1 — Final scientific disposition 07/12/2026
+
+Owner accepted exact PR07 disposition `e99023b79c315306d81654186ad731067134c2db`, SHA-256 `0e6b87f40f7f22ab5518f5c62500e78361ecdea1478dce87c55739b920dddf5d`. [F1 final closeout receipt](docs/ICC_F1_FINAL_NEGATIVE_SCIENTIFIC_CLOSEOUT_RECEIPT_V01.json).
+
+- H0-CC03-REF: FALSIFIED_SCOPED; assurance: PILOT_FALSIFIED_SCOPED. Full V02 assurance NOT ESTABLISHED.
+- 3/3 seeds exact TRAIN; 0/3 exact held-out recombination. Final aggregate TRAIN 288/288, TEST 92/144, joint contrasts 630/804.
+- Conventional reference retained as finite negative comparator. No causal mechanism, alternative primitive necessity or final architecture established.
+- F1 CLOSED — NEGATIVE SCIENTIFIC CLOSURE. PR01–PR07 CLOSED SCOPED. F2–F7 UNOPENED; no training, retry or new scientific execution authorized. No next phase automatically admitted.
 
 ## 5. Kỷ luật chống phát sinh
 
