@@ -15,4 +15,6 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 ## Working rules
 
+**Canonical operating policy (Owner-approved 2026-12-09):** [AGENTS.md](AGENTS.md) — Scientific Knowledge First; Minimum Sufficient Assurance; fast scoped experiments before scale/production infrastructure. Read and apply it before any research action. Historical phase documents remain immutable; this policy governs prospective execution methodology, without granting locked scientific stages or weakening scientific validity.
+
 Read GitHub main and verify parent before research changes. Update docs/F0.n.md immediately after each research part, retain proofs, counterexamples, negative knowledge, evidence boundaries, version/changelog. Commit and push with exact readback; no overwrite of approved Charter. No phase advancement before phase closeout. No model implementation, memory architecture selection, training or TEST authorization in F0.4/F0.5; F0.5 is theoretical, no hardware benchmark. No further ICC writes into MPR/docs; legacy copies are historical until safely retired.
