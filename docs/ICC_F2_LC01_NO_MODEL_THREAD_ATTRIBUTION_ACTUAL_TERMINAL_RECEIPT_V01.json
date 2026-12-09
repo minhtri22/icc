@@ -1,0 +1,206 @@
+{
+  "schema": "icc-lc01/no-model-thread-attribution-terminal/1",
+  "date": "2026-12-09",
+  "operation": "ICC_F2_LC01_FORMAL_ADMISSION_AND_MINIMAL_IMPLEMENTATION_AUTHORIZATION",
+  "previous_head": "5fc17f42eaa3aa0eaa05e5a764b77fd6dd3b725b",
+  "predecessor_terminal_event": 6380,
+  "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+  "workspace": "D:\\WORK\\RESEARCH\\ICC",
+  "native_core_only": true,
+  "research_adapter": false,
+  "diagnostic_observations": [
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+        "node_job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+        "proxy_job_id": "rjob_7caee582ccbc1eba04a5460f35908d29",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796813424985,
+          "job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6382,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"elapsed\": 0.015, \"count\": 3, \"added\": [{\"tid\": 6972, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}, {\"tid\": 18768, \"ntstatus\": 0, \"start\": \"0x7ff6d63212a0\", \"owner\": {\"module\": \"python.exe\", \"path\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\", \"rva\": \"0x12a0\"}}, {\"tid\": 30504, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}], \"removed\": []}\r\n{\"elapsed\": 0.109, \"count\": 4, \"added\": [{\"tid\": 8564, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}], \"removed\": []}\r\n{\"elapsed\": 5.453, \"count\": 4, \"rss\": 34295808}\r\n{\"elapsed\": 10.64, \"count\": 4, \"rss\": 34308096}\r\n{\"elapsed\": 15.672, \"count\": 4, \"rss\": 34308096}\r\n{\"elapsed\": 20.781, \"count\": 4, \"rss\": 34373632}\r\n{\"elapsed\": 25.953, \"count\": 4, \"rss\": 34308096}\r\n{\"elapsed\": 30.265, \"count\": 6, \"added\": [{\"tid\": 13412, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}, {\"tid\": 28780, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}], \"removed\": []}\r\n{\"breach\": true, \"elapsed\": 30.26500000001397, \"all_threads\": [{\"tid\": 6972, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}, {\"tid\": 8564, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}, {\"tid\": 13412, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}, {\"tid\": 18768, \"ntstatus\": 0, \"start\": \"0x7ff6d63212a0\", \"owner\": {\"module\": \"python.exe\", \"path\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\", \"rva\": \"0x12a0\"}}, {\"tid\": 28780, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}, {\"tid\": 30504, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"owner\": {\"module\": \"ntdll.dll\", \"path\": \"C:\\\\WINDOWS\\\\SYSTEM32\\\\ntdll.dll\", \"rva\": \"0x24990\"}}]}\r\n{\"diagnostic_terminal\": true, \"peak\": 6, \"breach\": true, \"elapsed\": 30.34299999999348, \"worker_exit\": 125, \"child_log\": \"{\\\"worker_ready\\\": true, \\\"pools\\\": [{\\\"user_api\\\": \\\"blas\\\", \\\"internal_api\\\": \\\"openblas\\\", \\\"num_threads\\\": 1, \\\"prefix\\\": \\\"libscipy_openblas\\\", \\\"filepath\\\": \\\"C:\\\\\\\\Users\\\\\\\\minht\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Programs\\\\\\\\Python\\\\\\\\Python312\\\\\\\\Lib\\\\\\\\site-packages\\\\\\\\numpy.libs\\\\\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\\\", \\\"version\\\": \\\"0.3.31.188.0\\\", \\\"threading_layer\\\": \\\"pthreads\\\", \\\"architecture\\\": \\\"Haswell\\\"}], \\\"threads\\\": 4}\\r\\n\", \"no_model\": true, \"no_qualification\": true}\r\n",
+        "eof": true,
+        "job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+        "next_cursor": 3044,
+        "node_job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+        "proxy_job_id": "rjob_7caee582ccbc1eba04a5460f35908d29",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+        "next_cursor": 0,
+        "node_job_id": "job_b3776027cfb18b55331c00cdf2206f8b",
+        "proxy_job_id": "rjob_7caee582ccbc1eba04a5460f35908d29",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+        "node_job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+        "proxy_job_id": "rjob_d706218b7ace9a6e89e7f707d7bcc9ff",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796813527287,
+          "job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6384,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"elapsed\": 0.0, \"count\": 4, \"added\": [{\"tid\": 10768, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"matches_prior_ntdll_start\": true, \"local_ntdll_base\": \"0x7ff88b950000\"}, {\"tid\": 11120, \"ntstatus\": 0, \"start\": \"0x7ff6d63212a0\", \"matches_prior_ntdll_start\": false, \"local_ntdll_base\": \"0x7ff88b950000\"}, {\"tid\": 27824, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"matches_prior_ntdll_start\": true, \"local_ntdll_base\": \"0x7ff88b950000\"}, {\"tid\": 31512, \"ntstatus\": 0, \"start\": \"0x7ff88b974990\", \"matches_prior_ntdll_start\": true, \"local_ntdll_base\": \"0x7ff88b950000\"}], \"removed\": []}\r\n{\"elapsed\": 5.047, \"count\": 4}\r\n{\"elapsed\": 10.047, \"count\": 4}\r\n{\"elapsed\": 15.14, \"count\": 4}\r\n{\"elapsed\": 20.203, \"count\": 4}\r\n{\"elapsed\": 25.218, \"count\": 4}\r\n{\"elapsed\": 29.89, \"count\": 1, \"added\": [], \"removed\": [10768, 27824, 31512]}\r\n{\"elapsed\": 30.312, \"count\": 1}\r\n{\"elapsed\": 35.343, \"count\": 1}\r\n{\"elapsed\": 40.359, \"count\": 1}\r\n{\"elapsed\": 41.953, \"count\": 0, \"added\": [], \"removed\": [11120]}\r\n{\"diagnostic_terminal\": true, \"peak\": 4, \"breach\": false, \"elapsed\": 42.31200000003446, \"worker_exit\": 0, \"child_log\": \"BARE_PYTHON_READY\\r\\nBARE_PYTHON_DONE\\r\\n\", \"no_model\": true, \"no_qualification\": true, \"bare_python_no_site\": true}\r\n",
+        "eof": true,
+        "job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+        "next_cursor": 1226,
+        "node_job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+        "proxy_job_id": "rjob_d706218b7ace9a6e89e7f707d7bcc9ff",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+        "next_cursor": 0,
+        "node_job_id": "job_298b823bb8e9801064ac6288bf272ab2",
+        "proxy_job_id": "rjob_d706218b7ace9a6e89e7f707d7bcc9ff",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    }
+  ],
+  "findings": {
+    "reproduction": {
+      "event": 6382,
+      "elapsed_at_breach": 30.26500000001397,
+      "prior_count": 4,
+      "observed_count": 6,
+      "new_threads": [
+        13412,
+        28780
+      ],
+      "start_address": "0x7ff88b974990",
+      "module": "ntdll.dll",
+      "module_rva": "0x24990",
+      "ntstatus": 0,
+      "child_exit": 125,
+      "scientific_model": false
+    },
+    "bare_python_control": {
+      "event": 6384,
+      "elapsed": 42.31200000003446,
+      "peak_threads": 4,
+      "breach": false,
+      "threads_after_29_89_seconds": 1,
+      "exit": 0,
+      "worker_imports": "sys,time only, -S"
+    },
+    "attribution": "START_MODULE_IDENTIFIED; submitting component/callback and trigger remain UNRESOLVED. Bare control differs in imports and worker self-monitoring, so does not isolate either.",
+    "correction": "NONE: no evidence-based source correction yet. Do not disable or terminate native Windows background threads to force compliance.",
+    "further_differential": "Combined runtime-idle vs psutil-only diagnostic submission blocked by tool safety checks; no job ID returned, no execution claimed. No bypass or retry."
+  },
+  "scope": {
+    "qualification_launches": 0,
+    "scientific_model_initializations": 0,
+    "scientific_forwards": 0,
+    "scientific_updates": 0,
+    "scientific_rosters": 0,
+    "train_authorized": false,
+    "test_authorized": false,
+    "budget_changed": false,
+    "source_changed": false,
+    "lineage_changed": false,
+    "previous_evidence_retention": "PASS_SCOPED unchanged"
+  },
+  "post_job_device": {
+    "state": "ONLINE",
+    "active_node_jobs": 0,
+    "unresolved_node_jobs": 0,
+    "physical_process_safety_resolved": 1,
+    "active_trees": 0,
+    "blockers": 0
+  },
+  "disposition": "THREAD_START_MODULE_IDENTIFIED — THREAD_CREATOR_UNRESOLVED — QUALIFICATION_HOLD",
+  "next": "Use approved Windows diagnostics to attribute actual thread pool callback/submitting component and test a targeted correction without model execution. Do not re-run qualification or alter the thread cap until attribution and correction evidence exist."
+}
