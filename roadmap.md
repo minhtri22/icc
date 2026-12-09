@@ -4,7 +4,7 @@
 
 *Nghiên cứu nguyên lý — Xây dựng thành phần — Hợp thành trí tuệ — Kiểm chứng năng lực — Tối ưu hệ thống.*
 
-**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 09/12/2026  
+**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 10/12/2026  
 **Phạm vi:** F0 nền tảng + 7 bước nghiên cứu F1–F7; chi tiết thực hiện F1 theo PR01–PR07.  
 **Vị trí:** Tài liệu điều hướng tại gốc repository, dùng để bám sát lộ trình và chống phát sinh phạm vi. Không phải execution admission, không thay thế Charter, Scientific Precode, manifest hoặc receipt đã phê duyệt.
 
@@ -21,7 +21,7 @@ F0 là nền tảng đã đóng. F1–F7 là bảy bước kế tiếp. Mỗi b�
 | F0 — Scientific Foundations | Nguyên lý tính toán, thông tin, cơ chế, học, hợp thành, chi phí; đánh giá lại roadmap; scientific precode; tổng hợp nền tảng. | Charter được duyệt. | Giả thuyết phân xử được, precode, oracle/đối chứng, budget, closeout scoped. | CLOSED — PASS SCOPED |
 | F1 — Primitive Research | Kiểm chứng năng lực thành phần cơ sở, equivalence hoặc advantage đúng claim; reference thông thường trước, assay nhỏ khi cần. | F0 closeout và Owner mở F1. | Core candidate/reference đủ căn cứ cho câu hỏi học tiếp theo; verdict khoa học và closeout. Không bắt buộc local superiority. | CLOSED — NEGATIVE SCIENTIFIC CLOSURE (Pilot B) |
 | F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | CLOSED — PASS SCOPED WITH LIMITATIONS (LC01 V02) |
-| F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | OPEN — CP01 DESIGN_ONLY |
+| F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | OPEN — CP01 CLOSED PASS SCOPED WITH LIMITATIONS |
 | F4 — Temporal & Transfer | State chỉ khi cần; historical access/reset, delayed context, retention và source→target transfer, unseen roles/relations. | F3 closeout, câu hỏi temporal/transfer và đối chứng được duyệt. | Temporal/transfer competence có đối chứng, cost và failure boundaries. | UNOPENED |
 | F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | UNOPENED |
 | F6 — Scaling | Nhỏ → M-scale → B-scale khi đủ căn cứ; quality/compute curves, runtime/traffic, stability và distributed feasibility. | F5 closeout, nấc scale, baseline, feasibility và budget được duyệt. | Evidence hỗ trợ nấc tiếp; không ngoại suy thành công B-scale, không tăng capacity bằng mọi giá. | UNOPENED |
@@ -126,6 +126,10 @@ Supersedes historical phase-status statements above; F0/F1 findings unchanged. [
 ## 4c. F3 — Owner opening 09/12/2026
 
 F3 OPEN — DESIGN_ONLY under explicit Owner direction. [CP01 scientific question and minimal design V01](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md). First question: zero-shot composition of the six frozen LC01 checkpoints, hard typed interface versus continuous soft continuation, depth 2/3; no new parameters or TRAIN. Candidate design and proposed assay envelope pending distinct scientific review and Owner execution approval. This supersedes prior historical F3 UNOPENED statements only; F0–F2 closed, F4–F7 unopened. No new infrastructure, automatic F3 exit or execution grant.
+
+## 4d. F3 — CP01 scientific settlement 10/12/2026
+
+CP01 CLOSED — ACCEPTED_SCOPED_WITH_LIMITATIONS. [Actual receipt and independent acceptance](docs/ICC_F3_CP01_ACTUAL_SCIENTIFIC_RECEIPT_V01.json) · [lineage](lineage.md). Both A/B H/S exact 129024/129024 prefixes, 98304/98304 whole depth-3 trajectories, 18480/18480 genuine continuous dependency witnesses; zero new parameters or updates. One-shot consumed. F3 OPEN; F4–F7 UNOPENED. Next sole action: F3 scientific exit assessment against Charter; determine whether a genuinely missing composition capability warrants another assay. No automatic new experiment, learned planner, or infrastructure work. This supersedes prior CP01 DESIGN_ONLY status; historical documents unchanged.
 
 ## 5. Kỷ luật chống phát sinh
 
