@@ -16,7 +16,7 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 ## Current scientific status — 2026-12-10
 
-F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 CLOSED PASS SCOPED WITH LIMITATIONS**; **F4 OPEN — TS01 DESIGN_ONLY**; F5–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
+F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 CLOSED PASS SCOPED WITH LIMITATIONS**; **F4 OPEN — TS01 CLOSED SCOPED; TRANSFER DESIGN READY**; F5–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
 
 F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candidate](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): frozen-cell composition, hard versus soft continuation. No implementation or execution granted by the opening. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
 
@@ -37,3 +37,7 @@ Read GitHub main and verify parent before research changes. Update docs/F0.n.md 
 ### F4 opening — 2026-12-10
 
 Owner explicitly opened F4. [TS01 design candidate](docs/ICC_F4_TEMPORAL_AND_TRANSFER_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): contract-first temporal sufficiency with conditional two-bit bound and minimum exact state construction, frozen A/B hard/soft delayed computation. Transfer remains separate; no new training, implementation or execution grant. F0–F3 preserved closed. F5–F7 unopened. This supersedes prior F4 unopened statements.
+
+### TS01 canonical scientific settlement — 2026-12-10
+
+[Settlement and transfer readiness](docs/ICC_F4_TS01_CANONICAL_SCIENTIFIC_SETTLEMENT_AND_TRANSFER_READINESS_ASSESSMENT_V01_VI.md): TS01 CLOSED_PASS_SCOPED_WITH_LIMITATIONS, independent acceptance terminal 6452. A/B H/S exact; 8064/8064 continuous historical and 2784/2784 joint witnesses. 22 lineage entries, prior 14 preserved. F4 OPEN: temporal leg satisfied scoped; Transfer unresolved. Next ICC_F4_TRANSFER_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN. No additional scientific execution authority. Supersedes prior TS01 design-only status.
