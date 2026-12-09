@@ -1,0 +1,6 @@
+# ICC LC01 — Owner successor authorization V02
+
+2026-12-09 — Owner instruction:
+> Tôi phê duyệt một lần thực nghiệm LC01 successor V02, sử dụng roster đã khóa, bỏ ngưỡng khoảng cách giám sát 250 ms tự đặt, kiểm tra tài nguyên tại ranh giới cập nhật model. Giữ nguyên thiết kế và giới hạn mỗi assay đã duyệt, ghi riêng chi phí V01, TEST tiếp tục khóa. Không phát sinh nghiên cứu hạ tầng. Thực hiện ngay.
+
+Exactly one prospective successor on the V01 committed roster, no redraw, no resume of unsealed parameters. Reinitialize all six runs under unchanged design, separate cost account; 6000 updates, 3,072,000 TRAIN presentations, 12 seals, zero score rows, unchanged CPU/BLAS/RSS/wall/artifact caps. Existing process containment retained. Worker samples before/after updates and at checkpoints; parent independently samples, no fixed intersample time threshold; any observed breach or observation API failure invalidates. This is sampled assurance, not continuous hard thread enforcement. V01 remains INVALID, 951 logged updates, 486912 logged presentations, 22.656 s; attempted counts may exceed logged counts. No automatic retry. TEST release requires separate Owner authority after accepted acquisition closure. No infrastructure research, no scientific lineage until adjudicated science.
