@@ -1,0 +1,178 @@
+{
+  "schema": "icc-f4-ts01/manifest/1",
+  "operation": "ICC_F4_TS01_OWNER_ASSAY_AND_BUDGET_APPROVAL",
+  "authority": {
+    "train": false,
+    "ts01": true
+  },
+  "design_commit": "c6ffdfa5547bc3f96c66e249cb1de37c6e95c79a",
+  "distinct_acceptance_commit": "16a599704d71df2b5a02ce671c2474806c66d1d1",
+  "owner_receipt_commit": "a63225b60130e5192c8b8c2719e8a4bf72d273da",
+  "source_commit": "6b8ec7556d418126080ae14c4e83e9b780d8a338",
+  "source": [
+    {
+      "path": "lc01/model.py",
+      "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+      "git_blob": "2fdc6e5f7f7dda708d6ee16103f012c18080d01f"
+    },
+    {
+      "path": "lc01/verifier.py",
+      "sha256": "577427c12c091dfa298ef6bf37c9ab6e9b7308312a4d5910bbc311bede242ebd",
+      "git_blob": "d8502e326794753f36f9ffb5212b534b6dec0991"
+    },
+    {
+      "path": "lc01/evidence.py",
+      "sha256": "7c7ed8d900b5cd9c92e0f1900f2818d0b268c1e23e4888c018d6da6891a862f8",
+      "git_blob": "d960143d25d9c551ffb102e9020379780326eacc"
+    },
+    {
+      "path": "cc03/evidence.py",
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+      "git_blob": "c7987f1c8e0ec183e87058f212cc28eeea1d9ecb"
+    },
+    {
+      "path": "lc01/qualify_supervised.py",
+      "sha256": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+      "git_blob": "3afbd7ba6e512831dca62c0bb19b9e2ed7650a5c"
+    },
+    {
+      "path": "lc01/trusted_acquisition_v02.py",
+      "sha256": "ce52fc7f9ecf6fc4da842d25b07cd23717fd35a1cdfb71ed2d2bfa13276be1d2",
+      "git_blob": "3f1ddd18818255e8a6127042687ff11de06e1f7a"
+    },
+    {
+      "path": "lc01/cp01.py",
+      "sha256": "0e65a8fe7f018778d171d6a01c4f552c782305f5b4ee385a9129526c2171de8e",
+      "git_blob": "0ce4a97dfdcf4be7b22e839aa703d75571b5466f"
+    },
+    {
+      "path": "lc01/ts01.py",
+      "sha256": "411e53de6f440c224ab11a7cc081be406e1c118b1525106eb44532213669c434",
+      "git_blob": "c1f7c28dbbbf7f2bbabb0b94c981647d8ac60103"
+    },
+    {
+      "path": "docs/ICC_F4_TS01_OWNER_ASSAY_APPROVAL_V01.md",
+      "sha256": "9e098b089db2e8848efad65285093fb2ff6a3439a4d7948b3ee152150c0d4b53",
+      "git_blob": "3750ba74d3459e0e5363e4d26f156104b85c4a7b"
+    }
+  ],
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "checkpoints": [
+    {
+      "arm": "A",
+      "parameter_sha256": "a0a67a4a3eda269d6a286e538442da782cbf3f7e8cf3827c7811eb33eb849d20",
+      "seal_sha256": "b5ff3fb803dada75db66525d57ea1f183177697301b6d85a39ef99a39c18635a",
+      "seed": 113,
+      "update": 1000
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+      "seal_sha256": "9d911b74ce5e7513092ca418a74b95a074b3ddae382c0e604e71e07f2655112b",
+      "seed": 113,
+      "update": 1000
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "2a3f706f5737f0e7826d2fc024c3535e833532cdc0f49e863eaf83892ccf350d",
+      "seal_sha256": "3aac028902848c085408c47091c4e34b02f3956e6d2452fc6f67ca0f0fa899a2",
+      "seed": 227,
+      "update": 1000
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+      "seal_sha256": "7e53d27f9e0b530ed7ee41326957995876afa862869406181a66b5593f202f94",
+      "seed": 227,
+      "update": 1000
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "81768f4b08a8ff41b639c458899e9661d099b3997cb27cc9c8fe9a6aa1456c20",
+      "seal_sha256": "dde81a3451cb5619d421660ecbf7cc5f3d6f00de63bfcc864ff708856d836573",
+      "seed": 349,
+      "update": 1000
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856",
+      "seal_sha256": "d28773cd00d508befa2e1df2da5541b4229a39715e8b72deaecff9ee1bfc11b9",
+      "seed": 349,
+      "update": 1000
+    }
+  ],
+  "closure_sha256": "98d5ded83fd97a6b3017b85558766ee2cf73667ba28888f4d9730b1d6d58b283",
+  "draw_commitment": "3551574d8c99cde5a54075538f22f3873d13593cd4e7adee5602f041fcefb44c",
+  "f2_outcome_sha256": "f7170b4501d04f9862eb3a3256f3ccf8e1856cedd5ecb8f3cc2abc087f8cddeb",
+  "cp01_outcome_sha256": "f3cb3d16199b2d1f188e858bbc64a29910d7cdce127632857b8713c6fec9148c",
+  "science": {
+    "arms": [
+      "A",
+      "B"
+    ],
+    "seeds": [
+      113,
+      227,
+      349
+    ],
+    "interfaces": [
+      "H",
+      "S"
+    ],
+    "delays": [
+      0,
+      1,
+      2
+    ],
+    "panels": 12,
+    "episodes_per_panel": 128,
+    "work_rows": 3072,
+    "query_rows": 73728,
+    "native_logical_forwards": 76800,
+    "batches": 60,
+    "prefix_states": 4608,
+    "retention_checks": 9216,
+    "new_parameters": 0,
+    "optimizer_updates": 0,
+    "draws": 0,
+    "retries": 0,
+    "wall_seconds": 180,
+    "terminal_reserve_seconds": 30,
+    "worker_threads_sampled": 4,
+    "blas_threads": 1,
+    "rss_bytes": 2147483648,
+    "artifact_bytes": 67108864
+  },
+  "schema_evidence": {
+    "prefix": "<4d3B: work, packed history, actual recall0, actual recall1",
+    "work": "<4d: z0,z1,ui,uj; pre/post in prefixes",
+    "query": "<9d: actual staged payload4, logits2,routes2,decoded result",
+    "keys": "implicit reset,h,x then q,k,e; delays 0,1,2"
+  },
+  "allocation": "diagnostics/ICC_F4_TS01_V01",
+  "assurance": "Trusted Scientific Execution. Inherit CP01 containment and sampled resource observation; sealed predictions before independent oracle/verifier. No new infrastructure."
+}
