@@ -35,17 +35,24 @@ class SyntheticQualification(unittest.TestCase):
         for assignment in assignments:
             self.assertEqual(set(assignment),{0,1,2})
             train = test = 0
+            swap = {"TRAIN":0,"TEST":0}
+            flips = {"TRAIN":0,"TEST":0}
             for q,i,j in product(range(4),range(1,5),range(1,5)):
                 if i == j:
                     continue
                 part = custodian.partition((q,i,j),assignment)
                 self.assertEqual(part,custodian.partition((q,j,i),assignment))
                 self.assertEqual(part=="TEST",verifier.MATCH[tuple(sorted((i,j)))]==assignment[q])
+                if i < j:
+                    swap[part] += 16
+                flips[part] += 2 * 8
                 if part=="TEST":
                     test += 16
                 else:
                     train += 16
             self.assertEqual((train,test),(512,256))
+            self.assertEqual(swap,{"TRAIN":256,"TEST":128})
+            self.assertEqual(flips,{"TRAIN":512,"TEST":256})
         self.assertEqual(custodian.unbiased_index(bytes([255,17]),36),(17,2))
         with self.assertRaises(ValueError):
             custodian.unbiased_index(bytes([255]),36)
