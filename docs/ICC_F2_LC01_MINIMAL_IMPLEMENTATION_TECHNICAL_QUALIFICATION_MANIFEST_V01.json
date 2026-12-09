@@ -1,0 +1,166 @@
+{
+  "schema": "icc-lc01/technical-qualification-manifest/1",
+  "operation": "ICC_F2_LC01_FORMAL_ADMISSION_AND_MINIMAL_IMPLEMENTATION_AUTHORIZATION",
+  "date": "2026-12-09",
+  "status": "SOURCE_PUBLISHED — TECHNICAL_QUALIFICATION_NOT_RUN",
+  "owner_receipt": "a5e68376005237e84626e47977d7aa2356ff9159",
+  "design": "616ec82068d8da7df17d623ba34875ee0a1f9946",
+  "admission": "9c30c0f8ff240e93138b1423d0f37e971ab3c647",
+  "source_commit": "e5c26ff97760adae7f80b274a0ca8e37f57b3676",
+  "source": [
+    {
+      "path": "lc01/model.py",
+      "git_blob": "2fdc6e5f7f7dda708d6ee16103f012c18080d01f",
+      "utf8_bytes": 5311,
+      "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5"
+    },
+    {
+      "path": "lc01/custodian.py",
+      "git_blob": "45c8d6fbc79ffb8669367ae5ccedd3c9256d22c8",
+      "utf8_bytes": 3793,
+      "sha256": "cd168990a1988af3e50b681c0aee0aa302201d19534d004d77ecb04abb5b0260"
+    },
+    {
+      "path": "lc01/verifier.py",
+      "git_blob": "d8502e326794753f36f9ffb5212b534b6dec0991",
+      "utf8_bytes": 7509,
+      "sha256": "577427c12c091dfa298ef6bf37c9ab6e9b7308312a4d5910bbc311bede242ebd"
+    },
+    {
+      "path": "lc01/adjudication.py",
+      "git_blob": "fac6182b37c2d17102aac98c7ea87b89394bdc1b",
+      "utf8_bytes": 3982,
+      "sha256": "fbd5f85e1ff87d12500019d3673865d38eaaee2dbf838a4add2d9f27ac1e9b9a"
+    },
+    {
+      "path": "lc01/control.py",
+      "git_blob": "e9d4be79c63b4d07cd5d185b88f9c42662b32488",
+      "utf8_bytes": 582,
+      "sha256": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d"
+    },
+    {
+      "path": "lc01/evidence.py",
+      "git_blob": "d960143d25d9c551ffb102e9020379780326eacc",
+      "utf8_bytes": 4838,
+      "sha256": "7c7ed8d900b5cd9c92e0f1900f2818d0b268c1e23e4888c018d6da6891a862f8"
+    },
+    {
+      "path": "lc01/qualify.py",
+      "git_blob": "bfa1f8d4e706ddc27588e5eea727f3277cdbd9d0",
+      "utf8_bytes": 8070,
+      "sha256": "ca5d2c9a5a158b83fcafedce70b92340805110e2f72ec3a4b772d0a9bfc687ff"
+    },
+    {
+      "path": "cc03/reference.py",
+      "git_blob": "2389bea47ae9a05c0dc7405061cdf8a6463c55b8",
+      "utf8_bytes": 6688,
+      "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5"
+    },
+    {
+      "path": "cc03/forward.py",
+      "git_blob": "06e8f54a677903bb1155ca54ddd23a199874b6a8",
+      "utf8_bytes": 1179,
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    {
+      "path": "cc03/control.py",
+      "git_blob": "0b715129041c70cfa5ab8f63efa286409c0d572d",
+      "utf8_bytes": 13768,
+      "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+    },
+    {
+      "path": "cc03/evidence.py",
+      "git_blob": "c7987f1c8e0ec183e87058f212cc28eeea1d9ecb",
+      "utf8_bytes": 8543,
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+    }
+  ],
+  "hash_basis": "SHA-256 of UTF-8 text returned by exact GitHub readback; SHA-256 implementation checked against empty and abc standard vectors. Machine-1 byte identity still requires verification.",
+  "device": "Machine-1",
+  "workspace": "D:\\WORK\\RESEARCH\\ICC",
+  "runtime": {
+    "status": "NOT_BOUND",
+    "required": [
+      "exact Python and NumPy versions, executable and binary/library hashes",
+      "deterministic CPU FP64, BLAS identity, aggregate thread cap",
+      "role isolation and authenticated terminal/resource receipts"
+    ]
+  },
+  "qualification": {
+    "status": "NOT_RUN",
+    "entrypoint": "python -B -m lc01.qualify",
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "fixture_seed": 907,
+    "scientific_seeds_instantiated": 0,
+    "scientific_rosters": 0,
+    "scientific_updates": 0,
+    "scientific_forwards": 0,
+    "tests": 7,
+    "scope": [
+      "synthetic encoder and illegal input rejection",
+      "abstract split and contrast quotas, no raw roster",
+      "paired initialization and checkpoint byte parity",
+      "all 868 parameter finite-difference gradient checks, two artificial Adam transitions",
+      "isolated router diagnostics and independent functional verifier",
+      "decision semantics",
+      "logical preventive reservation and live denial"
+    ],
+    "bounds": {
+      "launches": 1,
+      "wall_seconds": 120,
+      "terminal_reserve_seconds": 15,
+      "aggregate_worker_threads": 4,
+      "peak_worker_rss_bytes": 2147483648,
+      "max_live_artifact_bytes": 8388608,
+      "max_synthetic_model_logical_rows": 5220,
+      "max_synthetic_gradient_batches": 1738,
+      "max_synthetic_adam_transitions": 2
+    },
+    "bound_note": "Separate proposed technical fixture envelope within Owner-approved bounded scope; not yet launched. Synthetic counts from code, not observed. Enforce physical caps before launching; stop/retain any failure, no automatic retry. No scientific budget consumption claimed.",
+    "residuals": [
+      "Actual exact-source Python test execution and numerical/runtime qualification absent.",
+      "Independent source review, actual Machine-1 source byte readback, verifier full-panel seal integration, split/roster custody release and live role isolation unqualified.",
+      "Actual process-tree/RSS/thread/disk/wall enforcement and terminal control unqualified; logical reservation unit test is not OS enforcement.",
+      "No live acquisition/evaluation orchestration or authorization binding has been qualified; only pure kernels, evidence bindings, control adapter and synthetic tests are published. Do not run scientific experiment from these modules.",
+      "No proof that proposed 1800 s scientific envelope is physically feasible."
+    ],
+    "disallowed": [
+      "actual scientific roster/table/split draw",
+      "scientific model initialization or forward",
+      "scientific optimizer update",
+      "TRAIN",
+      "TEST",
+      "new mechanism or candidate",
+      "external worktree",
+      "automatic live launch"
+    ]
+  },
+  "scientific_envelope": {
+    "unchanged": true,
+    "authorized_execution": false,
+    "arms": [
+      "A",
+      "B"
+    ],
+    "runs": 6,
+    "updates": 6000,
+    "logical_train_rows": 3072000,
+    "logical_score_rows": 9216,
+    "logical_forwards": 3081216,
+    "contrast_joins": 13824,
+    "active_wall_seconds": 1800,
+    "terminal_reserve_seconds": 60,
+    "max_worker_rss_bytes": 2147483648,
+    "max_live_artifact_bytes": 67108864,
+    "aggregate_worker_threads": 4,
+    "retries": 0
+  },
+  "next": "Continue existing operation on Machine-1 with exact source, complete live orchestration/role bindings without actual roster access, execute bounded technical fixtures and verify physical enforcement. No new design or phase."
+}
