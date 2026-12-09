@@ -16,7 +16,7 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 ## Current scientific status — 2026-12-09
 
-F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 OPEN — DESIGN_ONLY**; F4–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
+F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 OPEN — CP01 CLOSED SCOPED**; F4–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
 
 F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candidate](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): frozen-cell composition, hard versus soft continuation. No implementation or execution granted by the opening. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
 
@@ -25,3 +25,7 @@ F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candida
 **Canonical operating policy (Owner-approved 2026-12-09):** [AGENTS.md](AGENTS.md) — Scientific Knowledge First; Minimum Sufficient Assurance; fast scoped experiments before scale/production infrastructure. Read and apply it before any research action. Historical phase documents remain immutable; this policy governs prospective execution methodology, without granting locked scientific stages or weakening scientific validity.
 
 Read GitHub main and verify parent before research changes. Update docs/F0.n.md immediately after each research part, retain proofs, counterexamples, negative knowledge, evidence boundaries, version/changelog. Commit and push with exact readback; no overwrite of approved Charter. No phase advancement before phase closeout. No model implementation, memory architecture selection, training or TEST authorization in F0.4/F0.5; F0.5 is theoretical, no hardware benchmark. No further ICC writes into MPR/docs; legacy copies are historical until safely retired.
+
+### CP01 outcome — 2026-12-10
+
+[Scientific receipt and independent acceptance](docs/ICC_F3_CP01_ACTUAL_SCIENTIFIC_RECEIPT_V01.json): CP01 CLOSED — ACCEPTED_SCOPED_WITH_LIMITATIONS. A/B hard and genuine soft continuation PASS_SCOPED, 129024/129024 prefixes and 98304/98304 whole depth-3 trajectories exact, one-shot consumed. F3 remains OPEN pending scoped scientific exit assessment; F4 unopened. This supersedes prior design-only CP01 status. No new execution authority.
