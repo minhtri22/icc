@@ -85,12 +85,70 @@ def win(ok, name):
         raise OSError(C.get_last_error(),name)
 
 
+
+class ProcessEntry(C.Structure):
+    _fields_=[("dwSize",W.DWORD),("cntUsage",W.DWORD),("th32ProcessID",W.DWORD),
+        ("th32DefaultHeapID",C.c_size_t),("th32ModuleID",W.DWORD),
+        ("cntThreads",W.DWORD),("th32ParentProcessID",W.DWORD),
+        ("pcPriClassBase",W.LONG),("dwFlags",W.DWORD),("szExeFile",W.WCHAR*260)]
+
+
+class ProcessMemory(C.Structure):
+    _fields_=[("cb",W.DWORD),("PageFaultCount",W.DWORD),
+        *[(name,C.c_size_t) for name in ("PeakWorkingSetSize","WorkingSetSize",
+            "QuotaPeakPagedPoolUsage","QuotaPagedPoolUsage","QuotaPeakNonPagedPoolUsage",
+            "QuotaNonPagedPoolUsage","PagefileUsage","PeakPagefileUsage")]]
+
+
+class WorkerResourceProbe:
+    """Read current worker RSS/thread count via Win32, without importing psutil.
+    Child-process cap is enforced by the existing Job Object and supervisor.
+    This is sampled observation, not a hard OS thread-count cap.
+    """
+    def __init__(self):
+        self.k=win_api()
+        k=self.k
+        specs={
+            "GetCurrentProcess":([],W.HANDLE),
+            "K32GetProcessMemoryInfo":([W.HANDLE,C.POINTER(ProcessMemory),W.DWORD],W.BOOL),
+            "CreateToolhelp32Snapshot":([W.DWORD,W.DWORD],W.HANDLE),
+            "Process32FirstW":([W.HANDLE,C.POINTER(ProcessEntry)],W.BOOL),
+            "Process32NextW":([W.HANDLE,C.POINTER(ProcessEntry)],W.BOOL)}
+        for name,(args,ret) in specs.items():
+            f=getattr(k,name);f.argtypes=args;f.restype=ret
+        self.handle=k.GetCurrentProcess()
+        self.pid=os.getpid()
+
+    def read(self):
+        k=self.k
+        mem=ProcessMemory();mem.cb=C.sizeof(mem)
+        win(k.K32GetProcessMemoryInfo(self.handle,C.byref(mem),C.sizeof(mem)),"K32GetProcessMemoryInfo")
+        snap=k.CreateToolhelp32Snapshot(0x2,0)
+        win(snap not in (None,C.c_void_p(-1).value),"CreateToolhelp32Snapshot")
+        found=None;children=False
+        try:
+            entry=ProcessEntry();entry.dwSize=C.sizeof(entry)
+            ok=k.Process32FirstW(snap,C.byref(entry))
+            win(ok,"Process32FirstW")
+            while ok:
+                if entry.th32ProcessID==self.pid:
+                    found=int(entry.cntThreads)
+                if entry.th32ParentProcessID==self.pid:
+                    children=True
+                ok=k.Process32NextW(snap,C.byref(entry))
+            require(C.get_last_error()==18,"incomplete process snapshot")
+        finally:
+            win(k.CloseHandle(snap),"CloseHandle snapshot")
+        require(found is not None and found>0,"worker absent from process snapshot")
+        return int(mem.WorkingSetSize),found,children
+
+
 def worker(manifest,digest):
     # Wait for parent to configure and read back OS resource limits.
     require(sys.stdin.buffer.read(1)==b"G","worker not released")
     m=bind(manifest,digest)
     require(all(os.environ.get(k)==v for k,v in THREAD_ENV.items()),"thread environment")
-    import psutil
+    require("psutil" not in sys.modules,"psutil forbidden in worker")
     import numpy as np
     from numpy._core import _multiarray_umath as ext
     from threadpoolctl import threadpool_limits,threadpool_info
@@ -99,7 +157,7 @@ def worker(manifest,digest):
     lib_dir=Path(np.__file__).parent.parent/"numpy.libs"
     for f in m["runtime"]["blas_libraries"]:
         require(sha(lib_dir/f["name"])==f["sha256"],"library hash")
-    proc=psutil.Process()
+    proc=WorkerResourceProbe()
     counts={"rows":0,"gradient_batches":0,"adam_transitions":0,"initializations":0,
             "scientific_seeds_instantiated":0,"scientific_rosters":0,
             "scientific_forwards":0,"scientific_updates":0}
@@ -107,9 +165,10 @@ def worker(manifest,digest):
     def progress(stage):
         print("LC01_PROGRESS "+json.dumps({"stage":stage,"counts":counts,"peak_observed":peak}),flush=True)
     def observe():
-        rss=proc.memory_info().rss; n=proc.num_threads()
+        require("psutil" not in sys.modules,"psutil forbidden in worker")
+        rss,n,children=proc.read()
         peak["rss"]=max(peak["rss"],rss);peak["threads"]=max(peak["threads"],n)
-        require(rss<=MEM and n<=4 and not proc.children(),"worker resource violation")
+        require(rss<=MEM and n<=4 and not children,"worker resource violation")
     with threadpool_limits(limits=1):
         pools=threadpool_info()
         require(bool(pools) and all(x.get("num_threads")==1 for x in pools),"BLAS thread cap not verified")
