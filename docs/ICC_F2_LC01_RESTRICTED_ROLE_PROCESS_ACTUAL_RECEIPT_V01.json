@@ -1,0 +1,173 @@
+{
+  "schema": "icc-lc01/restricted-role-process-actual-receipt/1",
+  "date": "2026-12-09",
+  "operation": "ICC_F2_LC01_SCIENTIFIC_EXECUTION_ADMISSION",
+  "source_head": "fea263881ca082d2b52abfafc40f57cf47e56e68",
+  "authority": "Owner approved scoped Windows assurance and dummy isolation qualification; no scientific data, TRAIN or TEST.",
+  "prior_fixture_events": [
+    6400,
+    6408,
+    6410,
+    6416,
+    6418
+  ],
+  "jobs": [
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 2,
+        "job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+        "node_job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+        "proxy_job_id": "rjob_1a1bc5b2ccfe21a47ab7b311800cc87b",
+        "result": {
+          "exit_code": 2,
+          "finished_at_ms": 1796822145061,
+          "job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+          "protocol_version": 1,
+          "state": "FAILED"
+        },
+        "state": "FAILED",
+        "terminal": true,
+        "terminal_event_id": 6420,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"child_token_restricted\": true, \"direct_worker_terminal\": true, \"error\": \"\", \"error_type\": \"AssertionError\", \"exit_code\": -1073741502, \"fixture_only\": true, \"launched\": true, \"network_isolation_proven\": false, \"no_model\": true, \"peak_rss\": 0, \"peak_threads\": 0, \"process_isolation_proven\": false, \"restricted_token_created\": true, \"samples\": 0, \"status\": \"NOT_ESTABLISHED\"}\r\n",
+        "eof": true,
+        "job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+        "next_cursor": 376,
+        "node_job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+        "proxy_job_id": "rjob_1a1bc5b2ccfe21a47ab7b311800cc87b",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+        "next_cursor": 0,
+        "node_job_id": "job_4a08c6702f39648e8b56fda915a18b1e",
+        "proxy_job_id": "rjob_1a1bc5b2ccfe21a47ab7b311800cc87b",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+        "node_job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+        "proxy_job_id": "rjob_6fe370bb1fbfd0292dd95d1ef8ff722d",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796822221196,
+          "job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6422,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"fixture_only\": true, \"read_only_runtime_paths\": true, \"baseline\": {\"python.exe\": {\"read\": true}, \"python312.dll\": {\"read\": true}, \"vcruntime140.dll\": {\"read\": true}, \"vcruntime140_1.dll\": {\"read\": true}, \"Lib\\\\encodings\\\\__init__.py\": {\"read\": true}}, \"restricted\": {\"python.exe\": {\"read\": false, \"winerror\": null}, \"python312.dll\": {\"read\": false, \"winerror\": null}, \"vcruntime140.dll\": {\"read\": false, \"winerror\": null}, \"vcruntime140_1.dll\": {\"read\": false, \"winerror\": null}, \"Lib\\\\encodings\\\\__init__.py\": {\"read\": false, \"winerror\": null}}, \"no_acl_change\": true, \"no_process_launch\": true, \"no_science\": true}\r\n",
+        "eof": true,
+        "job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+        "next_cursor": 620,
+        "node_job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+        "proxy_job_id": "rjob_6fe370bb1fbfd0292dd95d1ef8ff722d",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+        "next_cursor": 0,
+        "node_job_id": "job_e3650b8161d8a3094883f67dbc346c03",
+        "proxy_job_id": "rjob_6fe370bb1fbfd0292dd95d1ef8ff722d",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    }
+  ],
+  "disposition": "RESTRICTED_PROCESS_CREATED_RUNTIME_STARTUP_FAILED_ROLE_ISOLATION_UNQUALIFIED",
+  "findings": [
+    "Restricted primary token created; child process created suspended and child token verified restricted; Job Object limits/membership and working set readback reached before resume.",
+    "Child exit -1073741502 (0xC0000142 STATUS_DLL_INIT_FAILED), zero worker observations, no valid dummy ACL access results. This is technical failure, not an isolation falsification or scientific result.",
+    "Read-only follow-up under equivalent restricting SID: five existing Python runtime files readable with normal token, none readable under restricted token. winerror null in Python OSError records; precise OS status and exact failing DLL unknown. No runtime ACL changes.",
+    "Fixture DACL changes applied only to newly-created temporary dummy objects; no changes to persistent system or Python install ACLs. No new accounts. No replacement of prior cancelled probe. Restricted process terminated and temporary allocation cleaned by fixture."
+  ],
+  "next": "Provision and verify a bounded, read-only runtime image usable by the intended restricted roles without broadening system/install ACLs; prove actual dummy allow/deny across roles and network/handle/source boundaries before live integration. Do not weaken restrictions to make startup succeed.",
+  "post_capacity": {
+    "active": 1,
+    "unresolved": 0,
+    "physical": true,
+    "blockers": 0
+  },
+  "train_authorized": false,
+  "test_authorized": false,
+  "scientific_roster_authorized": false
+}

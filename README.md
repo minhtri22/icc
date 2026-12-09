@@ -13,6 +13,13 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 - [Migration manifest](archive/MIGRATION_MANIFEST.json): original source identities, hashes and custody limits.
 - Historical Charter review and F0.1/F0.2 evidence in archive/. Historical binary DOCX/ZIP packages remain in the original Library, not falsely certified as migrated.
 
+
+## Current scientific status — 2026-12-09
+
+F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; F3–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
+
+F3 scientific question may be opened only by Owner decision. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
+
 ## Working rules
 
 **Canonical operating policy (Owner-approved 2026-12-09):** [AGENTS.md](AGENTS.md) — Scientific Knowledge First; Minimum Sufficient Assurance; fast scoped experiments before scale/production infrastructure. Read and apply it before any research action. Historical phase documents remain immutable; this policy governs prospective execution methodology, without granting locked scientific stages or weakening scientific validity.

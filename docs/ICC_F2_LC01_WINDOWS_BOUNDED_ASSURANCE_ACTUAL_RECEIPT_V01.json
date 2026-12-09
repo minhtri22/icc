@@ -1,0 +1,180 @@
+{
+  "schema": "icc-lc01/windows-bounded-assurance-receipt/1",
+  "date": "2026-12-09",
+  "operation": "ICC_F2_LC01_SCIENTIFIC_EXECUTION_ADMISSION",
+  "owner_authority_verbatim": "Tôi chính thức phê duyệt phương án Windows Bounded Runtime Assurance cho ICC LC01: chấp nhận sampled thread-count enforcement thay cho hard thread-count enforcement, giữ nguyên giới hạn 4 OS threads và toàn bộ ngân sách khoa học. Mọi vi phạm quan sát được hoặc mất khả năng giám sát phải dừng và phân xử INVALID. Cho phép tiếp tục triển khai và kiểm định physical supervisor bằng dữ liệu giả. Chưa cấp quyền scientific roster, TRAIN hoặc TEST. Không sử dụng Research Adapter. Thực hiện ngay.",
+  "authority_basis": "Owner instruction in conversation, not cryptographic signature or live grant",
+  "source_commit": "7baa906e66fafdf1f6e606f4e27537b64a5bd73d",
+  "source_sha256": "d5c9f9e188ebc2640c8aeb52c4ad1952931afbb177e8970a7d38216ab0559589",
+  "first_fixture_source_commit": "8d75f7b8004fc4a696e4c851233fd46547b2654c",
+  "first_fixture_source_sha256": "9c5d895dc2eb9294616ff18f9253b3f666bab7cf087115af93b2eb73b4aed16a",
+  "prior_qualification_event": 6400,
+  "prior_control_event": 6408,
+  "prior_negative_isolation_event": 6410,
+  "prior_cancelled_acl_proxy": "rjob_80037054b2f7a73bb76b117f6fce797b",
+  "assurance": {
+    "max_threads": 4,
+    "hard_thread_cap": false,
+    "sampling_gap_ns": 250000000,
+    "invalid_on_observed_breach_or_monitor_loss": true,
+    "fixture_job_commit_and_working_set_bytes": 1073741824,
+    "scientific_budget_unchanged": true,
+    "scientific_execution_authorized": false
+  },
+  "jobs": [
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+        "node_job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+        "proxy_job_id": "rjob_dad3405b27987042a1ea69239c245b5f",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796821706486,
+          "job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6416,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"fault_paths_invalid\": [\"breach\", \"stale\", \"malformed\"], \"fixture_only\": true, \"journal_sha256\": \"a4d2eb376136a2d0c5fdac63207b4ec6f6e744163196e738d4af6d1e18f6e03b\", \"live_transport_admitted\": false, \"os_role_isolation\": false, \"scientific_forwards\": 0, \"scientific_rosters\": 0, \"scientific_updates\": 0, \"seal_readback\": true}\r\n",
+        "eof": true,
+        "job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+        "next_cursor": 328,
+        "node_job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+        "proxy_job_id": "rjob_dad3405b27987042a1ea69239c245b5f",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+        "next_cursor": 0,
+        "node_job_id": "job_ab249855d52271c8c1fc732dd9b9c86e",
+        "proxy_job_id": "rjob_dad3405b27987042a1ea69239c245b5f",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+        "node_job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+        "proxy_job_id": "rjob_0122f2f32212b33499a0a6f9aa9597f4",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796821815361,
+          "job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6418,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"direct_worker_terminal\": true, \"journal_sha256\": \"ebdf2875687c8618ca461bf5b03de3e85077cad4e802fe446e52f9a53c882b16\", \"mode\": \"normal\", \"no_model\": true, \"observations\": {\"hard_thread_cap\": false, \"invalid\": false, \"last_ns\": {\"supervisor\": 466321515000000, \"worker\": 466321500000000}, \"peak_rss\": 19517440, \"peak_threads\": 4}, \"os_role_isolation\": false, \"reason\": null, \"released\": true, \"status\": \"PASS_SCOPED\", \"supervisor_samples\": 22, \"worker_exit\": 0, \"worker_samples\": 12}\r\n{\"direct_worker_terminal\": true, \"journal_sha256\": \"8b4da0942cbecbd8fc570b0e9bfc16d2f12066171b18f4f9f7e30971615cd4f3\", \"mode\": \"silence\", \"no_model\": true, \"observations\": {\"hard_thread_cap\": false, \"invalid\": true, \"last_ns\": {\"supervisor\": 466322140000000, \"worker\": 466321859000000}, \"peak_rss\": 19836928, \"peak_threads\": 4}, \"os_role_isolation\": false, \"reason\": \"monitor missing or stale\", \"released\": true, \"status\": \"INVALID\", \"supervisor_samples\": 16, \"worker_exit\": 125, \"worker_samples\": 3}\r\n",
+        "eof": true,
+        "job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+        "next_cursor": 985,
+        "node_job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+        "proxy_job_id": "rjob_0122f2f32212b33499a0a6f9aa9597f4",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+        "next_cursor": 0,
+        "node_job_id": "job_b228dcdd34795fc2e26d40cba46bbba5",
+        "proxy_job_id": "rjob_0122f2f32212b33499a0a6f9aa9597f4",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    }
+  ],
+  "post_capacity": {
+    "active": 0,
+    "unresolved": 0,
+    "physical": true,
+    "blockers": 0
+  },
+  "limitations": [
+    "Fixture journal and seal verified on disk then temporary fixture directories removed; raw Native stdout and terminal retained, no durable scientific custody or raw fixture file retention claimed.",
+    "The 250 ms maximum sample gap is a conservative implementation choice; fixture demonstrates short no-model path only, not full science-duration feasibility. Between-sample thread spikes may escape detection.",
+    "Fault injection for observed thread breach and malformed sample is synthetic; silence case terminates real worker. No actual intentional OS cap breach.",
+    "Same Windows identity; OS role isolation and authenticated role transport NOT ESTABLISHED. No retry/replacement of cancelled ACL probe.",
+    "DurableJournal and SampleGuard are implemented, but no integration with live acquisition, durable custody or owner phase grants; live entrypoints remain locked."
+  ],
+  "status": "BOUNDED_ASSURANCE_OWNER_APPROVED_PHYSICAL_MONITOR_FIXTURE_PASS_SCOPED_ADMISSION_HOLD"
+}

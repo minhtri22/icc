@@ -1,0 +1,356 @@
+{
+  "schema": "icc-lc01/technical-qualification-successor-terminal/1",
+  "operation": "ICC_F2_LC01_FORMAL_ADMISSION_AND_MINIMAL_IMPLEMENTATION_AUTHORIZATION",
+  "date": "2026-12-09",
+  "previous_head": "b56af3d1f559799ae34ef27398da6bfb53b988b6",
+  "predecessor_terminal_event": 6366,
+  "owner_authority": "One successor explicitly authorized in this conversation; no further automatic launch.",
+  "source_commit": "2d38926e46c4041a93d3217be80e8676d6d9b9c6",
+  "manifest_commit": "17c2af148463f4ce951f4485ab57c1d5643a48ae",
+  "manifest_sha256": "273440cf4d2c9fe92843deb25cf670634fbd790e055a429039fcf35b15252772",
+  "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+  "workspace": "D:\\WORK\\RESEARCH\\ICC",
+  "native_core_only": true,
+  "research_adapter": false,
+  "diagnostics": [
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_674d4906044edae424416ac5d91f9143",
+        "node_job_id": "job_674d4906044edae424416ac5d91f9143",
+        "proxy_job_id": "rjob_104d6916a39dfe75923ec124276998f7",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796812791066,
+          "job_id": "job_674d4906044edae424416ac5d91f9143",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6372,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"stage\": \"psutil\", \"count\": 4, \"new\": [13776, 17584, 23888, 28364], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"hashlib\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"numpy\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"numpy_extension\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"threadpoolctl_import\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n[{\"user_api\": \"blas\", \"internal_api\": \"openblas\", \"num_threads\": 1, \"prefix\": \"libscipy_openblas\", \"filepath\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy.libs\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\", \"version\": \"0.3.31.188.0\", \"threading_layer\": \"pthreads\", \"architecture\": \"Haswell\"}]\r\n{\"stage\": \"threadpool_info\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"threadpool_limits\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"unittest\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"lc01_imports\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"stage\": \"idle\", \"count\": 4, \"new\": [], \"ids\": [13776, 17584, 23888, 28364]}\r\n{\"no_model\": true, \"no_fixture\": true, \"affinity\": [0, 1, 2, 3, 4, 5, 6, 7]}\r\n",
+        "eof": true,
+        "job_id": "job_674d4906044edae424416ac5d91f9143",
+        "next_cursor": 1317,
+        "node_job_id": "job_674d4906044edae424416ac5d91f9143",
+        "proxy_job_id": "rjob_104d6916a39dfe75923ec124276998f7",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_4949d6e40c6694d3064601bc0d0a9439",
+        "node_job_id": "job_4949d6e40c6694d3064601bc0d0a9439",
+        "proxy_job_id": "rjob_3c08a1529b7c7808b15d35a927a97b70",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796812836405,
+          "job_id": "job_4949d6e40c6694d3064601bc0d0a9439",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6374,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"flags\": [], \"peak\": 4, \"changes\": [[0.0, 3], [0.078, 4]], \"exit\": 0, \"output\": \"{\\\"stage\\\": \\\"startup\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"stdlib\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"numpy\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"threadpoolctl\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"limit\\\", \\\"threads\\\": 4}\\r\\n[{\\\"user_api\\\": \\\"blas\\\", \\\"internal_api\\\": \\\"openblas\\\", \\\"num_threads\\\": 1, \\\"prefix\\\": \\\"libscipy_openblas\\\", \\\"filepath\\\": \\\"C:\\\\\\\\Users\\\\\\\\minht\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Programs\\\\\\\\Python\\\\\\\\Python312\\\\\\\\Lib\\\\\\\\site-packages\\\\\\\\numpy.libs\\\\\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\\\", \\\"version\\\": \\\"0.3.31.188.0\\\", \\\"threading_layer\\\": \\\"pthreads\\\", \\\"architecture\\\": \\\"Haswell\\\"}]\\r\\n{\\\"stage\\\": \\\"imports\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"idle\\\", \\\"threads\\\": 4}\\r\\n\", \"no_model\": true}\r\n{\"flags\": [\"-S\"], \"peak\": 4, \"changes\": [[0.0, 1], [0.0, 3], [0.047, 4], [0.828, 1]], \"exit\": 0, \"output\": \"{\\\"stage\\\": \\\"startup\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"stdlib\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"numpy\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"threadpoolctl\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"limit\\\", \\\"threads\\\": 4}\\r\\n[{\\\"user_api\\\": \\\"blas\\\", \\\"internal_api\\\": \\\"openblas\\\", \\\"num_threads\\\": 1, \\\"prefix\\\": \\\"libscipy_openblas\\\", \\\"filepath\\\": \\\"C:\\\\\\\\Users\\\\\\\\minht\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Programs\\\\\\\\Python\\\\\\\\Python312\\\\\\\\Lib\\\\\\\\site-packages\\\\\\\\numpy.libs\\\\\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\\\", \\\"version\\\": \\\"0.3.31.188.0\\\", \\\"threading_layer\\\": \\\"pthreads\\\", \\\"architecture\\\": \\\"Haswell\\\"}]\\r\\n{\\\"stage\\\": \\\"imports\\\", \\\"threads\\\": 4}\\r\\n{\\\"stage\\\": \\\"idle\\\", \\\"threads\\\": 4}\\r\\n\", \"no_model\": true}\r\n",
+        "eof": true,
+        "job_id": "job_4949d6e40c6694d3064601bc0d0a9439",
+        "next_cursor": 1662,
+        "node_job_id": "job_4949d6e40c6694d3064601bc0d0a9439",
+        "proxy_job_id": "rjob_3c08a1529b7c7808b15d35a927a97b70",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_e7f00a88814724d1f8847bd6ae331e58",
+        "node_job_id": "job_e7f00a88814724d1f8847bd6ae331e58",
+        "proxy_job_id": "rjob_4b859a2accd129e414606be35f72e77d",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796812877407,
+          "job_id": "job_e7f00a88814724d1f8847bd6ae331e58",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6376,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"stage\": \"startup\", \"threads\": 4, \"ids\": [26488, 16616, 20272, 28604]}\r\n{\"stage\": \"numpy\", \"threads\": 4, \"ids\": [26488, 16616, 20272, 28604]}\r\n{\"stage\": \"numpy.testing\", \"threads\": 7, \"ids\": [26488, 16616, 20272, 28604, 4048, 2124, 24756]}\r\n{\"stage\": \"assert_allclose\", \"threads\": 7, \"ids\": [26488, 16616, 20272, 28604, 4048, 2124, 24756]}\r\n{\"stage\": \"qualify_import_only\", \"threads\": 7, \"ids\": [26488, 16616, 20272, 28604, 4048, 2124, 24756]}\r\n{\"stage\": \"limit\", \"threads\": 7, \"ids\": [26488, 16616, 20272, 28604, 4048, 2124, 24756]}\r\n{\"stage\": \"repeat_assert\", \"threads\": 7, \"ids\": [26488, 16616, 20272, 28604, 4048, 2124, 24756]}\r\n{\"stage\": \"idle\", \"threads\": 7, \"ids\": [26488, 16616, 20272, 28604, 4048, 2124, 24756]}\r\nNO_MODEL_NO_FIXTURE\r\n",
+        "eof": true,
+        "job_id": "job_e7f00a88814724d1f8847bd6ae331e58",
+        "next_cursor": 744,
+        "node_job_id": "job_e7f00a88814724d1f8847bd6ae331e58",
+        "proxy_job_id": "rjob_4b859a2accd129e414606be35f72e77d",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_22781bc4164beed70b0475370377a32f",
+        "node_job_id": "job_22781bc4164beed70b0475370377a32f",
+        "proxy_job_id": "rjob_02ed26eed2254b70ec75ca3f2d0466ac",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796813040668,
+          "job_id": "job_22781bc4164beed70b0475370377a32f",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6378,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"source_verified\": 16, \"compiled\": 16, \"threads\": 4, \"numpy_testing_loaded\": false, \"assertion_positive_negative\": true, \"no_model\": true, \"no_fixture_run\": true}\r\n",
+        "eof": true,
+        "job_id": "job_22781bc4164beed70b0475370377a32f",
+        "next_cursor": 165,
+        "node_job_id": "job_22781bc4164beed70b0475370377a32f",
+        "proxy_job_id": "rjob_02ed26eed2254b70ec75ca3f2d0466ac",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    }
+  ],
+  "qualification": {
+    "result": {
+      "acked_event_id": 0,
+      "exit_code": 2,
+      "job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+      "node_job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+      "proxy_job_id": "rjob_b91dbe8d7a23f8da0a32828ec7956951",
+      "result": {
+        "exit_code": 2,
+        "finished_at_ms": 1796813103411,
+        "job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+        "protocol_version": 1,
+        "state": "FAILED"
+      },
+      "state": "FAILED",
+      "terminal": true,
+      "terminal_event_id": 6380,
+      "routing": {
+        "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+        "device_name": "machine-1",
+        "hostname": "DESKTOP-4PSD0G2",
+        "device_state": "ONLINE",
+        "project_id": "prj_e41d10043c0e87d137ff9dcb",
+        "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+        "binding_generation": 1
+      }
+    },
+    "stdout": {
+      "cursor": 0,
+      "data": "LC01_PROGRESS {\"stage\": \"runtime_ready\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_assignment_structure_without_roster\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\ntest_assignment_structure_without_roster (lc01.qualify.SyntheticQualification.test_assignment_structure_without_roster) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_assignment_structure_without_roster\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_budget_and_live_denial\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\ntest_budget_and_live_denial (lc01.qualify.SyntheticQualification.test_budget_and_live_denial) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_budget_and_live_denial\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_decision_semantics\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\ntest_decision_semantics (lc01.qualify.SyntheticQualification.test_decision_semantics) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_decision_semantics\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_encoder_and_illegal_input\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\ntest_encoder_and_illegal_input (lc01.qualify.SyntheticQualification.test_encoder_and_illegal_input) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_encoder_and_illegal_input\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_gradient_and_adam\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 32763904, \"threads\": 4}}\r\r\ntest_gradient_and_adam (lc01.qualify.SyntheticQualification.test_gradient_and_adam) ... LC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 300, \"gradient_batches\": 100, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36352000, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 600, \"gradient_batches\": 200, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 900, \"gradient_batches\": 300, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 1200, \"gradient_batches\": 400, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 1500, \"gradient_batches\": 500, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 1800, \"gradient_batches\": 600, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 2100, \"gradient_batches\": 700, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 2400, \"gradient_batches\": 800, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36356096, \"threads\": 4}}\r\r\nERROR\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_gradient_and_adam\", \"counts\": {\"rows\": 2448, \"gradient_batches\": 817, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36483072, \"threads\": 6}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward\", \"counts\": {\"rows\": 2448, \"gradient_batches\": 817, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36483072, \"threads\": 6}}\r\r\ntest_initialization_checkpoint_and_paired_forward (lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward) ... \r\nLC01_SUPERVISOR_TERMINAL {\"captured_log_bytes\": 7282, \"captured_log_complete\": true, \"captured_log_sha256\": \"3fbbe5024506a9a782423091648b40b8dd876c56aeef43cf1ca2c289f72282b7\", \"configured_limits\": {\"active_processes\": 1, \"hard_os_thread_count_limit\": false, \"hard_working_set_bytes\": 1073741824, \"log_bytes\": 1048576, \"memory_commit_bytes\": 1073741824, \"wall_seconds\": 105, \"worker_blas_threads\": 1}, \"counts_authoritative\": false, \"direct_worker_terminal\": true, \"elapsed_seconds\": 30.25, \"full_scientific_physical_assurance\": false, \"last_worker_progress\": {\"counts\": {\"adam_transitions\": 0, \"gradient_batches\": 817, \"initializations\": 1, \"rows\": 2448, \"scientific_forwards\": 0, \"scientific_rosters\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 36483072, \"threads\": 6}, \"stage\": \"begin:lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward\"}, \"observations\": 553, \"observed_peak_rss\": 53071872, \"observed_peak_threads\": 6, \"reason\": \"RuntimeError: worker resource breach\", \"released\": true, \"scientific_test_authorized\": false, \"scientific_train_authorized\": false, \"status\": \"INVALID_OR_STOP\"}\r\n",
+      "eof": true,
+      "job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+      "next_cursor": 8485,
+      "node_job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+      "proxy_job_id": "rjob_b91dbe8d7a23f8da0a32828ec7956951",
+      "stream": "stdout",
+      "readback_state": "READ_OK",
+      "observation_refresh": "SUCCEEDED",
+      "routing": {
+        "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+        "device_name": "machine-1",
+        "hostname": "DESKTOP-4PSD0G2",
+        "device_state": "ONLINE",
+        "project_id": "prj_e41d10043c0e87d137ff9dcb",
+        "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+        "binding_generation": 1
+      }
+    },
+    "stderr": {
+      "cursor": 0,
+      "data": "",
+      "eof": true,
+      "job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+      "next_cursor": 0,
+      "node_job_id": "job_749af72c2cbb724a948758d15dfcfe5f",
+      "proxy_job_id": "rjob_b91dbe8d7a23f8da0a32828ec7956951",
+      "stream": "stderr",
+      "readback_state": "READ_OK",
+      "observation_refresh": "SUCCEEDED",
+      "routing": {
+        "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+        "device_name": "machine-1",
+        "hostname": "DESKTOP-4PSD0G2",
+        "device_state": "ONLINE",
+        "project_id": "prj_e41d10043c0e87d137ff9dcb",
+        "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+        "binding_generation": 1
+      }
+    }
+  },
+  "parsed_supervisor_terminal": {
+    "captured_log_bytes": 7282,
+    "captured_log_complete": true,
+    "captured_log_sha256": "3fbbe5024506a9a782423091648b40b8dd876c56aeef43cf1ca2c289f72282b7",
+    "configured_limits": {
+      "active_processes": 1,
+      "hard_os_thread_count_limit": false,
+      "hard_working_set_bytes": 1073741824,
+      "log_bytes": 1048576,
+      "memory_commit_bytes": 1073741824,
+      "wall_seconds": 105,
+      "worker_blas_threads": 1
+    },
+    "counts_authoritative": false,
+    "direct_worker_terminal": true,
+    "elapsed_seconds": 30.25,
+    "full_scientific_physical_assurance": false,
+    "last_worker_progress": {
+      "counts": {
+        "adam_transitions": 0,
+        "gradient_batches": 817,
+        "initializations": 1,
+        "rows": 2448,
+        "scientific_forwards": 0,
+        "scientific_rosters": 0,
+        "scientific_seeds_instantiated": 0,
+        "scientific_updates": 0
+      },
+      "peak_observed": {
+        "rss": 36483072,
+        "threads": 6
+      },
+      "stage": "begin:lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward"
+    },
+    "observations": 553,
+    "observed_peak_rss": 53071872,
+    "observed_peak_threads": 6,
+    "reason": "RuntimeError: worker resource breach",
+    "released": true,
+    "scientific_test_authorized": false,
+    "scientific_train_authorized": false,
+    "status": "INVALID_OR_STOP"
+  },
+  "disposition": "TECHNICAL_QUALIFICATION_INVALID_RESOURCE_BREACH",
+  "t01": "numpy.testing import excess reproduced and removed. Successor still observed 6 worker OS threads during gradient fixture. Residual thread origin UNRESOLVED.",
+  "t02": "PASS_SCOPED: captured log complete, progress emitted and failure terminal retained; authoritative full worker count unavailable.",
+  "group_observations": {
+    "assignment": "observed ok",
+    "budget_and_live_denial": "observed ok",
+    "decision": "observed ok",
+    "encoder": "observed ok",
+    "gradient": "ERROR / resource breach",
+    "initialization": "begun; no terminal",
+    "routing": "not observed"
+  },
+  "accepted_groups": 0,
+  "observed_local_checks_ok": 4,
+  "counts": "Last progress only, not complete accounting. 2448 rows reserved, 817 gradient batches, zero Adam transitions, one initialization at last progress. No scientific roster/seed or TRAIN/TEST authorized.",
+  "post_job_device": {
+    "state": "ONLINE",
+    "active_node_jobs": 0,
+    "unresolved_node_jobs": 0,
+    "physical_process_safety_resolved": 1,
+    "active_trees": 0,
+    "blockers": 0
+  },
+  "scientific_disposition": "UNCHANGED; no lineage entry; no scientific claim",
+  "limitations": [
+    "Captured worker log digest reported by supervisor; Native text transport changes newline representation; no independent raw byte digest assertion.",
+    "No hard OS thread-count enforcement, actual scientific isolation or acquisition feasibility established.",
+    "No third qualification launch; preserve original and successor terminal records. No local Git HEAD claim."
+  ],
+  "next": "Targeted no-model long-duration thread attribution (thread IDs and originating module; same process lifecycle and cadence), retain four-thread cap, then correction of residual source. Further qualification requires explicitly bounded successor authority."
+}

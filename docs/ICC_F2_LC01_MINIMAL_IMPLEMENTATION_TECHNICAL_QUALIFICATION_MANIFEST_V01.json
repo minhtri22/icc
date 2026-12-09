@@ -1,0 +1,219 @@
+{
+  "schema": "icc-lc01/technical-qualification-manifest/1",
+  "operation": "ICC_F2_LC01_FORMAL_ADMISSION_AND_MINIMAL_IMPLEMENTATION_AUTHORIZATION",
+  "date": "2026-12-09",
+  "status": "SOURCE_INTEGRATION_SYNCED — TECHNICAL_QUALIFICATION_PENDING",
+  "owner_receipt": "a5e68376005237e84626e47977d7aa2356ff9159",
+  "design": "616ec82068d8da7df17d623ba34875ee0a1f9946",
+  "admission": "9c30c0f8ff240e93138b1423d0f37e971ab3c647",
+  "source_commit": "016d86b353f462464d267b0d163347e5a49d1ff0",
+  "source": [
+    {
+      "path": "lc01/model.py",
+      "git_blob": "2fdc6e5f7f7dda708d6ee16103f012c18080d01f",
+      "utf8_bytes": 5311,
+      "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5"
+    },
+    {
+      "path": "lc01/custodian.py",
+      "git_blob": "45c8d6fbc79ffb8669367ae5ccedd3c9256d22c8",
+      "utf8_bytes": 3793,
+      "sha256": "cd168990a1988af3e50b681c0aee0aa302201d19534d004d77ecb04abb5b0260"
+    },
+    {
+      "path": "lc01/verifier.py",
+      "git_blob": "d8502e326794753f36f9ffb5212b534b6dec0991",
+      "utf8_bytes": 7509,
+      "sha256": "577427c12c091dfa298ef6bf37c9ab6e9b7308312a4d5910bbc311bede242ebd"
+    },
+    {
+      "path": "lc01/adjudication.py",
+      "git_blob": "fac6182b37c2d17102aac98c7ea87b89394bdc1b",
+      "utf8_bytes": 3982,
+      "sha256": "fbd5f85e1ff87d12500019d3673865d38eaaee2dbf838a4add2d9f27ac1e9b9a"
+    },
+    {
+      "path": "lc01/control.py",
+      "git_blob": "e9d4be79c63b4d07cd5d185b88f9c42662b32488",
+      "utf8_bytes": 582,
+      "sha256": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d"
+    },
+    {
+      "path": "lc01/evidence.py",
+      "git_blob": "d960143d25d9c551ffb102e9020379780326eacc",
+      "utf8_bytes": 4838,
+      "sha256": "7c7ed8d900b5cd9c92e0f1900f2818d0b268c1e23e4888c018d6da6891a862f8"
+    },
+    {
+      "path": "lc01/qualify.py",
+      "git_blob": "37a7c2b85760007cb41c0c2e8a6814c5fec46ac7",
+      "sha256": "f2b8b65cd32c39d795f764e60600efa4b318bceb386a2b8854a1efe1f83da8df",
+      "utf8_bytes": 9126
+    },
+    {
+      "path": "cc03/reference.py",
+      "git_blob": "2389bea47ae9a05c0dc7405061cdf8a6463c55b8",
+      "utf8_bytes": 6688,
+      "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5"
+    },
+    {
+      "path": "cc03/forward.py",
+      "git_blob": "06e8f54a677903bb1155ca54ddd23a199874b6a8",
+      "utf8_bytes": 1179,
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    {
+      "path": "cc03/control.py",
+      "git_blob": "0b715129041c70cfa5ab8f63efa286409c0d572d",
+      "utf8_bytes": 13768,
+      "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+    },
+    {
+      "path": "cc03/evidence.py",
+      "git_blob": "c7987f1c8e0ec183e87058f212cc28eeea1d9ecb",
+      "utf8_bytes": 8543,
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854"
+    },
+    {
+      "path": "lc01/learner.py",
+      "git_blob": "3a47294a6bb5ea42a756c4695b4bcde33c9b0a1b",
+      "sha256": "6b063687ab5202cafdded7677f7564cda4cf032a68c516807290d14c62c88b93",
+      "utf8_bytes": 3533
+    },
+    {
+      "path": "lc01/evaluator.py",
+      "git_blob": "24653c182edf0bbcea49f65040abd8f1b663b732",
+      "sha256": "5a5677abc98beaf11bc9d4d0c6df41df1ccc9fa72d769f6918d2035eb3fb9300",
+      "utf8_bytes": 2690
+    },
+    {
+      "path": "lc01/runtime_order.py",
+      "git_blob": "45e09cc82a0f9c117841ef29ed25d035e5f55d34",
+      "sha256": "77f3656418df11b763f765aab13bf6ae614e8d1c51760f5e573fbd473269b009",
+      "utf8_bytes": 4823
+    },
+    {
+      "path": "lc01/verification_stage.py",
+      "git_blob": "5c7be12c31ecb23b9c3e9e93923bf1ceb7b5f22e",
+      "sha256": "ab85b11bb73f16077c74cce4602a662cc2cc3b324e111c8604107d50c1f3aed7",
+      "utf8_bytes": 2048
+    },
+    {
+      "path": "lc01/qualify_supervised.py",
+      "git_blob": "c99290fb007ad31bba833d853ac562646097958c",
+      "sha256": "fdbd14236b1307bd87acf3bea2eace04aa3498f1a8ab3f3a58456c7e6604410b",
+      "utf8_bytes": 12794
+    }
+  ],
+  "hash_basis": "Original eleven source bytes verified by Native Core; changed/added sources separately matched exact GitHub text and native CAS SHA-256/readback. Supervisor rechecks full manifest before release.",
+  "device": "Machine-1",
+  "workspace": "D:\\WORK\\RESEARCH\\ICC",
+  "runtime": {
+    "status": "PREFLIGHT_BOUND_NOT_FULLY_QUALIFIED",
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "no_model_preflight": {
+      "job_terminal_events": [
+        6358,
+        6361
+      ],
+      "original_source_compile_count": 7,
+      "scientific_forwards": 0,
+      "scientific_updates": 0
+    },
+    "required": [
+      "pinned source and interpreter verification before fixture",
+      "Windows Job Object process and commit memory cap, hard working-set flag, deadline/terminal guard",
+      "one configured BLAS worker thread and observed OS worker thread count <=4; no hard OS thread-count limit claimed",
+      "scientific role isolation and full resource enforcement remain separately unqualified"
+    ]
+  },
+  "qualification": {
+    "status": "NOT_RUN",
+    "entrypoint": "python -B -m lc01.qualify_supervised <manifest> <sha256>",
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "fixture_seed": 907,
+    "scientific_seeds_instantiated": 0,
+    "scientific_rosters": 0,
+    "scientific_updates": 0,
+    "scientific_forwards": 0,
+    "tests": 7,
+    "scope": [
+      "synthetic encoder and illegal input rejection",
+      "abstract split and contrast quotas, no raw roster",
+      "paired initialization and checkpoint byte parity",
+      "all 868 parameter finite-difference gradient checks, two artificial Adam transitions",
+      "isolated router diagnostics and independent functional verifier",
+      "decision semantics",
+      "logical preventive reservation, ordered integration boundaries and live denial"
+    ],
+    "bounds": {
+      "launches": 1,
+      "wall_seconds": 120,
+      "terminal_reserve_seconds": 15,
+      "aggregate_worker_threads": 4,
+      "peak_worker_rss_bytes": 2147483648,
+      "max_live_artifact_bytes": 8388608,
+      "max_synthetic_model_logical_rows": 5220,
+      "max_synthetic_gradient_batches": 1738,
+      "max_synthetic_adam_transitions": 2
+    },
+    "bound_note": "Original approved fixture envelope unchanged. Supervisor restricts worker memory/working set to 1 GiB, active process count to 1, BLAS worker pool to 1, checks observed OS thread count before and throughout computational units, captures at most 1 MiB log, and withholds work at 105 seconds to reserve 15 seconds. This is bounded cooperative technical qualification, not a proof of a hard OS thread-count limit, arbitrary physical isolation or scientific feasibility. Fail closed on failed preconditions; no automatic retry.",
+    "residuals": [
+      "Seven synthetic fixture groups not yet executed.",
+      "Source/role integration functions published with live admission denied; actual OS role isolation, separate authenticated grants, scientific custody and full process/resource assurance remain unqualified.",
+      "No proof of 1800 s scientific envelope; no scientific execution authorized."
+    ],
+    "disallowed": [
+      "actual scientific roster/table/split draw",
+      "scientific model initialization or forward",
+      "scientific optimizer update",
+      "TRAIN",
+      "TEST",
+      "new mechanism or candidate",
+      "external worktree",
+      "automatic live launch"
+    ]
+  },
+  "scientific_envelope": {
+    "unchanged": true,
+    "authorized_execution": false,
+    "arms": [
+      "A",
+      "B"
+    ],
+    "runs": 6,
+    "updates": 6000,
+    "logical_train_rows": 3072000,
+    "logical_score_rows": 9216,
+    "logical_forwards": 3081216,
+    "contrast_joins": 13824,
+    "active_wall_seconds": 1800,
+    "terminal_reserve_seconds": 60,
+    "max_worker_rss_bytes": 2147483648,
+    "max_live_artifact_bytes": 67108864,
+    "aggregate_worker_threads": 4,
+    "retries": 0
+  },
+  "next": "Execute one bounded synthetic technical qualification invocation after exact-source/readback and OS prelaunch checks. Retain actual terminal evidence; no TRAIN/TEST."
+}

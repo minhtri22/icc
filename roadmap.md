@@ -4,7 +4,7 @@
 
 *Nghiên cứu nguyên lý — Xây dựng thành phần — Hợp thành trí tuệ — Kiểm chứng năng lực — Tối ưu hệ thống.*
 
-**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 07/12/2026  
+**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 09/12/2026  
 **Phạm vi:** F0 nền tảng + 7 bước nghiên cứu F1–F7; chi tiết thực hiện F1 theo PR01–PR07.  
 **Vị trí:** Tài liệu điều hướng tại gốc repository, dùng để bám sát lộ trình và chống phát sinh phạm vi. Không phải execution admission, không thay thế Charter, Scientific Precode, manifest hoặc receipt đã phê duyệt.
 
@@ -20,7 +20,7 @@ F0 là nền tảng đã đóng. F1–F7 là bảy bước kế tiếp. Mỗi b�
 |---|---|---|---|---|
 | F0 — Scientific Foundations | Nguyên lý tính toán, thông tin, cơ chế, học, hợp thành, chi phí; đánh giá lại roadmap; scientific precode; tổng hợp nền tảng. | Charter được duyệt. | Giả thuyết phân xử được, precode, oracle/đối chứng, budget, closeout scoped. | CLOSED — PASS SCOPED |
 | F1 — Primitive Research | Kiểm chứng năng lực thành phần cơ sở, equivalence hoặc advantage đúng claim; reference thông thường trước, assay nhỏ khi cần. | F0 closeout và Owner mở F1. | Core candidate/reference đủ căn cứ cho câu hỏi học tiếp theo; verdict khoa học và closeout. Không bắt buộc local superiority. | CLOSED — NEGATIVE SCIENTIFIC CLOSURE (Pilot B) |
-| F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | UNOPENED |
+| F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | CLOSED — PASS SCOPED WITH LIMITATIONS (LC01 V02) |
 | F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | UNOPENED |
 | F4 — Temporal & Transfer | State chỉ khi cần; historical access/reset, delayed context, retention và source→target transfer, unseen roles/relations. | F3 closeout, câu hỏi temporal/transfer và đối chứng được duyệt. | Temporal/transfer competence có đối chứng, cost và failure boundaries. | UNOPENED |
 | F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | UNOPENED |
@@ -112,6 +112,16 @@ Owner accepted exact PR07 disposition `e99023b79c315306d81654186ad731067134c2db`
 - 3/3 seeds exact TRAIN; 0/3 exact held-out recombination. Final aggregate TRAIN 288/288, TEST 92/144, joint contrasts 630/804.
 - Conventional reference retained as finite negative comparator. No causal mechanism, alternative primitive necessity or final architecture established.
 - F1 CLOSED — NEGATIVE SCIENTIFIC CLOSURE. PR01–PR07 CLOSED SCOPED. F2–F7 UNOPENED; no training, retry or new scientific execution authorized. No next phase automatically admitted.
+
+
+## 4b. F2 — Final scientific disposition 09/12/2026
+
+Supersedes historical phase-status statements above; F0/F1 findings unchanged. [Owner-directed closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Independent acceptance](docs/ICC_F2_LC01_V02_INDEPENDENT_SCIENTIFIC_ACCEPTANCE_RECEIPT.md) · [Lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md).
+
+- LC01 V02 CLOSED — PASS_SCOPED_WITH_LIMITATIONS. F2 scientific exit SATISFIED_SCOPED; F2 CLOSED SCOPED upon canonical settlement.
+- B (306 params) sufficiency PASS_SCOPED; A (562 params) also acquired full-cell competence. 3/3 seeds per arm, each final TRAIN 512/512, TEST 256/256, contrasts 1152/1152, routes 64/64. Comparative NOT_SUPPORTED, k=0. No parameter-minimality or physical-efficiency claim.
+- One committed finite Boolean table/split assignment; preserve functional routing scope and unresolved semantic invariance, causal mediation, dynamic selection, composition and broader transfer. No new mechanism justified by LC01.
+- Preserve B as candidate and A as comparator. F3 may be opened by Owner decision only; start with minimal composition contract and falsifiable downstream question, not infrastructure. F3–F7 remain UNOPENED; no scientific execution granted.
 
 ## 5. Kỷ luật chống phát sinh
 

@@ -1,0 +1,114 @@
+{
+  "schema": "icc-lc01/trusted-acquisition-actual-receipt/1",
+  "date": "2026-12-09",
+  "operation": "ICC_F2_LC01_TRUSTED_SCIENTIFIC_EXECUTION",
+  "manifest_commit": "8ac232beb57e24a197550b01900af48a41307ef2",
+  "manifest_sha256": "55cc2a95e7bdbb6f1f40a4c7da69619dba1efd9dd4bc8c2a7d1b5e517fc8ab2b",
+  "owner_receipt_commit": "212f1c9dacfea5d84853b4bb08632b2cc2ae1bf2",
+  "allocation": "diagnostics/LC01_TRUSTED_ACQUISITION_V01",
+  "result": {
+    "acked_event_id": 0,
+    "exit_code": 2,
+    "job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+    "node_job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+    "proxy_job_id": "rjob_5e2f7f446235ae16382aac8ff66aad40",
+    "result": {
+      "exit_code": 2,
+      "finished_at_ms": 1796831934897,
+      "job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+      "protocol_version": 1,
+      "state": "FAILED"
+    },
+    "state": "FAILED",
+    "terminal": true,
+    "terminal_event_id": 6428,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "LC01_TRUSTED_TERMINAL {\"artifact_bytes_before_terminal\": 691336, \"custody_commitment\": {\"audit_sha256\": \"c46164acc984a364b33607b37d601610bf5f573ff09ff8c631daeb3d1e64ac0d\", \"draw_commitment\": \"3551574d8c99cde5a54075538f22f3873d13593cd4e7adee5602f041fcefb44c\", \"roster_sha256\": \"296bbb1182e109415fd977a845c70caef3f8da8def17a73e11df70a9823e84e4\", \"test_released\": false, \"test_rows\": 256, \"train_release_sha256\": \"c9dccaef9958125ed963f05612516454abac59c3b76534726f0c0d6f787b0288\", \"train_rows\": 512}, \"elapsed_ns\": 22656000000, \"os_role_isolation_claimed\": false, \"peak_rss\": 51867648, \"peak_threads\": 4, \"reason\": \"RuntimeError: supervisor monitoring gap\", \"status\": \"INVALID\", \"supervisor_samples\": 485, \"test_released\": false, \"worker_exit\": 125, \"worker_terminal\": true}\r\n",
+    "eof": true,
+    "job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+    "next_cursor": 773,
+    "node_job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+    "proxy_job_id": "rjob_5e2f7f446235ae16382aac8ff66aad40",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "Traceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"D:\\WORK\\RESEARCH\\ICC\\lc01\\trusted_acquisition.py\", line 229, in <module>\r\n    sys.exit(worker(sys.argv[1],sys.argv[2],Path(sys.argv[3]),int(sys.argv[5])))\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"D:\\WORK\\RESEARCH\\ICC\\lc01\\trusted_acquisition.py\", line 120, in worker\r\n    observe()\r\n  File \"D:\\WORK\\RESEARCH\\ICC\\lc01\\trusted_acquisition.py\", line 99, in observe\r\n    require(last is None or now-last<=250_000_000,\"worker monitoring gap\")\r\n  File \"D:\\WORK\\RESEARCH\\ICC\\lc01\\trusted_acquisition.py\", line 21, in require\r\n    if not ok:raise RuntimeError(reason)\r\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nRuntimeError: worker monitoring gap\r\n",
+    "eof": true,
+    "job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+    "next_cursor": 840,
+    "node_job_id": "job_2f14c15560b6cf2dbf8ebb4767632a48",
+    "proxy_job_id": "rjob_5e2f7f446235ae16382aac8ff66aad40",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "terminal_sha256": "dcfabf2440f0d4c2f00ff66ea9ab35b59154389a50303e6651968a00d361fce1",
+  "custody_commitment_file_sha256": "66bf1af8ec114b80ec7b18feac5be79bea6877b3bc50f02c26ba1abe1a0d7f2a",
+  "ledger": {
+    "sha256": "aacc9d3bbb9c1aaf92bbecd5deaad9b724029068dee1483bb619b389572167b9",
+    "bytes": 391015,
+    "records": 952,
+    "logged_updates": 951,
+    "logged_train_rows": 486912,
+    "arm": "A",
+    "seed": 113,
+    "first_pre_update_loss": 0.6880549158177952,
+    "last_pre_update_loss": 0.00008653602361613442,
+    "sequence_parameter_link_checked": true,
+    "full_hash_chain_recomputed": false,
+    "initial_seal_sha256": "b3569c25f3a25c3d93d46aea9baa8be40b3ccb6f4adfa450ecc122f41b0a5e2b",
+    "initial_seal_matches": true,
+    "final_seals": 0,
+    "completed_runs": 0
+  },
+  "disposition": "INVALID_TECHNICAL_MONITORING_GAP",
+  "limitations": [
+    "Worker and supervisor independently reported monitoring gap above author-selected 250ms; observed peak 4 threads and RSS below cap. No evidence of actual resource excess, no attribution of scheduling gap cause.",
+    "951 logged contiguous updates, not necessarily exhaustive count of attempted work; no final checkpoint or complete closure. No TEST or score results. Loss trajectory descriptive only; no scientific PASS or FAIL.",
+    "Private draw, roster and partial artifacts preserved on Machine-1; no secret contents retrieved or published. Owner authorized one acquisition; no retry, no resume, no redraw.",
+    "The 250ms freshness guard is an implementation choice carried from prior short fixture, not a scientific metric; full duration feasibility had not been established. No further infrastructure research recommended."
+  ],
+  "remaining_authority": {
+    "automatic_retry": false,
+    "train_successor_authorized": false,
+    "test_authorized": false
+  },
+  "capacity": {
+    "active": 0,
+    "unresolved": 0,
+    "physical_process_safe": true,
+    "blockers": 0
+  }
+}
