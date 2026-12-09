@@ -104,6 +104,8 @@ def worker(manifest,digest):
             "scientific_seeds_instantiated":0,"scientific_rosters":0,
             "scientific_forwards":0,"scientific_updates":0}
     peak={"rss":0,"threads":0}
+    def progress(stage):
+        print("LC01_PROGRESS "+json.dumps({"stage":stage,"counts":counts,"peak_observed":peak}),flush=True)
     def observe():
         rss=proc.memory_info().rss; n=proc.num_threads()
         peak["rss"]=max(peak["rss"],rss);peak["threads"]=max(peak["threads"],n)
@@ -112,6 +114,7 @@ def worker(manifest,digest):
         pools=threadpool_info()
         require(bool(pools) and all(x.get("num_threads")==1 for x in pools),"BLAS thread cap not verified")
         observe()
+        progress("runtime_ready")
         from lc01 import model,custodian
         old_forward=model._forward
         old_gradient=model.loss_gradient
@@ -121,6 +124,7 @@ def worker(manifest,digest):
             observe()
             require(len(X)==3 and counts["rows"]+len(X)<=5220,"synthetic row cap")
             counts["rows"]+=len(X)
+            if counts["rows"]%300==0:progress("forward_reserved")
             return old_forward(arm,theta,X)
         def gradient(arm,theta,X,y):
             require(counts["gradient_batches"]<1738,"synthetic gradient cap")
@@ -144,7 +148,14 @@ def worker(manifest,digest):
         from lc01 import qualify
         suite=unittest.defaultTestLoader.loadTestsFromTestCase(qualify.SyntheticQualification)
         require(suite.countTestCases()==7,"fixture group count")
-        result=unittest.TextTestRunner(stream=sys.stdout,verbosity=2).run(suite)
+        class JournalResult(unittest.TextTestResult):
+            def startTest(self,test):
+                progress("begin:"+test.id())
+                super().startTest(test)
+            def stopTest(self,test):
+                super().stopTest(test)
+                progress("end:"+test.id())
+        result=unittest.TextTestRunner(stream=sys.stdout,verbosity=2,resultclass=JournalResult).run(suite)
         observe()
         ok=result.wasSuccessful() and result.testsRun==7 and counts["rows"]==5220 and counts["gradient_batches"]==1738 and counts["adam_transitions"]==2
         print("LC01_WORKER_TERMINAL "+json.dumps({"tests_run":result.testsRun,
@@ -177,7 +188,7 @@ def supervise(manifest,digest):
             read.BasicLimitInformation.ActiveProcessLimit==1 and read.ProcessMemoryLimit==MEM
             and read.JobMemoryLimit==MEM,"job limit readback")
         env=os.environ.copy();env.update(THREAD_ENV)
-        proc=subprocess.Popen([sys.executable,"-B","-m","lc01.qualify_supervised",
+        proc=subprocess.Popen([sys.executable,"-B","-u","-m","lc01.qualify_supervised",
             manifest,digest,"--worker"],stdin=subprocess.PIPE,stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,env=env,shell=False)
         handle=W.HANDLE(int(proc._handle))
@@ -224,7 +235,7 @@ def supervise(manifest,digest):
         worker_result=json.loads(marker[0]) if len(marker)==1 else None
         receipt.update(exit_code=proc.returncode,worker_terminal=worker_result,
             status="PASS_SCOPED" if proc.returncode==0 and worker_result and worker_result["ok"] and observations>0 else "FAIL_OR_INVALID")
-        if result:print(result,end="" if result.endswith("\n") else "\n")
+        # All captured bytes are emitted exactly once in finally, including failure.
     except BaseException as exc:
         receipt.update(status="HOLD_PRELAUNCH" if not released else "INVALID_OR_STOP",reason=f"{type(exc).__name__}: {exc}")
     finally:
@@ -235,13 +246,24 @@ def supervise(manifest,digest):
             except subprocess.TimeoutExpired:receipt["status"]="TERMINAL_UNVERIFIED"
         if job and k:k.CloseHandle(job)
         if reader is not None:reader.join(timeout=2)
-        receipt.update(released=released,elapsed_seconds=time.monotonic()-start,
+        captured=b"".join(chunks)
+        result=captured.decode("utf-8",errors="replace")
+        if result:print(result,end="" if result.endswith("\n") else "\n",flush=True)
+        progress_lines=[line[len("LC01_PROGRESS "):] for line in result.splitlines() if line.startswith("LC01_PROGRESS ")]
+        last_progress=None
+        for line in progress_lines:
+            try:last_progress=json.loads(line)
+            except ValueError:pass
+        receipt.update(captured_log_sha256=hashlib.sha256(captured).hexdigest(),
+            captured_log_complete=(reader is not None and not reader.is_alive() and not overflow),
+            last_worker_progress=last_progress,counts_authoritative=("worker_terminal" in receipt and receipt["worker_terminal"] is not None),
+            released=released,elapsed_seconds=time.monotonic()-start,
             direct_worker_terminal=proc is None or proc.poll() is not None,
             observed_peak_rss=peak_rss,observed_peak_threads=peak_threads,
             observations=observations,captured_log_bytes=size,
             scientific_train_authorized=False,scientific_test_authorized=False,
             full_scientific_physical_assurance=False)
-        if receipt["elapsed_seconds"]>LIMIT or not receipt["direct_worker_terminal"]:
+        if receipt["elapsed_seconds"]>LIMIT or not receipt["direct_worker_terminal"] or (released and not receipt["captured_log_complete"]):
             receipt["status"]="INVALID"
         print("LC01_SUPERVISOR_TERMINAL "+json.dumps(receipt,sort_keys=True),flush=True)
     return 0 if receipt["status"]=="PASS_SCOPED" else 2
