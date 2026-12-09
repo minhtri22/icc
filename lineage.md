@@ -33,3 +33,20 @@ Evidence: [design V01](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_D
 | CP01-K07 | UNRESOLVED — Arbitrary-depth or arbitrary continuous-state composition, learned planning/operator selection, cross-task transfer, semantic invariance, learned isolation, exclusive causal mediation, comparative superiority and physical efficiency. | Not tested or established; no negative verdict inferred. |
 
 CP01 closed scoped. Preserve A and B and all earlier entries. F3 remains open pending scientific exit assessment; F4 unopened.
+
+## 2026-12-10 — ICC F4 TS01 V01
+
+Evidence: [TS01 design](docs/ICC_F4_TEMPORAL_AND_TRANSFER_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md), [RV01–RV06](docs/ICC_F4_TS01_DISTINCT_SCIENTIFIC_DESIGN_ACCEPTANCE_RECEIPT_V01_VI.md), [manifest](docs/ICC_F4_TS01_EXECUTION_MANIFEST_V01.json), [original scientific receipt](docs/ICC_F4_TS01_ACTUAL_SCIENTIFIC_RECEIPT_V01.json), [distinct acceptance and reviewer terminal 6452](docs/ICC_F4_TS01_DISTINCT_SCIENTIFIC_ACCEPTANCE_RECEIPT_V01.json). ACCEPTED_SCOPED_WITH_LIMITATIONS. Original outcome SHA-256 a3e1648ee016dc46fefabef05297b396babb3d73d9745017715ecce0922f18eb. One assignment, six frozen F2 checkpoints, supplied schedule, delay 0–2.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| TS01-K01 | PASS_SCOPED (PROVEN_SCOPED) — two logical historical bits necessary and sufficient, four distinguishable histories under future recall and fixed working-state contract; no-retention non-reset single/joint ceilings 50%/25%. | Conditional mathematical bound; exact packed-state construction, not physical minimum or general memory theorem. |
+| TS01-K02 | PASS_SCOPED — structural retention and RESET exact on 4,608/4,608 prefixes, 9,216/9,216 recall checks and 36,864/36,864 reset paired contrasts/consistency checks. | Deterministic WRITE/RESET/LOAD/copy; not learned storage or secure erasure. |
+| TS01-K03 | PASS_SCOPED — frozen A/B utilize retained historical information in delayed computation, 23,808/23,808 historical witnesses, 18,432/18,432 selected-bit and nonselected-bit pairs exact. | Historical state staged by supplied interface, not autonomous history search; no cross-task transfer. |
+| TS01-K04 | PASS_SCOPED — historical functional routing consistent with sealed learned R and actual staged payload; all 76,800 work/query rows native/state/route exact, independent maximum route provenance discrepancy 3.3306690738754696e-16 within 2e-15. | Functional consistency, not unique causal mediation. |
+| TS01-K05 | PASS_SCOPED — genuine continuous temporal historical computation, 24,576/24,576 interior delayed S queries and 8,064/8,064 interior historical witnesses exact. | Near-Boolean FP64, two intervening steps, no thresholding of S intermediate state. |
+| TS01-K06 | PASS_SCOPED — 2,784/2,784 continuous joint historical-current dependency witnesses exact. | Intersection of oracle sensitivities to selected-history flip and stale-current contrast, not exclusive neural causal mediation. |
+| TS01-K07 | PASS_SCOPED — A and B maintain 73,728/73,728 whole-chain queries and 3,072/3,072 work rows exact without new trainable parameters or optimizer updates. B306 and A562 both sufficient, B has 45.55% fewer parameters. | No comparative superiority or architecture minimality; 33-byte serialized persistent data payload, not runtime physical footprint. |
+| TS01-K08 | UNRESOLVED — autonomous learned memory/write/forget, arbitrary horizons or state domain, cross-task transfer, comparative superiority and physical efficiency. | Not tested or established; no negative verdict inferred. |
+
+TS01 closed scoped with limitations; preserve A/B and prior 14 entries. F4 remains open: Transfer unresolved. No TS02 or new execution required by TS01.
