@@ -17,3 +17,19 @@ Evidence: [scientific design](docs/ICC_F2_LEARNABLE_CELL_SCIENTIFIC_QUESTION_AND
 | LC01-K07 | UNRESOLVED — Semantic invariance, exclusive causal mediation, dynamic information-need selection, physical efficiency, cross-assignment generality and larger-model composition not established. | No new hypothesis falsification or claim of equivalence outside LC01. |
 
 Preserve both A and B. Scientific evidence accepted within scope; do not infer F2-wide completion or F3 admission.
+
+## 2026-12-10 — ICC F3 CP01 V01
+
+Evidence: [design V01](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md), [C01–C03](docs/ICC_F3_CP01_AUTHOR_SCIENTIFIC_DESIGN_REVIEW_V01_VI.md), [execution manifest](docs/ICC_F3_CP01_EXECUTION_MANIFEST_V01.json), [actual scientific receipt and Reviewer B acceptance](docs/ICC_F3_CP01_ACTUAL_SCIENTIFIC_RECEIPT_V01.json). Accepted scoped with limitations; outcome SHA-256 f3cb3d16199b2d1f188e858bbc64a29910d7cdce127632857b8713c6fec9148c. Six frozen LC01 checkpoints, supplied schedules, one assignment, 3 paired seeds; no new learning.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| CP01-K01 | PASS_SCOPED — A and B hard continuation preserves exact computation through depth 3. | Conventional typed interface; conditional consequence of F2 Boolean exactness, empirically checked. |
+| CP01-K02 | PASS_SCOPED — A and B soft continuation composes learned computation, all 64,512/64,512 S prefixes and 49,152/49,152 S depth-3 whole trajectories exact. | Supplied schedules, near-Boolean FP64 states, sigmoid bridge, frozen weights. |
+| CP01-K03 | PASS_SCOPED — Genuine continuous dependency: 61,440 interior input rows and 18,480/18,480 interior dependency witnesses correct; no S output saturation to 0/1. | Stale-state oracle counterfactual; not exclusive causal mediation. |
+| CP01-K04 | PASS_SCOPED — Functional routing and decoded accumulator remain exact at each composed step; all 129,024/129,024 H/S prefixes and 98,304/98,304 depth-3 all-step trajectories correct. | Finite tested domain, no recovery masking; shared prefixes not iid. |
+| CP01-K05 | PASS_SCOPED — Protected payload retention under exact deterministic copy contract. | Structural preservation by construction, not learned semantic isolation. |
+| CP01-K06 | PASS_SCOPED — B with 306 parameters and A with 562 both sufficient for CP01, zero additional parameters or updates. B has lower maximum S error on all 3 seeds, a descriptive observation only. | No preregistered superiority claim; no physical efficiency/minimality conclusion. |
+| CP01-K07 | UNRESOLVED — Arbitrary-depth or arbitrary continuous-state composition, learned planning/operator selection, cross-task transfer, semantic invariance, learned isolation, exclusive causal mediation, comparative superiority and physical efficiency. | Not tested or established; no negative verdict inferred. |
+
+CP01 closed scoped. Preserve A and B and all earlier entries. F3 remains open pending scientific exit assessment; F4 unopened.
