@@ -1,7 +1,7 @@
 """Independent LC01 functional verifier. Does not import learner or custodian."""
 from collections import Counter, defaultdict
 from hashlib import sha256
-from math import isfinite
+from math import isfinite, exp, fsum, isclose
 from struct import pack, unpack
 from itertools import product
 
@@ -124,7 +124,31 @@ def contrast_rows(scored, partitions):
     return rows
 
 
-def score_panel(records, tables, assignment, predictions):
+def verify_route_binding(scored, sealed_R):
+    """Independently recompute router from the sealed checkpoint's R values.
+    The numerical tolerance is a provenance check, not a competence tolerance.
+    Must be qualified against the pinned vectorized runtime before TEST.
+    """
+    if len(sealed_R) != 4 or any(len(row) != 4 or not all(map(isfinite,row)) for row in sealed_R):
+        raise ValueError("invalid sealed R")
+    weights = []
+    for row in sealed_R:
+        m = max(row)
+        e = [exp(v-m) for v in row]
+        weights.append(tuple(v/fsum(e) for v in e))
+    for score in scored.values():
+        for role,bits,u in score["routes"]:
+            expected = fsum(p*x for p,x in zip(weights[role-1],bits))
+            if not isclose(expected,u,rel_tol=0.,abs_tol=2e-15):
+                raise ValueError("route/checkpoint provenance discrepancy")
+            if (expected > .5, expected < .5) != (u > .5, u < .5):
+                raise ValueError("ambiguous numerical threshold provenance")
+    return {"diagonal":[weights[i][i] for i in range(4)],
+            "margin":[weights[i][i]-.5 for i in range(4)],
+            "weights":weights}
+
+
+def score_panel(records, tables, assignment, predictions, sealed_R):
     """Only after independent authority and seal readback. No prediction mutation."""
     audit_roster(records,tables,assignment)
     if len(predictions) != len(records):
@@ -135,9 +159,10 @@ def score_panel(records, tables, assignment, predictions):
             raise ValueError("prediction key/order")
         scored[key] = score_row(key,tables,digest,payload)
         parts[key] = part
+    route_binding = verify_route_binding(scored,sealed_R)
     contrasts = contrast_rows(scored,parts)
     return {"TRAIN":sum(s["correct"] for k,s in scored.items() if parts[k]=="TRAIN"),
             "TEST":sum(s["correct"] for k,s in scored.items() if parts[k]=="TEST"),
-            "route":route_summary(scored),
+            "route":route_summary(scored), "route_binding":route_binding,
             "contrasts_correct":sum(r["correct"] for r in contrasts),
             "rows":scored,"contrast_rows":contrasts}
