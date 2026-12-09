@@ -19,6 +19,18 @@ Y = np.array([1,0,1],dtype=np.int64)  # artificial labels, not a truth-table dra
 
 
 class SyntheticQualification(unittest.TestCase):
+    def assert_array_equal(self,actual,expected):
+        # Avoid numpy.testing's auxiliary runtime imports/OS threads.
+        a,b=np.asarray(actual),np.asarray(expected)
+        self.assertEqual(a.shape,b.shape)
+        self.assertTrue(bool(np.array_equal(a,b)), "array equality")
+
+    def assert_allclose(self,actual,expected,*,rtol,atol):
+        a,b=np.asarray(actual),np.asarray(expected)
+        self.assertEqual(a.shape,b.shape)
+        self.assertTrue(bool(np.isfinite(a).all() and np.isfinite(b).all()),"nonfinite comparison")
+        self.assertTrue(bool(np.all(np.abs(a-b)<=atol+rtol*np.abs(b))),"array tolerance")
+
     def test_encoder_and_illegal_input(self):
         for k in KEYS:
             _, enc = verifier.raw(k, ("0101",)*4)  # deliberately non-scientific unary dummy
@@ -67,12 +79,12 @@ class SyntheticQualification(unittest.TestCase):
             self.assertEqual(len(b),model.PARAMETERS[arm]*8)
             self.assertEqual(b,model.checkpoint_bytes(arm,model.decode_checkpoint(arm,b)))
         for name in B:
-            np.testing.assert_array_equal(A[name],B[name])
+            self.assert_array_equal(A[name],B[name])
         self.assertTrue((A["C"]==0).all())
         za,ua = model.forward("A",A,X)
         zb,ub = model.forward("B",B,X)
-        np.testing.assert_allclose(za,zb,rtol=0,atol=2e-15)
-        np.testing.assert_array_equal(ua,ub)
+        self.assert_allclose(za,zb,rtol=0,atol=2e-15)
+        self.assert_array_equal(ua,ub)
         self.assertLess(math.exp(.2)/(math.exp(.2)+3),.5)
 
     def test_gradient_and_adam(self):
@@ -99,7 +111,7 @@ class SyntheticQualification(unittest.TestCase):
             for name,a in t.items():
                 for ix in np.ndindex(a.shape):
                     expected = adam_scalar(float(a[ix]),0.,0.,float(g[name][ix]),bias_divisors(1))
-                    np.testing.assert_allclose([w[name][ix],am[name][ix],av[name][ix]],expected,atol=2e-15,rtol=0)
+                    self.assert_allclose([w[name][ix],am[name][ix],av[name][ix]],expected,atol=2e-15,rtol=0)
 
     def test_route_threshold_and_verifier(self):
         # Isolated synthetic route cases, no q/role roster.
