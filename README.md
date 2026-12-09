@@ -16,9 +16,9 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 ## Current scientific status — 2026-12-09
 
-F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; F3–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
+F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 OPEN — DESIGN_ONLY**; F4–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
 
-F3 scientific question may be opened only by Owner decision. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
+F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candidate](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): frozen-cell composition, hard versus soft continuation. No implementation or execution granted by the opening. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
 
 ## Working rules
 
