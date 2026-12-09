@@ -150,6 +150,26 @@ class SyntheticQualification(unittest.TestCase):
         with self.assertRaises(PermissionError):
             control.admit_live()
         self.assertEqual(sha(canonical({"fixture":"non-roster"})),hashlib.sha256(canonical({"fixture":"non-roster"})).hexdigest())
+        # Integration boundaries: no real scientific seed/roster is instantiated.
+        from lc01 import learner, evaluator, verification_stage, runtime_order
+        with self.assertRaises(PermissionError):
+            learner.start_live(None,None,None,None,None,None)
+        with self.assertRaises(PermissionError):
+            evaluator.prediction_members(*([None]*8))
+        with self.assertRaises(PermissionError):
+            verification_stage.verify_panel(*([None]*13))
+        order=runtime_order.AcquisitionOrder()
+        first=order.current()
+        with self.assertRaises(PermissionError):
+            order.reserve_step(control.new_budget(),first,1,"0"*64,1,1,1,1)
+        order.record_checkpoint(first,0,"1"*64,"2"*64)
+        with self.assertRaises(PermissionError):
+            order.record_checkpoint(first,0,"1"*64,"2"*64)
+        with self.assertRaises(PermissionError):
+            order.close("3"*64)
+        with self.assertRaises(PermissionError):
+            order.reserve_score(control.new_budget(),(*first,0),None,1,1,1,1)
+
 
 
 if __name__ == "__main__":
