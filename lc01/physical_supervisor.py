@@ -154,3 +154,130 @@ def fixture(root):
             "fault_paths_invalid":failures,"os_role_isolation":False,
             "live_transport_admitted":False,"scientific_forwards":0,
             "scientific_updates":0,"scientific_rosters":0}
+
+
+def monitored_worker_fixture(root, mode):
+    """Real contained no-model worker, dual observation, bounded terminal.
+    Same Windows identity: no role isolation claim. The deliberate silence case
+    tests loss of worker observations, not actual OS thread overrun.
+    """
+    import ctypes as C
+    from ctypes import wintypes as W
+    import queue
+    import subprocess
+    import sys
+    import threading
+    import psutil
+    from lc01.qualify_supervised import win_api, win, Extended, MEM, THREAD_ENV
+    if mode not in ("normal","silence"):
+        raise ValueError("fixture mode")
+    root=Path(root);root.mkdir()
+    j=DurableJournal(root/"monitor.jsonl",1<<20)
+    k=win_api();job=None;p=None;reader=None;released=False
+    guard=None;status="INVALID";reason=None;outer=inner=0
+    out=queue.Queue(maxsize=64)
+    start=time.monotonic_ns()
+    child_code = """
+import sys,time,json
+from lc01.qualify_supervised import WorkerResourceProbe
+probe=WorkerResourceProbe()
+print('READY',flush=True)
+if sys.stdin.buffer.read(1)!=b'G':raise SystemExit(2)
+for i in range(12):
+ rss,n,children=probe.read()
+ print(json.dumps([time.monotonic_ns(),rss,n,children]),flush=True)
+ if sys.argv[1]=='silence' and i==2:
+  time.sleep(2)
+ time.sleep(.04)
+print('DONE',flush=True)
+"""
+    def drain():
+        try:
+            for raw in iter(p.stdout.readline,b""):
+                if len(raw)>512:
+                    out.put_nowait(("ERROR","oversize line"));return
+                out.put_nowait(("LINE",raw.decode("ascii").strip()))
+            out.put_nowait(("EOF",None))
+        except Exception:
+            try:out.put_nowait(("ERROR","reader lost"))
+            except queue.Full:pass
+
+    try:
+        job=k.CreateJobObjectW(None,None);win(job,"job create")
+        lim=Extended();flags=0x8|0x100|0x200|0x2000
+        lim.BasicLimitInformation.LimitFlags=flags
+        lim.BasicLimitInformation.ActiveProcessLimit=1
+        lim.ProcessMemoryLimit=lim.JobMemoryLimit=MEM
+        win(k.SetInformationJobObject(job,9,C.byref(lim),C.sizeof(lim)),"job limits")
+        check=Extended()
+        win(k.QueryInformationJobObject(job,9,C.byref(check),C.sizeof(check),None),"job readback")
+        if not (check.BasicLimitInformation.LimitFlags&flags==flags and check.BasicLimitInformation.ActiveProcessLimit==1 and check.JobMemoryLimit==MEM and check.ProcessMemoryLimit==MEM):
+            raise ObservationInvalid("job readback mismatch")
+        env=os.environ.copy();env.update(THREAD_ENV)
+        p=subprocess.Popen([sys.executable,"-B","-u","-c",child_code,mode],
+            stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,env=env)
+        h=W.HANDLE(int(p._handle));win(k.AssignProcessToJobObject(job,h),"job assign")
+        member=W.BOOL();win(k.IsProcessInJob(h,job,C.byref(member)),"job member")
+        if not member.value:raise ObservationInvalid("job membership")
+        win(k.SetProcessWorkingSetSizeEx(h,1<<20,MEM,4),"working set cap")
+        low=C.c_size_t();high=C.c_size_t();ws=W.DWORD()
+        win(k.GetProcessWorkingSetSizeEx(h,C.byref(low),C.byref(high),C.byref(ws)),"working set readback")
+        if high.value!=MEM or not ws.value&4:raise ObservationInvalid("working set readback")
+        q=psutil.Process(p.pid)
+        reader=threading.Thread(target=drain,daemon=True);reader.start()
+        kind,line=out.get(timeout=3)
+        if (kind,line)!=("LINE","READY"):raise ObservationInvalid("worker readiness")
+        j.append("CONTAINMENT",{"pid":p.pid,"active_processes":1,"commit_bytes":MEM,"working_set_bytes":MEM})
+        guard=SampleGuard(j,time.monotonic_ns())
+        info=q.memory_info()
+        guard.observe("supervisor",time.monotonic_ns(),max(info.rss,getattr(info,"peak_wset",info.rss)),q.num_threads(),bool(q.children()))
+        outer+=1
+        p.stdin.write(b"G");p.stdin.flush();p.stdin.close();released=True
+        done=False
+        while not done:
+            now=time.monotonic_ns()
+            if now-start>6*10**9:guard.fail("fixture deadline")
+            if p.poll() is None:
+                try:
+                    info=q.memory_info()
+                    guard.observe("supervisor",time.monotonic_ns(),max(info.rss,getattr(info,"peak_wset",info.rss)),q.num_threads(),bool(q.children()))
+                    outer+=1
+                except psutil.NoSuchProcess:
+                    if p.poll() is None:raise
+            while True:
+                try:kind,line=out.get_nowait()
+                except queue.Empty:break
+                if kind=="ERROR":guard.fail("reader lost")
+                if kind=="EOF":
+                    if not done:guard.fail("missing worker terminal")
+                    break
+                if line=="DONE":
+                    guard.check_fresh(time.monotonic_ns())
+                    done=True;break
+                stamp,rss,n,children=json.loads(line)
+                guard.observe("worker",stamp,rss,n,children)
+                inner+=1
+            guard.check_fresh(time.monotonic_ns())
+            if not done:time.sleep(.01)
+        if p.wait(timeout=1)!=0 or inner!=12 or outer==0:guard.fail("worker terminal mismatch")
+        status="PASS_SCOPED"
+    except Exception as exc:
+        reason=str(exc)
+        status="INVALID"
+        if guard and not guard.invalid:
+            guard.invalid=True
+            j.append("INVALID",{"reason":reason})
+    finally:
+        if p is not None and p.poll() is None:
+            win(k.TerminateJobObject(job,125),"fixture stop")
+            p.wait(timeout=3)
+        if job:win(k.CloseHandle(job),"job close")
+        if reader:reader.join(timeout=1)
+        terminal={"status":status,"reason":reason,"mode":mode,"released":released,
+                  "direct_worker_terminal":p is not None and p.poll() is not None,
+                  "worker_exit":p.returncode if p else None,"worker_samples":inner,
+                  "supervisor_samples":outer,"observations":guard.summary() if guard else None,
+                  "os_role_isolation":False,"no_model":True}
+        j.append("TERMINAL",terminal)
+        terminal["journal_sha256"]=j.close()
+    return terminal
