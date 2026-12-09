@@ -1,0 +1,249 @@
+{
+  "schema": "icc-lc01/technical-qualification-successor-terminal/2",
+  "date": "2026-12-09",
+  "operation": "ICC_F2_LC01_FORMAL_ADMISSION_AND_MINIMAL_IMPLEMENTATION_AUTHORIZATION",
+  "source_commit": "b61162c023bc4886759d45b441d968c0cbc9f7e6",
+  "manifest_commit": "d8a71ea492957e423f04be3efbc8149de7af0f8c",
+  "manifest_sha256": "33ad7774dab455561d65cd746a17dbe1bc061109d7636201d919e73b578472e5",
+  "previous_invalid_events": [
+    6366,
+    6380
+  ],
+  "no_model_correction_event": 6396,
+  "owner_authority": "Current conversation authorizes one synthetic technical successor, unchanged per-invocation caps; TRAIN/TEST not authorized.",
+  "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+  "native_core_only": true,
+  "research_adapter": false,
+  "workspace": "D:\\WORK\\RESEARCH\\ICC",
+  "evidence": [
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+        "node_job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+        "proxy_job_id": "rjob_b31b2593c8acb8897f85140c69c451fd",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796817504821,
+          "job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6398,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"verified\": 16, \"compiled\": 16, \"bounds\": {\"launches\": 1, \"wall_seconds\": 120, \"terminal_reserve_seconds\": 15, \"aggregate_worker_threads\": 4, \"peak_worker_rss_bytes\": 2147483648, \"max_live_artifact_bytes\": 8388608, \"max_synthetic_model_logical_rows\": 5220, \"max_synthetic_gradient_batches\": 1738, \"max_synthetic_adam_transitions\": 2}, \"no_model\": true}\r\n",
+        "eof": true,
+        "job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+        "next_cursor": 355,
+        "node_job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+        "proxy_job_id": "rjob_b31b2593c8acb8897f85140c69c451fd",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+        "next_cursor": 0,
+        "node_job_id": "job_5b21bbccab35f502f19857cf5efb33e4",
+        "proxy_job_id": "rjob_b31b2593c8acb8897f85140c69c451fd",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+        "node_job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+        "proxy_job_id": "rjob_bc89b6df6b1f909cf2aaae21a1d08d0a",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796817570869,
+          "job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6400,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "LC01_PROGRESS {\"stage\": \"runtime_ready\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_assignment_structure_without_roster\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\ntest_assignment_structure_without_roster (lc01.qualify.SyntheticQualification.test_assignment_structure_without_roster) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_assignment_structure_without_roster\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_budget_and_live_denial\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\ntest_budget_and_live_denial (lc01.qualify.SyntheticQualification.test_budget_and_live_denial) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_budget_and_live_denial\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_decision_semantics\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\ntest_decision_semantics (lc01.qualify.SyntheticQualification.test_decision_semantics) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_decision_semantics\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_encoder_and_illegal_input\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\ntest_encoder_and_illegal_input (lc01.qualify.SyntheticQualification.test_encoder_and_illegal_input) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_encoder_and_illegal_input\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_gradient_and_adam\", \"counts\": {\"rows\": 0, \"gradient_batches\": 0, \"adam_transitions\": 0, \"initializations\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 29847552, \"threads\": 4}}\r\r\ntest_gradient_and_adam (lc01.qualify.SyntheticQualification.test_gradient_and_adam) ... LC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 300, \"gradient_batches\": 100, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 600, \"gradient_batches\": 200, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 900, \"gradient_batches\": 300, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 1200, \"gradient_batches\": 400, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 1500, \"gradient_batches\": 500, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 1800, \"gradient_batches\": 600, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 2100, \"gradient_batches\": 700, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 2400, \"gradient_batches\": 800, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 2700, \"gradient_batches\": 900, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 3000, \"gradient_batches\": 1000, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 3300, \"gradient_batches\": 1100, \"adam_transitions\": 0, \"initializations\": 1, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33046528, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 3600, \"gradient_batches\": 1200, \"adam_transitions\": 1, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 3900, \"gradient_batches\": 1300, \"adam_transitions\": 1, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 4200, \"gradient_batches\": 1400, \"adam_transitions\": 1, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 4500, \"gradient_batches\": 1500, \"adam_transitions\": 1, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 4800, \"gradient_batches\": 1600, \"adam_transitions\": 1, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"forward_reserved\", \"counts\": {\"rows\": 5100, \"gradient_batches\": 1700, \"adam_transitions\": 1, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_gradient_and_adam\", \"counts\": {\"rows\": 5214, \"gradient_batches\": 1738, \"adam_transitions\": 2, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward\", \"counts\": {\"rows\": 5214, \"gradient_batches\": 1738, \"adam_transitions\": 2, \"initializations\": 2, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33058816, \"threads\": 4}}\r\r\ntest_initialization_checkpoint_and_paired_forward (lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_initialization_checkpoint_and_paired_forward\", \"counts\": {\"rows\": 5220, \"gradient_batches\": 1738, \"adam_transitions\": 2, \"initializations\": 4, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33067008, \"threads\": 4}}\r\r\nLC01_PROGRESS {\"stage\": \"begin:lc01.qualify.SyntheticQualification.test_route_threshold_and_verifier\", \"counts\": {\"rows\": 5220, \"gradient_batches\": 1738, \"adam_transitions\": 2, \"initializations\": 4, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33067008, \"threads\": 4}}\r\r\ntest_route_threshold_and_verifier (lc01.qualify.SyntheticQualification.test_route_threshold_and_verifier) ... ok\r\r\nLC01_PROGRESS {\"stage\": \"end:lc01.qualify.SyntheticQualification.test_route_threshold_and_verifier\", \"counts\": {\"rows\": 5220, \"gradient_batches\": 1738, \"adam_transitions\": 2, \"initializations\": 4, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33067008, \"threads\": 4}}\r\r\n\r\r\n----------------------------------------------------------------------\r\r\nRan 7 tests in 39.792s\r\r\n\r\r\nOK\r\r\nLC01_WORKER_TERMINAL {\"tests_run\": 7, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"ok\": true, \"counts\": {\"rows\": 5220, \"gradient_batches\": 1738, \"adam_transitions\": 2, \"initializations\": 4, \"scientific_seeds_instantiated\": 0, \"scientific_rosters\": 0, \"scientific_forwards\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33075200, \"threads\": 4}, \"blas_pools\": [{\"internal_api\": \"openblas\", \"num_threads\": 1}]}\r\r\nLC01_SUPERVISOR_TERMINAL {\"captured_log_bytes\": 11755, \"captured_log_complete\": true, \"captured_log_sha256\": \"6ad1995e4b85a8a2c786def122362417dc670828dcd2f86a75af336cdcfbea2b\", \"configured_limits\": {\"active_processes\": 1, \"hard_os_thread_count_limit\": false, \"hard_working_set_bytes\": 1073741824, \"log_bytes\": 1048576, \"memory_commit_bytes\": 1073741824, \"wall_seconds\": 105, \"worker_blas_threads\": 1}, \"counts_authoritative\": true, \"direct_worker_terminal\": true, \"elapsed_seconds\": 40.20299999997951, \"exit_code\": 0, \"full_scientific_physical_assurance\": false, \"last_worker_progress\": {\"counts\": {\"adam_transitions\": 2, \"gradient_batches\": 1738, \"initializations\": 4, \"rows\": 5220, \"scientific_forwards\": 0, \"scientific_rosters\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_updates\": 0}, \"peak_observed\": {\"rss\": 33067008, \"threads\": 4}, \"stage\": \"end:lc01.qualify.SyntheticQualification.test_route_threshold_and_verifier\"}, \"observations\": 748, \"observed_peak_rss\": 50249728, \"observed_peak_threads\": 4, \"released\": true, \"scientific_test_authorized\": false, \"scientific_train_authorized\": false, \"status\": \"PASS_SCOPED\", \"worker_terminal\": {\"blas_pools\": [{\"internal_api\": \"openblas\", \"num_threads\": 1}], \"counts\": {\"adam_transitions\": 2, \"gradient_batches\": 1738, \"initializations\": 4, \"rows\": 5220, \"scientific_forwards\": 0, \"scientific_rosters\": 0, \"scientific_seeds_instantiated\": 0, \"scientific_updates\": 0}, \"errors\": 0, \"failures\": 0, \"ok\": true, \"peak_observed\": {\"rss\": 33075200, \"threads\": 4}, \"skipped\": 0, \"tests_run\": 7}}\r\n",
+        "eof": true,
+        "job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+        "next_cursor": 13347,
+        "node_job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+        "proxy_job_id": "rjob_bc89b6df6b1f909cf2aaae21a1d08d0a",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+        "next_cursor": 0,
+        "node_job_id": "job_a207d9b4bf95318c32b4f45886e07360",
+        "proxy_job_id": "rjob_bc89b6df6b1f909cf2aaae21a1d08d0a",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_e41d10043c0e87d137ff9dcb",
+          "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+          "binding_generation": 1
+        }
+      }
+    }
+  ],
+  "parsed_supervisor_terminal": {
+    "captured_log_bytes": 11755,
+    "captured_log_complete": true,
+    "captured_log_sha256": "6ad1995e4b85a8a2c786def122362417dc670828dcd2f86a75af336cdcfbea2b",
+    "configured_limits": {
+      "active_processes": 1,
+      "hard_os_thread_count_limit": false,
+      "hard_working_set_bytes": 1073741824,
+      "log_bytes": 1048576,
+      "memory_commit_bytes": 1073741824,
+      "wall_seconds": 105,
+      "worker_blas_threads": 1
+    },
+    "counts_authoritative": true,
+    "direct_worker_terminal": true,
+    "elapsed_seconds": 40.20299999997951,
+    "exit_code": 0,
+    "full_scientific_physical_assurance": false,
+    "last_worker_progress": {
+      "counts": {
+        "adam_transitions": 2,
+        "gradient_batches": 1738,
+        "initializations": 4,
+        "rows": 5220,
+        "scientific_forwards": 0,
+        "scientific_rosters": 0,
+        "scientific_seeds_instantiated": 0,
+        "scientific_updates": 0
+      },
+      "peak_observed": {
+        "rss": 33067008,
+        "threads": 4
+      },
+      "stage": "end:lc01.qualify.SyntheticQualification.test_route_threshold_and_verifier"
+    },
+    "observations": 748,
+    "observed_peak_rss": 50249728,
+    "observed_peak_threads": 4,
+    "released": true,
+    "scientific_test_authorized": false,
+    "scientific_train_authorized": false,
+    "status": "PASS_SCOPED",
+    "worker_terminal": {
+      "blas_pools": [
+        {
+          "internal_api": "openblas",
+          "num_threads": 1
+        }
+      ],
+      "counts": {
+        "adam_transitions": 2,
+        "gradient_batches": 1738,
+        "initializations": 4,
+        "rows": 5220,
+        "scientific_forwards": 0,
+        "scientific_rosters": 0,
+        "scientific_seeds_instantiated": 0,
+        "scientific_updates": 0
+      },
+      "errors": 0,
+      "failures": 0,
+      "ok": true,
+      "peak_observed": {
+        "rss": 33075200,
+        "threads": 4
+      },
+      "skipped": 0,
+      "tests_run": 7
+    }
+  },
+  "disposition": "TECHNICAL_QUALIFICATION_PASS_SCOPED",
+  "groups_accepted": 7,
+  "qualification_launches": 1,
+  "post_job_device": {
+    "state": "ONLINE",
+    "active_node_jobs": 1,
+    "unresolved_node_jobs": 0,
+    "physical_process_safety_resolved": 1,
+    "active_trees": 0,
+    "blockers": 0
+  },
+  "limitations": [
+    "Synthetic fixtures only, not scientific competence or live acquisition validation.",
+    "OS thread cap sampled, not hard preventive enforcement; no full scientific physical assurance or role isolation demonstrated.",
+    "Captured log SHA is supervisor-reported; Native text transport can normalize line endings.",
+    "No local Git HEAD verification; exact bound source bytes verified on Machine-1. Previous invalid launches remain invalid.",
+    "No TRAIN/TEST, no scientific roster/table draw or actual seeds, no lineage or main merge."
+  ],
+  "next": "Owner adjudication of remaining live scientific execution prerequisites (isolation, resource control, sealed custody and phase admission); do not authorize scientific execution from synthetic PASS alone."
+}
