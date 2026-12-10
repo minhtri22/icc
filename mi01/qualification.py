@@ -38,8 +38,8 @@ def run(observe):
                 require(abs(num-analytic)<=1e-7+2e-4*max(abs(num),abs(analytic)),
                         f"gradient {arm}/{k}/{j}: {num} {analytic}")
                 counts["gradient_checks"]+=1;counts["fixture_forwards"]+=2
-        fr,s=model.free(arm,w,[p for p,y in rows]);counts["fixture_forwards"]+=1
-        for z in fr:verifier.decode(z)
+        fr,tokens,s=model.free(arm,w,[p for p,y in rows]);counts["fixture_forwards"]+=1
+        for z,tok in zip(fr,tokens):require(verifier.decode(z)[0]==tok,"emitted tokens")
         require(s["head_rows"]==sum(map(len,fr)) and
                 s["transitions"]==sum(len(p)+len(z)-1 for (p,y),z in zip(rows,fr)),"free accounting")
         if arm in ("A","B"):
