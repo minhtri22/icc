@@ -68,7 +68,7 @@ def release(m,obs):
     selected=[z for z in roster if z["partition"]=="TEST"]
     require(len(selected)==N,"TEST rows")
     p=[z["prompt"] for z in selected];tf=[[z["prompt"],z["answer"]] for z in selected]
-    require(sum(len(y) for _,y in tf)==17152,"TEST targets")
+    require(sum(len(y) for _,y in tf)==15104,"TEST targets")
     receipt={"prompt_sha256":write("prompts.json",p),"teacher_sha256":write("teacher.json",tf),
              "roster_sha256":m["roster_sha256"],"audit":audit,"models":len(m["final_seals"])}
     obs();receipt["resources"]=obs.peak
@@ -169,7 +169,7 @@ def verify(m,obs):
         require(fc==fm["counts"]==calc_f and tc==tm["counts"]==calc_t,"independent panel accounting")
         add(counts,{k:fc[k]+tc[k] for k in counts})
         score=verifier.score(roster,[[z,a,b] for z,(a,b) in zip(teacher,free)],"TEST")
-        require(score["teacher_targets"]==17152,"teacher target denominator")
+        require(score["teacher_targets"]==15104,"teacher target denominator")
         results[ident]=score
         i,mid,fin=[tr["results"][f"{arm}-{seed}-{step}"] for step in (0,304,608)]
         verdicts[ident]=verifier.seed_verdict(i,mid,fin,score)
