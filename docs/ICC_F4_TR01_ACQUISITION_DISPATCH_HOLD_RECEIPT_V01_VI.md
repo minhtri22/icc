@@ -1,0 +1,8 @@
+# ICC F4 TR01 — Acquisition dispatch HOLD receipt V01
+
+2026-12-10 Asia/Bangkok. Owner approved TR01 V01 + C01–C03 custody/acquisition only; TEST locked.
+Owner approval commit 131496ce5ccbe181121fd2387815400d847678bf. Design acceptance 1bacc96e0215738232f4c2b3fd89b779289242ae.
+Research branch icc-f4-tr01-acquisition-v01; implementation commit 0f25a4b1af3187bef54c0f374f8302eeeb8eed40, lc01/tr01_acquisition.py SHA-256 75cbf1c3730ea28f072c3be3c7fbaed26ca5697734d6ec95dffe30e76ed3812c.
+Manifest commit 9311686334c4517d726ce8b9ef5d73ba8711ddc2, SHA-256 7da327d17e8fec8f3886b7c9c83db2d66b7a4c9cdb74e80dfd997a6b22395c26. Exact source and manifest Native CAS/readback completed; nine inherited source hashes matched historical pins. Unaccepted research implementation not merged into main.
+The subsequent tool sequence was blocked by OpenAI safety checks; no successful native submission receipt returned. Read-only reconciliation: task RUNNING, lease epoch 43, prior checkpoint 41 (shared TRIA metadata preserved), owner present; no TR01 matching job in task_jobs; no TR01 allocation in diagnostics listing; authoritative active node jobs 0, physical_process_safe true. No observed target draw, optimizer update, TRAIN presentation or target snapshot. Do not infer successful admission from lease state; no scientific execution or verdict established. No retry, alternate pathway, delegated execution or infrastructure remediation attempted. Session release not verified; no lease bypass. Original scientific evidence and lineage unchanged. TEST locked. HOLD_PLATFORM_EXECUTION_BLOCKED; grant not treated as permission to circumvent platform safety; execution cannot proceed via blocked action.
+Scientific Knowledge First — Capability Before Efficiency.
