@@ -1,0 +1,7949 @@
+{
+  "schema": "icc-f4-tr01/actual-evaluation-receipt/1",
+  "date": "2026-12-10",
+  "operation": "ICC_F4_TR01_OWNER_EVALUATION_AND_TEST_RELEASE_APPROVAL",
+  "owner_receipt_commit": "9e48d0e4a23916699e7cfe3e3b8ea55eadcd0e4d",
+  "acquisition_settlement_commit": "22e9c3416227f0bc9c0dc1edb69594decb4af924",
+  "source_commit": "dc032a16f72f61b1b6630228e44b37d94f12574f",
+  "source_sha256": "a3d21da11faf1ee64f249f9c4cce5b9a1dd09e5643e9dbb1b52ec036e7473800",
+  "manifest_commit": "5d4276f6c38cd4eec414ecb964d115fab1fb0237",
+  "manifest_sha256": "590e8859eb95221ab6ee60fa060a80429ecf270400990a3301213c036af3caad",
+  "allocation": "diagnostics/ICC_F4_TR01_EVALUATION_V01",
+  "result": {
+    "acked_event_id": 0,
+    "exit_code": 0,
+    "job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+    "node_job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+    "proxy_job_id": "rjob_c78219ed326d21545cfa2123e9ac5308",
+    "result": {
+      "exit_code": 0,
+      "finished_at_ms": 1796867376688,
+      "job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+      "protocol_version": 1,
+      "state": "SUCCEEDED"
+    },
+    "state": "SUCCEEDED",
+    "terminal": true,
+    "terminal_event_id": 6472,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "TR01_EVAL_BEGIN A 113 T 0\r\nTR01_EVAL_COMPLETE A 113 T 0 768\r\nTR01_EVAL_BEGIN A 113 T 25\r\nTR01_EVAL_COMPLETE A 113 T 25 1536\r\nTR01_EVAL_BEGIN A 113 T 50\r\nTR01_EVAL_COMPLETE A 113 T 50 2304\r\nTR01_EVAL_BEGIN A 113 T 100\r\nTR01_EVAL_COMPLETE A 113 T 100 3072\r\nTR01_EVAL_BEGIN A 113 T 200\r\nTR01_EVAL_COMPLETE A 113 T 200 3840\r\nTR01_EVAL_BEGIN A 113 S 0\r\nTR01_EVAL_COMPLETE A 113 S 0 4608\r\nTR01_EVAL_BEGIN A 113 S 25\r\nTR01_EVAL_COMPLETE A 113 S 25 5376\r\nTR01_EVAL_BEGIN A 113 S 50\r\nTR01_EVAL_COMPLETE A 113 S 50 6144\r\nTR01_EVAL_BEGIN A 113 S 100\r\nTR01_EVAL_COMPLETE A 113 S 100 6912\r\nTR01_EVAL_BEGIN A 113 S 200\r\nTR01_EVAL_COMPLETE A 113 S 200 7680\r\nTR01_EVAL_BEGIN B 113 T 0\r\nTR01_EVAL_COMPLETE B 113 T 0 8448\r\nTR01_EVAL_BEGIN B 113 T 25\r\nTR01_EVAL_COMPLETE B 113 T 25 9216\r\nTR01_EVAL_BEGIN B 113 T 50\r\nTR01_EVAL_COMPLETE B 113 T 50 9984\r\nTR01_EVAL_BEGIN B 113 T 100\r\nTR01_EVAL_COMPLETE B 113 T 100 10752\r\nTR01_EVAL_BEGIN B 113 T 200\r\nTR01_EVAL_COMPLETE B 113 T 200 11520\r\nTR01_EVAL_BEGIN B 113 S 0\r\nTR01_EVAL_COMPLETE B 113 S 0 12288\r\nTR01_EVAL_BEGIN B 113 S 25\r\nTR01_EVAL_COMPLETE B 113 S 25 13056\r\nTR01_EVAL_BEGIN B 113 S 50\r\nTR01_EVAL_COMPLETE B 113 S 50 13824\r\nTR01_EVAL_BEGIN B 113 S 100\r\nTR01_EVAL_COMPLETE B 113 S 100 14592\r\nTR01_EVAL_BEGIN B 113 S 200\r\nTR01_EVAL_COMPLETE B 113 S 200 15360\r\nTR01_EVAL_BEGIN A 227 T 0\r\nTR01_EVAL_COMPLETE A 227 T 0 16128\r\nTR01_EVAL_BEGIN A 227 T 25\r\nTR01_EVAL_COMPLETE A 227 T 25 16896\r\nTR01_EVAL_BEGIN A 227 T 50\r\nTR01_EVAL_COMPLETE A 227 T 50 17664\r\nTR01_EVAL_BEGIN A 227 T 100\r\nTR01_EVAL_COMPLETE A 227 T 100 18432\r\nTR01_EVAL_BEGIN A 227 T 200\r\nTR01_EVAL_COMPLETE A 227 T 200 19200\r\nTR01_EVAL_BEGIN A 227 S 0\r\nTR01_EVAL_COMPLETE A 227 S 0 19968\r\nTR01_EVAL_BEGIN A 227 S 25\r\nTR01_EVAL_COMPLETE A 227 S 25 20736\r\nTR01_EVAL_BEGIN A 227 S 50\r\nTR01_EVAL_COMPLETE A 227 S 50 21504\r\nTR01_EVAL_BEGIN A 227 S 100\r\nTR01_EVAL_COMPLETE A 227 S 100 22272\r\nTR01_EVAL_BEGIN A 227 S 200\r\nTR01_EVAL_COMPLETE A 227 S 200 23040\r\nTR01_EVAL_BEGIN B 227 T 0\r\nTR01_EVAL_COMPLETE B 227 T 0 23808\r\nTR01_EVAL_BEGIN B 227 T 25\r\nTR01_EVAL_COMPLETE B 227 T 25 24576\r\nTR01_EVAL_BEGIN B 227 T 50\r\nTR01_EVAL_COMPLETE B 227 T 50 25344\r\nTR01_EVAL_BEGIN B 227 T 100\r\nTR01_EVAL_COMPLETE B 227 T 100 26112\r\nTR01_EVAL_BEGIN B 227 T 200\r\nTR01_EVAL_COMPLETE B 227 T 200 26880\r\nTR01_EVAL_BEGIN B 227 S 0\r\nTR01_EVAL_COMPLETE B 227 S 0 27648\r\nTR01_EVAL_BEGIN B 227 S 25\r\nTR01_EVAL_COMPLETE B 227 S 25 28416\r\nTR01_EVAL_BEGIN B 227 S 50\r\nTR01_EVAL_COMPLETE B 227 S 50 29184\r\nTR01_EVAL_BEGIN B 227 S 100\r\nTR01_EVAL_COMPLETE B 227 S 100 29952\r\nTR01_EVAL_BEGIN B 227 S 200\r\nTR01_EVAL_COMPLETE B 227 S 200 30720\r\nTR01_EVAL_BEGIN A 349 T 0\r\nTR01_EVAL_COMPLETE A 349 T 0 31488\r\nTR01_EVAL_BEGIN A 349 T 25\r\nTR01_EVAL_COMPLETE A 349 T 25 32256\r\nTR01_EVAL_BEGIN A 349 T 50\r\nTR01_EVAL_COMPLETE A 349 T 50 33024\r\nTR01_EVAL_BEGIN A 349 T 100\r\nTR01_EVAL_COMPLETE A 349 T 100 33792\r\nTR01_EVAL_BEGIN A 349 T 200\r\nTR01_EVAL_COMPLETE A 349 T 200 34560\r\nTR01_EVAL_BEGIN A 349 S 0\r\nTR01_EVAL_COMPLETE A 349 S 0 35328\r\nTR01_EVAL_BEGIN A 349 S 25\r\nTR01_EVAL_COMPLETE A 349 S 25 36096\r\nTR01_EVAL_BEGIN A 349 S 50\r\nTR01_EVAL_COMPLETE A 349 S 50 36864\r\nTR01_EVAL_BEGIN A 349 S 100\r\nTR01_EVAL_COMPLETE A 349 S 100 37632\r\nTR01_EVAL_BEGIN A 349 S 200\r\nTR01_EVAL_COMPLETE A 349 S 200 38400\r\nTR01_EVAL_BEGIN B 349 T 0\r\nTR01_EVAL_COMPLETE B 349 T 0 39168\r\nTR01_EVAL_BEGIN B 349 T 25\r\nTR01_EVAL_COMPLETE B 349 T 25 39936\r\nTR01_EVAL_BEGIN B 349 T 50\r\nTR01_EVAL_COMPLETE B 349 T 50 40704\r\nTR01_EVAL_BEGIN B 349 T 100\r\nTR01_EVAL_COMPLETE B 349 T 100 41472\r\nTR01_EVAL_BEGIN B 349 T 200\r\nTR01_EVAL_COMPLETE B 349 T 200 42240\r\nTR01_EVAL_BEGIN B 349 S 0\r\nTR01_EVAL_COMPLETE B 349 S 0 43008\r\nTR01_EVAL_BEGIN B 349 S 25\r\nTR01_EVAL_COMPLETE B 349 S 25 43776\r\nTR01_EVAL_BEGIN B 349 S 50\r\nTR01_EVAL_COMPLETE B 349 S 50 44544\r\nTR01_EVAL_BEGIN B 349 S 100\r\nTR01_EVAL_COMPLETE B 349 S 100 45312\r\nTR01_EVAL_BEGIN B 349 S 200\r\nTR01_EVAL_COMPLETE B 349 S 200 46080\r\nTR01_VERIFIED A 113 T 0 48 96 64\r\nTR01_VERIFIED A 113 T 25 162 326 64\r\nTR01_VERIFIED A 113 T 50 216 437 64\r\nTR01_VERIFIED A 113 T 100 256 512 64\r\nTR01_VERIFIED A 113 T 200 256 512 64\r\nTR01_VERIFIED A 113 S 0 155 319 42\r\nTR01_VERIFIED A 113 S 25 200 400 46\r\nTR01_VERIFIED A 113 S 50 224 399 48\r\nTR01_VERIFIED A 113 S 100 255 373 48\r\nTR01_VERIFIED A 113 S 200 256 328 48\r\nTR01_VERIFIED B 113 T 0 48 96 64\r\nTR01_VERIFIED B 113 T 25 132 261 64\r\nTR01_VERIFIED B 113 T 50 208 416 64\r\nTR01_VERIFIED B 113 T 100 236 472 64\r\nTR01_VERIFIED B 113 T 200 256 512 64\r\nTR01_VERIFIED B 113 S 0 155 319 42\r\nTR01_VERIFIED B 113 S 25 200 400 46\r\nTR01_VERIFIED B 113 S 50 224 398 46\r\nTR01_VERIFIED B 113 S 100 256 368 32\r\nTR01_VERIFIED B 113 S 200 256 320 32\r\nTR01_VERIFIED A 227 T 0 48 96 64\r\nTR01_VERIFIED A 227 T 25 109 200 64\r\nTR01_VERIFIED A 227 T 50 207 416 64\r\nTR01_VERIFIED A 227 T 100 240 480 64\r\nTR01_VERIFIED A 227 T 200 256 512 64\r\nTR01_VERIFIED A 227 S 0 164 327 44\r\nTR01_VERIFIED A 227 S 25 200 400 42\r\nTR01_VERIFIED A 227 S 50 224 379 40\r\nTR01_VERIFIED A 227 S 100 256 320 32\r\nTR01_VERIFIED A 227 S 200 256 320 32\r\nTR01_VERIFIED B 227 T 0 48 96 64\r\nTR01_VERIFIED B 227 T 25 115 231 64\r\nTR01_VERIFIED B 227 T 50 191 385 64\r\nTR01_VERIFIED B 227 T 100 220 440 64\r\nTR01_VERIFIED B 227 T 200 256 512 64\r\nTR01_VERIFIED B 227 S 0 164 327 44\r\nTR01_VERIFIED B 227 S 25 196 392 42\r\nTR01_VERIFIED B 227 S 50 224 381 40\r\nTR01_VERIFIED B 227 S 100 256 320 32\r\nTR01_VERIFIED B 227 S 200 256 320 32\r\nTR01_VERIFIED A 349 T 0 48 96 64\r\nTR01_VERIFIED A 349 T 25 117 225 64\r\nTR01_VERIFIED A 349 T 50 193 376 64\r\nTR01_VERIFIED A 349 T 100 224 448 64\r\nTR01_VERIFIED A 349 T 200 256 512 64\r\nTR01_VERIFIED A 349 S 0 96 192 42\r\nTR01_VERIFIED A 349 S 25 196 392 54\r\nTR01_VERIFIED A 349 S 50 223 408 54\r\nTR01_VERIFIED A 349 S 100 234 374 48\r\nTR01_VERIFIED A 349 S 200 256 342 48\r\nTR01_VERIFIED B 349 T 0 48 96 64\r\nTR01_VERIFIED B 349 T 25 114 223 64\r\nTR01_VERIFIED B 349 T 50 220 440 64\r\nTR01_VERIFIED B 349 T 100 224 448 64\r\nTR01_VERIFIED B 349 T 200 256 507 64\r\nTR01_VERIFIED B 349 S 0 96 192 42\r\nTR01_VERIFIED B 349 S 25 196 392 56\r\nTR01_VERIFIED B 349 S 50 220 404 56\r\nTR01_VERIFIED B 349 S 100 256 480 64\r\nTR01_VERIFIED B 349 S 200 256 512 64\r\nTR01_EVALUATION_TERMINAL {\"combined_artifact_bytes_before_terminal\": 4977341, \"elapsed_ns\": 6079000000, \"outcome_sha256\": \"59ecfb5bc8bb7b5ebca6496fd78094c05b48287f045353252d8d78a0d263663e\", \"reason\": null, \"resources\": {\"evaluation\": {\"peak_rss\": 50991104, \"peak_threads\": 4, \"samples\": 157}, \"verification\": {\"peak_rss\": 24133632, \"peak_threads\": 4, \"samples\": 20}}, \"status\": \"COMPLETE\"}\r\n",
+    "eof": true,
+    "job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+    "next_cursor": 6519,
+    "node_job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+    "proxy_job_id": "rjob_c78219ed326d21545cfa2123e9ac5308",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+    "next_cursor": 0,
+    "node_job_id": "job_07010da4ee1e458d23cef2d3ca6d7645",
+    "proxy_job_id": "rjob_c78219ed326d21545cfa2123e9ac5308",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "terminal_sha256": "50427f3c65813c0c4b2ea63695bf6f108116e9f87540abcfc484b7c97c5636bb",
+  "terminal": {
+    "combined_artifact_bytes_before_terminal": 4977341,
+    "elapsed_ns": 6079000000,
+    "outcome_sha256": "59ecfb5bc8bb7b5ebca6496fd78094c05b48287f045353252d8d78a0d263663e",
+    "reason": null,
+    "resources": {
+      "evaluation": {
+        "peak_rss": 50991104,
+        "peak_threads": 4,
+        "samples": 157
+      },
+      "verification": {
+        "peak_rss": 24133632,
+        "peak_threads": 4,
+        "samples": 20
+      }
+    },
+    "status": "COMPLETE"
+  },
+  "outcome_sha256": "59ecfb5bc8bb7b5ebca6496fd78094c05b48287f045353252d8d78a0d263663e",
+  "outcome": {
+    "D0_parity": 4608,
+    "aggregate": {
+      "A": "NO_CONSISTENT_MATERIAL_ADVANTAGE",
+      "B": "NO_CONSISTENT_MATERIAL_ADVANTAGE"
+    },
+    "contrast_joins": 69120,
+    "draws": 0,
+    "gains": [
+      {
+        "G_int": 287,
+        "G_norm": 0.14013671875,
+        "arm": "A",
+        "competence": {
+          "S": {
+            "acquired": false,
+            "final_full": false,
+            "first_exact": null,
+            "initial_full": false
+          },
+          "T": {
+            "acquired": true,
+            "final_full": true,
+            "first_exact": 100,
+            "initial_full": false
+          }
+        },
+        "diffs": [
+          -74,
+          38,
+          139,
+          184
+        ],
+        "seed": 113
+      },
+      {
+        "G_int": 189,
+        "G_norm": 0.09228515625,
+        "arm": "A",
+        "competence": {
+          "S": {
+            "acquired": false,
+            "final_full": false,
+            "first_exact": null,
+            "initial_full": false
+          },
+          "T": {
+            "acquired": true,
+            "final_full": true,
+            "first_exact": 200,
+            "initial_full": false
+          }
+        },
+        "diffs": [
+          -200,
+          37,
+          160,
+          192
+        ],
+        "seed": 227
+      },
+      {
+        "G_int": 45,
+        "G_norm": 0.02197265625,
+        "arm": "A",
+        "competence": {
+          "S": {
+            "acquired": false,
+            "final_full": false,
+            "first_exact": null,
+            "initial_full": false
+          },
+          "T": {
+            "acquired": true,
+            "final_full": true,
+            "first_exact": 200,
+            "initial_full": false
+          }
+        },
+        "diffs": [
+          -167,
+          -32,
+          74,
+          170
+        ],
+        "seed": 349
+      },
+      {
+        "G_int": 175,
+        "G_norm": 0.08544921875,
+        "arm": "B",
+        "competence": {
+          "S": {
+            "acquired": false,
+            "final_full": false,
+            "first_exact": null,
+            "initial_full": false
+          },
+          "T": {
+            "acquired": true,
+            "final_full": true,
+            "first_exact": 200,
+            "initial_full": false
+          }
+        },
+        "diffs": [
+          -139,
+          18,
+          104,
+          192
+        ],
+        "seed": 113
+      },
+      {
+        "G_int": 155,
+        "G_norm": 0.07568359375,
+        "arm": "B",
+        "competence": {
+          "S": {
+            "acquired": false,
+            "final_full": false,
+            "first_exact": null,
+            "initial_full": false
+          },
+          "T": {
+            "acquired": true,
+            "final_full": true,
+            "first_exact": 200,
+            "initial_full": false
+          }
+        },
+        "diffs": [
+          -161,
+          4,
+          120,
+          192
+        ],
+        "seed": 227
+      },
+      {
+        "G_int": -170,
+        "G_norm": -0.0830078125,
+        "arm": "B",
+        "competence": {
+          "S": {
+            "acquired": true,
+            "final_full": true,
+            "first_exact": 200,
+            "initial_full": false
+          },
+          "T": {
+            "acquired": false,
+            "final_full": false,
+            "first_exact": null,
+            "initial_full": false
+          }
+        },
+        "diffs": [
+          -169,
+          36,
+          -32,
+          -5
+        ],
+        "seed": 349
+      }
+    ],
+    "panels": [
+      {
+        "TEST": 96,
+        "TRAIN": 48,
+        "contrast_correct": 216,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            96,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            48,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            48,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            24,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "T",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -13.974468406484046,
+          "TRAIN": -13.991564815465969
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.8571206106918549,
+          0.8496813509581835,
+          0.8571758634318232,
+          0.8495909488212595
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            0,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            0,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            0,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            0,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 326,
+        "TRAIN": 162,
+        "contrast_correct": 595,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            292,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            104,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            147,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            52,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "T",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -7.446322828646542,
+          "TRAIN": -7.923324988072993
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7916878758529292,
+          0.7816233674619841,
+          0.7912241283910363,
+          0.7816428369109621
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            32,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            88,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            68,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            42,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            16,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            45,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            33,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            20,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 437,
+        "TRAIN": 216,
+        "contrast_correct": 914,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            426,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            186,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            210,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            92,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "T",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.6870435209968977,
+          "TRAIN": -3.0248735832648856
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.756332924237254,
+          0.7460005504508475,
+          0.7528570665401346,
+          0.7434052098864881
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            94,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            95,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            56,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            46,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            45,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            29,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "A",
+          113,
+          "T",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": 0.2771360024066362,
+          "TRAIN": 0.4932364524857663
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7599702458326307,
+          0.7536885968793625,
+          0.754989671386485,
+          0.7473320515353002
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "A",
+          113,
+          "T",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": 1.6742049543056485,
+          "TRAIN": 1.8583336601223959
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7951034322688593,
+          0.7964445823015609,
+          0.791636537785212,
+          0.7885396928727109
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 319,
+        "TRAIN": 155,
+        "contrast_correct": 565,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            263,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            119,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            126,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            57,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "S",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -0.3754371096440806,
+          "TRAIN": -0.3754371096440806
+        },
+        "route_correct": 42,
+        "route_diagonal": [
+          0.26389561598373235,
+          0.2308610903110288,
+          0.2619310917936778,
+          0.23165422287799053
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            67,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            28,
+            32
+          ],
+          "TEST:q1:changed": [
+            32,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            88,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            56,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            28,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            15,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            44,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            24,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            28,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 400,
+        "TRAIN": 200,
+        "contrast_correct": 828,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            384,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            168,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            192,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            84,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "S",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -1.2813974893301165,
+          "TRAIN": -1.1112451566694537
+        },
+        "route_correct": 46,
+        "route_diagonal": [
+          0.3335257223206501,
+          0.2919556196897604,
+          0.3284191185989331,
+          0.2899734955870171
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            36,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            20,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 399,
+        "TRAIN": 224,
+        "contrast_correct": 837,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            358,
+            512
+          ],
+          "TEST:swap:changed": [
+            1,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            158,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            224,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "S",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.4670294231028067,
+          "TRAIN": -0.8080037341827218
+        },
+        "route_correct": 48,
+        "route_diagonal": [
+          0.4084524698513852,
+          0.3588271380345751,
+          0.39909063100194536,
+          0.3525121753815862
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            97,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            52,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            50,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 373,
+        "TRAIN": 255,
+        "contrast_correct": 810,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            273,
+            512
+          ],
+          "TEST:swap:changed": [
+            13,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            143,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            254,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            31,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "S",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -8.292876384327206,
+          "TRAIN": -0.1574208105709698
+        },
+        "route_correct": 48,
+        "route_diagonal": [
+          0.5064873371129938,
+          0.33307528106420814,
+          0.5110773882630181,
+          0.32227855045914056
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            79,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            88,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            58,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            44,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            63,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 328,
+        "TRAIN": 256,
+        "contrast_correct": 733,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            218,
+            512
+          ],
+          "TEST:swap:changed": [
+            10,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            121,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          113,
+          "S",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": -17.232812544071358,
+          "TRAIN": 2.7843865169436928
+        },
+        "route_correct": 48,
+        "route_diagonal": [
+          0.5333502588487649,
+          0.1568926356500292,
+          0.5837536246077489,
+          0.18809605123060533
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            65,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            63,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            72,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            56,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 96,
+        "TRAIN": 48,
+        "contrast_correct": 216,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            96,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            48,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            48,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            24,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "T",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -13.55534946740575,
+          "TRAIN": -13.55534946740575
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.8619091662655426,
+          0.8533074016096495,
+          0.8601941376672,
+          0.8523924354248383
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            0,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            0,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            0,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            0,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 261,
+        "TRAIN": 132,
+        "contrast_correct": 439,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            189,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            102,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            96,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            52,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "T",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -11.23582149223703,
+          "TRAIN": -11.25718547754855
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7923783773909375,
+          0.7810432477416084,
+          0.7901199605052929,
+          0.7798678798042126
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            16,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            77,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            56,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            16,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            8,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            40,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            28,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            8,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 416,
+        "TRAIN": 208,
+        "contrast_correct": 864,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            400,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            176,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            200,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            88,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "T",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -7.2850906455364495,
+          "TRAIN": -7.288964429218578
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7406025630956137,
+          0.7291385870341853,
+          0.7381243139326746,
+          0.7279027324254654
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            88,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            36,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            44,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 472,
+        "TRAIN": 236,
+        "contrast_correct": 1020,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            464,
+            512
+          ],
+          "TEST:swap:changed": [
+            24,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            232,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            12,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "T",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -0.768624393180835,
+          "TRAIN": -0.7538646516802128
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7005646285338654,
+          0.6952576537012861,
+          0.6982087016346559,
+          0.6934747203860558
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            120,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            60,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "B",
+          113,
+          "T",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": 2.051581012419061,
+          "TRAIN": 2.16503981510849
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7395986960484342,
+          0.7371983743355367,
+          0.7369984954457067,
+          0.7357929513778554
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 319,
+        "TRAIN": 155,
+        "contrast_correct": 565,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            263,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            119,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            126,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            57,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "S",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -0.3754371096440806,
+          "TRAIN": -0.3754371096440806
+        },
+        "route_correct": 42,
+        "route_diagonal": [
+          0.26389561598373235,
+          0.2308610903110288,
+          0.2619310917936778,
+          0.23165422287799053
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            67,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            28,
+            32
+          ],
+          "TEST:q1:changed": [
+            32,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            88,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            56,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            28,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            15,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            44,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            24,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            28,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 400,
+        "TRAIN": 200,
+        "contrast_correct": 828,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            384,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            168,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            192,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            84,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "S",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -1.5110496253766175,
+          "TRAIN": -1.2450447354442802
+        },
+        "route_correct": 46,
+        "route_diagonal": [
+          0.3336631803104736,
+          0.2933785609132199,
+          0.3290244373059191,
+          0.29128004274748887
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            36,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            20,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 398,
+        "TRAIN": 224,
+        "contrast_correct": 836,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            359,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            157,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            224,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "S",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.674153368014898,
+          "TRAIN": -0.8600263099300735
+        },
+        "route_correct": 46,
+        "route_diagonal": [
+          0.4011104590039086,
+          0.3624357422629463,
+          0.3921448466409514,
+          0.3562060844916813
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            53,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            49,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 368,
+        "TRAIN": 256,
+        "contrast_correct": 840,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            288,
+            512
+          ],
+          "TEST:swap:changed": [
+            16,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            152,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "S",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -8.458356043507667,
+          "TRAIN": 0.29342413796094513
+        },
+        "route_correct": 32,
+        "route_diagonal": [
+          0.28902767108804717,
+          0.30018679530665854,
+          0.2774081518378687,
+          0.2868312576605607
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            56,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 320,
+        "TRAIN": 256,
+        "contrast_correct": 704,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            16,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            112,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          113,
+          "S",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": -13.28018632581631,
+          "TRAIN": 4.981812145329419
+        },
+        "route_correct": 32,
+        "route_diagonal": [
+          0.14318484250527697,
+          0.15052535047385088,
+          0.14140563452731392,
+          0.14840746736797206
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            56,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            24,
+            32
+          ],
+          "TEST:q1:changed": [
+            80,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            80,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 96,
+        "TRAIN": 48,
+        "contrast_correct": 216,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            96,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            48,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            48,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            24,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "T",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -18.826516909224033,
+          "TRAIN": -18.826319727434182
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.897126965309968,
+          0.8937248407658347,
+          0.8961823189833339,
+          0.8955374192877491
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            0,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            0,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            0,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            0,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 200,
+        "TRAIN": 109,
+        "contrast_correct": 355,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            160,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            68,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            89,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            38,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "T",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -7.3909808624353515,
+          "TRAIN": -7.594297594141045
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.874722534905441,
+          0.869444863501233,
+          0.8719856445240042,
+          0.8713427140954041
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            8,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            48,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            48,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            10,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            24,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            27,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 416,
+        "TRAIN": 207,
+        "contrast_correct": 885,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            416,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            176,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            206,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            87,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "T",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.740014610321837,
+          "TRAIN": -2.7824821302770415
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.8513533833768681,
+          0.8456923057501674,
+          0.8455696733190838,
+          0.8449195411942914
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            64,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            32,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            31,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 480,
+        "TRAIN": 240,
+        "contrast_correct": 1056,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            480,
+            512
+          ],
+          "TEST:swap:changed": [
+            32,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            240,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            16,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "T",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -1.0816180920542497,
+          "TRAIN": -1.1239782176677395
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.845168008409843,
+          0.8403666535556833,
+          0.8413647927083465,
+          0.8406470109005981
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "A",
+          227,
+          "T",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": 1.0171206696847532,
+          "TRAIN": 1.0543636880703744
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.888293464771061,
+          0.8854440561836161,
+          0.885608371408946,
+          0.8847169472707631
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 327,
+        "TRAIN": 164,
+        "contrast_correct": 655,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            306,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            130,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            154,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            65,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "S",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -0.6540084153590273,
+          "TRAIN": -0.6520909627248306
+        },
+        "route_correct": 44,
+        "route_diagonal": [
+          0.2600805768189904,
+          0.2429776506774869,
+          0.2541914887955362,
+          0.2523783256601061
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            64,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            32,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            51,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            52,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            32,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            26,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            26,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 400,
+        "TRAIN": 200,
+        "contrast_correct": 828,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            384,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            168,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            192,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            84,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "S",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -1.3628102494957364,
+          "TRAIN": -1.2247982732416922
+        },
+        "route_correct": 42,
+        "route_diagonal": [
+          0.29892033514216676,
+          0.2806587603563953,
+          0.29197916761938764,
+          0.29529224405345217
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            36,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            20,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 379,
+        "TRAIN": 224,
+        "contrast_correct": 801,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            329,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            152,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            224,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "S",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.544481476186302,
+          "TRAIN": -0.934415285343031
+        },
+        "route_correct": 40,
+        "route_diagonal": [
+          0.3572368181068888,
+          0.336594235758358,
+          0.3504808274519595,
+          0.36110268424610403
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            65,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            91,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            49,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            46,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 320,
+        "TRAIN": 256,
+        "contrast_correct": 704,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            16,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            112,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "S",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -10.314326484341073,
+          "TRAIN": 1.8346371374403694
+        },
+        "route_correct": 32,
+        "route_diagonal": [
+          0.18091208003693757,
+          0.1638323949294577,
+          0.17143957152526504,
+          0.19884635903937534
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            56,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            24,
+            32
+          ],
+          "TEST:q1:changed": [
+            80,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            80,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 320,
+        "TRAIN": 256,
+        "contrast_correct": 704,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            16,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            112,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          227,
+          "S",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": -11.666384006789677,
+          "TRAIN": 4.937472205081937
+        },
+        "route_correct": 32,
+        "route_diagonal": [
+          0.12281620898034916,
+          0.11884323566583464,
+          0.12096841701494108,
+          0.1325729486881621
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            56,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            24,
+            32
+          ],
+          "TEST:q1:changed": [
+            80,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            80,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 96,
+        "TRAIN": 48,
+        "contrast_correct": 216,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            96,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            48,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            48,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            24,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "T",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -13.996368185052848,
+          "TRAIN": -13.954869463109173
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.8667715427614374,
+          0.8618283699114677,
+          0.8642388956694677,
+          0.8630294514519194
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            0,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            0,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            0,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            0,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 231,
+        "TRAIN": 115,
+        "contrast_correct": 391,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            184,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            77,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            91,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            39,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "T",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -12.810200277901167,
+          "TRAIN": -12.824508584121439
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7993298743919885,
+          0.7927253507922407,
+          0.7959385970953113,
+          0.794394661748793
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            24,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            59,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            52,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            12,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            31,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            24,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 385,
+        "TRAIN": 191,
+        "contrast_correct": 758,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            355,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            153,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            175,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            75,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "T",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -8.809486146315674,
+          "TRAIN": -8.823999224427984
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7334198999286625,
+          0.7268146484408355,
+          0.7302441460739133,
+          0.7286450904596201
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            55,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            88,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            88,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            58,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            27,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            44,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            44,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            28,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 440,
+        "TRAIN": 220,
+        "contrast_correct": 924,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            432,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            184,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            216,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            92,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "T",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -3.1003800022258146,
+          "TRAIN": -2.9284228921735873
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.6623990343147053,
+          0.6579493525239833,
+          0.6607284229533956,
+          0.6599582685586288
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            88,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            44,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "B",
+          227,
+          "T",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": 0.09566507034874261,
+          "TRAIN": 0.6412788038583526
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.6901286559207306,
+          0.6899849266650049,
+          0.6889297752384677,
+          0.6900268236258744
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 327,
+        "TRAIN": 164,
+        "contrast_correct": 655,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            306,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            130,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            154,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            65,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "S",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -0.6540084153590273,
+          "TRAIN": -0.6520909627248306
+        },
+        "route_correct": 44,
+        "route_diagonal": [
+          0.2600805768189904,
+          0.2429776506774869,
+          0.2541914887955362,
+          0.2523783256601061
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            64,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            32,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            51,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            52,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            32,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            26,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            26,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 392,
+        "TRAIN": 196,
+        "contrast_correct": 822,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            384,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            164,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            192,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            82,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "S",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -1.4384977094519393,
+          "TRAIN": -1.287751882887631
+        },
+        "route_correct": 42,
+        "route_diagonal": [
+          0.29303930506006853,
+          0.2755982745895119,
+          0.2893307686837127,
+          0.29177708263683844
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            36,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            16,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 381,
+        "TRAIN": 224,
+        "contrast_correct": 809,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            337,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            152,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            224,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "S",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.576090657732169,
+          "TRAIN": -0.9605316080568116
+        },
+        "route_correct": 40,
+        "route_diagonal": [
+          0.3407066702842511,
+          0.33404652453566985,
+          0.35033929600673736,
+          0.35088240863936504
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            67,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            42,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 320,
+        "TRAIN": 256,
+        "contrast_correct": 704,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            16,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            112,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "S",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -10.705370570360918,
+          "TRAIN": 2.5739669236067755
+        },
+        "route_correct": 32,
+        "route_diagonal": [
+          0.15894216229285132,
+          0.16740028735800314,
+          0.17190485020367757,
+          0.1677126857630862
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            56,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            24,
+            32
+          ],
+          "TEST:q1:changed": [
+            80,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            80,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 320,
+        "TRAIN": 256,
+        "contrast_correct": 704,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            16,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            112,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          227,
+          "S",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": -13.26400464338602,
+          "TRAIN": 5.019216865047296
+        },
+        "route_correct": 32,
+        "route_diagonal": [
+          0.1266891971597173,
+          0.13393913158009138,
+          0.13579168356841567,
+          0.13174180760802195
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            56,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            24,
+            32
+          ],
+          "TEST:q1:changed": [
+            80,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            80,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            48,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 96,
+        "TRAIN": 48,
+        "contrast_correct": 216,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            96,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            48,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            48,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            24,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "T",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -14.621877857401559,
+          "TRAIN": -14.616338373520854
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.8593096512266468,
+          0.8545347206725041,
+          0.8574709538210331,
+          0.8547356683674041
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            0,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            0,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            0,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            0,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 225,
+        "TRAIN": 117,
+        "contrast_correct": 440,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            193,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            96,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            103,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            48,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "T",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -7.981522132691411,
+          "TRAIN": -7.972687909205743
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7932880133684694,
+          0.7874643389956678,
+          0.7925407806972776,
+          0.7894474119095213
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            24,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            32,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            73,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            14,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            39,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 376,
+        "TRAIN": 193,
+        "contrast_correct": 808,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            368,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            172,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            184,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            84,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "T",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -5.429891476746448,
+          "TRAIN": -5.151420314360172
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7437442080225761,
+          0.7381410275633664,
+          0.7387353262744489,
+          0.7367156738549764
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            64,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            64,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            56,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            36,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            35,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            46,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            30,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            30,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 448,
+        "TRAIN": 224,
+        "contrast_correct": 960,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            448,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            224,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "T",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -1.708831517068338,
+          "TRAIN": -1.7149689603592657
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.6948259385652602,
+          0.690875492122559,
+          0.6869019692872296,
+          0.6876896703310391
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "A",
+          349,
+          "T",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": 0.07102226907797993,
+          "TRAIN": 0.4907583408337165
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7461719252576307,
+          0.7426773254421404,
+          0.7239465805715681,
+          0.7225897906237153
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 192,
+        "TRAIN": 96,
+        "contrast_correct": 384,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            64,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            96,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            32,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "S",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -0.6269074028576153,
+          "TRAIN": -0.6269074028576153
+        },
+        "route_correct": 42,
+        "route_diagonal": [
+          0.2652727742865108,
+          0.24240070575104508,
+          0.25106550207004924,
+          0.2483187793090158
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            32,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            0,
+            32
+          ],
+          "TEST:q1:changed": [
+            32,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            16,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            0,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            16,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 392,
+        "TRAIN": 196,
+        "contrast_correct": 822,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            384,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            164,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            192,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            82,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "S",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -1.3204984938005397,
+          "TRAIN": -1.2767204902313947
+        },
+        "route_correct": 54,
+        "route_diagonal": [
+          0.33360518494847585,
+          0.3090681380919891,
+          0.31655550722198705,
+          0.31738831996743977
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            64,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            32,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            20,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 408,
+        "TRAIN": 223,
+        "contrast_correct": 862,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            383,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            162,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            222,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            95,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "S",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.1081329657646903,
+          "TRAIN": -0.8622712768783639
+        },
+        "route_correct": 54,
+        "route_diagonal": [
+          0.4075011313236785,
+          0.3811746044176372,
+          0.3852063374981927,
+          0.39325711698633253
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            77,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            56,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            51,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            47,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 374,
+        "TRAIN": 234,
+        "contrast_correct": 758,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            270,
+            512
+          ],
+          "TEST:swap:changed": [
+            12,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            147,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            218,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            15,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "S",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -6.150744061476589,
+          "TRAIN": -0.4947537699686275
+        },
+        "route_correct": 48,
+        "route_diagonal": [
+          0.4870587336501881,
+          0.4112819972304057,
+          0.3894965034235442,
+          0.4492644952371813
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            76,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            92,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            54,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            48,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            53,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            53,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 342,
+        "TRAIN": 256,
+        "contrast_correct": 750,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            227,
+            512
+          ],
+          "TEST:swap:changed": [
+            8,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            131,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "A",
+          349,
+          "S",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": -16.545758683599196,
+          "TRAIN": 2.2587403079036346
+        },
+        "route_correct": 48,
+        "route_diagonal": [
+          0.6401258692654545,
+          0.24958136498224168,
+          0.21278234209128186,
+          0.5914819927013205
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            69,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            70,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            73,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            56,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            42,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 96,
+        "TRAIN": 48,
+        "contrast_correct": 216,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            96,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            48,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            48,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            24,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "T",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -13.782391510885898,
+          "TRAIN": -13.782391510885898
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.8610018889550834,
+          0.8542231410606098,
+          0.8579996978924176,
+          0.8543870595906058
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            0,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            0,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            0,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            0,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            0,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 223,
+        "TRAIN": 114,
+        "contrast_correct": 431,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            199,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            88,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            100,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            44,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "T",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -9.77888577084714,
+          "TRAIN": -9.693264648647869
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7925312065668945,
+          0.7837481448356419,
+          0.7885495472921591,
+          0.783960490430243
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            23,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            40,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            64,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            12,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            22,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            32,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 440,
+        "TRAIN": 220,
+        "contrast_correct": 936,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            432,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            216,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "T",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -6.820400687383136,
+          "TRAIN": -6.7069663091933265
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7371141290385714,
+          0.7279269883334114,
+          0.7326503977782303,
+          0.7283884015180716
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            88,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            44,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 448,
+        "TRAIN": 224,
+        "contrast_correct": 960,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            448,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            224,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "T",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -2.124810062381946,
+          "TRAIN": -1.9204085495772152
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.6838054177761077,
+          0.6782940360194041,
+          0.6803134432439113,
+          0.6774683406183291
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 507,
+        "TRAIN": 256,
+        "contrast_correct": 1137,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            502,
+            512
+          ],
+          "TEST:swap:changed": [
+            59,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "T",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": -0.04874668369022095,
+          "TRAIN": 0.5200583512670383
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7103281244532433,
+          0.7104631438657268,
+          0.7108957698426271,
+          0.7068519032863579
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            123,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 192,
+        "TRAIN": 96,
+        "contrast_correct": 384,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            192,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            64,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            96,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            32,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "S",
+          0
+        ],
+        "min_signed_margin": {
+          "TEST": -0.6269074028576153,
+          "TRAIN": -0.6269074028576153
+        },
+        "route_correct": 42,
+        "route_diagonal": [
+          0.2652727742865108,
+          0.24240070575104508,
+          0.25106550207004924,
+          0.2483187793090158
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            32,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            0,
+            32
+          ],
+          "TEST:q1:changed": [
+            32,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            0,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            32,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            16,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            0,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            16,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            0,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            16,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 392,
+        "TRAIN": 196,
+        "contrast_correct": 822,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            384,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            164,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            192,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            82,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "S",
+          25
+        ],
+        "min_signed_margin": {
+          "TEST": -1.4872805753321658,
+          "TRAIN": -1.4031810809998033
+        },
+        "route_correct": 56,
+        "route_diagonal": [
+          0.33682199402694846,
+          0.3110718038653384,
+          0.32224922024329355,
+          0.3170780646753709
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            64,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            40,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            32,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            20,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 404,
+        "TRAIN": 220,
+        "contrast_correct": 854,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            376,
+            512
+          ],
+          "TEST:swap:changed": [
+            0,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            168,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            216,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            0,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            94,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "S",
+          50
+        ],
+        "min_signed_margin": {
+          "TEST": -2.2383861414408694,
+          "TRAIN": -1.1326758977301314
+        },
+        "route_correct": 56,
+        "route_diagonal": [
+          0.41170544320501296,
+          0.38742906536653837,
+          0.39680818467967455,
+          0.3928493396326176
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            72,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            96,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            96,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            52,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            56,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            44,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            48,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 480,
+        "TRAIN": 256,
+        "contrast_correct": 1064,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            448,
+            512
+          ],
+          "TEST:swap:changed": [
+            48,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            184,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": false,
+        "identity": [
+          "B",
+          349,
+          "S",
+          100
+        ],
+        "min_signed_margin": {
+          "TEST": -1.3426166437494058,
+          "TRAIN": 0.19232575443970137
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.6380734155176099,
+          0.631277736432797,
+          0.6337851099777724,
+          0.6308025821756271
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            88,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            112,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            56,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      },
+      {
+        "TEST": 512,
+        "TRAIN": 256,
+        "contrast_correct": 1152,
+        "contrast_strata": {
+          "TEST:irrelevant:unchanged": [
+            512,
+            512
+          ],
+          "TEST:swap:changed": [
+            64,
+            64
+          ],
+          "TEST:swap:unchanged": [
+            192,
+            192
+          ],
+          "TRAIN:irrelevant:unchanged": [
+            256,
+            256
+          ],
+          "TRAIN:swap:changed": [
+            32,
+            32
+          ],
+          "TRAIN:swap:unchanged": [
+            96,
+            96
+          ]
+        },
+        "contrast_total": 1152,
+        "full": true,
+        "identity": [
+          "B",
+          349,
+          "S",
+          200
+        ],
+        "min_signed_margin": {
+          "TEST": 1.9317711191829199,
+          "TRAIN": 4.677583099074117
+        },
+        "route_correct": 64,
+        "route_diagonal": [
+          0.7930679703316379,
+          0.7884066785553877,
+          0.7911659220894769,
+          0.7899742647395595
+        ],
+        "route_total": 64,
+        "source_label_strata": {
+          "TEST:q0:changed": [
+            96,
+            96
+          ],
+          "TEST:q0:unchanged": [
+            32,
+            32
+          ],
+          "TEST:q1:changed": [
+            128,
+            128
+          ],
+          "TEST:q1:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q2:changed": [
+            128,
+            128
+          ],
+          "TEST:q2:unchanged": [
+            0,
+            0
+          ],
+          "TEST:q3:changed": [
+            64,
+            64
+          ],
+          "TEST:q3:unchanged": [
+            64,
+            64
+          ],
+          "TRAIN:q0:changed": [
+            48,
+            48
+          ],
+          "TRAIN:q0:unchanged": [
+            16,
+            16
+          ],
+          "TRAIN:q1:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q1:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q2:changed": [
+            64,
+            64
+          ],
+          "TRAIN:q2:unchanged": [
+            0,
+            0
+          ],
+          "TRAIN:q3:changed": [
+            32,
+            32
+          ],
+          "TRAIN:q3:unchanged": [
+            32,
+            32
+          ]
+        },
+        "ties": 0
+      }
+    ],
+    "predictions_sha256": "c5f970cf9aaa9d98a4ad60fc666bf156e68e6e81630b5ef80598c96a6f118edb",
+    "resources": {
+      "peak_rss": 23326720,
+      "peak_threads": 4,
+      "samples": 62
+    },
+    "unique_route_cases": 3840,
+    "updates": 0,
+    "verified_rows": 46080
+  },
+  "predictions_sha256": "c5f970cf9aaa9d98a4ad60fc666bf156e68e6e81630b5ef80598c96a6f118edb",
+  "predictions": {
+    "batches": 60,
+    "draws": 0,
+    "resources": {
+      "peak_rss": 32473088,
+      "peak_threads": 4,
+      "samples": 120
+    },
+    "rows": 46080,
+    "seals": [
+      {
+        "identity": [
+          "A",
+          113,
+          "T",
+          0
+        ],
+        "seal_sha256": "7891696d2832dd102d83b04d4ecdfdf333a83d152cfc8b640936952b06f5dbf5"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "T",
+          25
+        ],
+        "seal_sha256": "61fa8f4540d44cd9c81c4626b5b63f69ab5cdbc6c407ac34b824fb569351cb26"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "T",
+          50
+        ],
+        "seal_sha256": "6ad764e08bde088427e0a59a8231eedf5abbb6d0bb2ffe721cd4889f1a66b2ac"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "T",
+          100
+        ],
+        "seal_sha256": "691453bc2bf6dec5c8957fe07dc2522e8973d18621b6c85b8e73a5057e05e5e2"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "T",
+          200
+        ],
+        "seal_sha256": "714438bfa2435c394a1ab872ebce617ab62c197b570638610face470f7c2f5af"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "S",
+          0
+        ],
+        "seal_sha256": "7dda4797217a24afb3f1a4c3b3ef6184648a4381206afae4a70e7a773fa3a311"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "S",
+          25
+        ],
+        "seal_sha256": "276b76a3770ab1de180c5ac8af1f648e7d262939c17fe76870a0800db1aae232"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "S",
+          50
+        ],
+        "seal_sha256": "89b2b7212734db389f7b9a22927ea9b2e60880353e2a2d7d63a7ecb0656d270b"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "S",
+          100
+        ],
+        "seal_sha256": "b607c1ab6da7cd1fede0cb95178c0d3b75a8af8371a96267a75958938aedde5c"
+      },
+      {
+        "identity": [
+          "A",
+          113,
+          "S",
+          200
+        ],
+        "seal_sha256": "bab39e9681fd7c2ddb2be55cab05af102a36e915cced9b91b6c152beec4a6b31"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "T",
+          0
+        ],
+        "seal_sha256": "58f239f4ba71b2f261d333176eb1bc2c4f1ceaea6dc7c9f5e7da612a1f540980"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "T",
+          25
+        ],
+        "seal_sha256": "5adc4caac67963fb6042d1060823af966456b564aaf29b3ad59bf356ee1e4b6a"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "T",
+          50
+        ],
+        "seal_sha256": "7faf51733433aa4372d6915382bfd639fc0f045dac6c5474aa09716d7cdd9569"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "T",
+          100
+        ],
+        "seal_sha256": "97723410baaeb7d67df6d365b40a97b136836051ee3df243f6cbf9ec5a3909be"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "T",
+          200
+        ],
+        "seal_sha256": "bed11c22e410fca2c26c21022d8a551ea2f710e0047094136c255ca91d227c14"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "S",
+          0
+        ],
+        "seal_sha256": "edb0aa0320a7005bd945439a47811cbe3e7d503190ccb2453c360ab6ea8a56a5"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "S",
+          25
+        ],
+        "seal_sha256": "042878f827cd2999a5b7c922b334fd312dfb52dbbd22edfa5ffe58641e127cc9"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "S",
+          50
+        ],
+        "seal_sha256": "278b9ce74dbccc415541c862f3041024958d3b3131f0bb9d320d6c62550550c1"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "S",
+          100
+        ],
+        "seal_sha256": "0c2b0cb5af9dc750f32d02a5808a42fdef5e3c66e4ac4235d258f39aad4b0f17"
+      },
+      {
+        "identity": [
+          "B",
+          113,
+          "S",
+          200
+        ],
+        "seal_sha256": "bdd7b9f3d2fa516c400fa5c5a30cf4b344de6254ef402a6460b25775e71a4808"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "T",
+          0
+        ],
+        "seal_sha256": "3a07e43d767e7a428a3abd848287bb2e71a1c0102cf1ad4455818f5a882c4d62"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "T",
+          25
+        ],
+        "seal_sha256": "46bdca1d40ee425511dd918e173b305b85075082a5b739a403a4634f060b11f8"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "T",
+          50
+        ],
+        "seal_sha256": "78369342d2b7e54fa91ce097f5246248b3166bc96f8e639999372c9dcc7b972a"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "T",
+          100
+        ],
+        "seal_sha256": "00152e54ace3cac7617d30cab1635fb4f314cd9253a61a071be2e54f698ebd2c"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "T",
+          200
+        ],
+        "seal_sha256": "153fd00d6f3450f2b6dccc9b3fd5ee91f564e13e5f033111606664372f4cb9c0"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "S",
+          0
+        ],
+        "seal_sha256": "a9642367afcbe1cb4c2c85a7324d1942984f5acbb028f5714227672fecee2402"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "S",
+          25
+        ],
+        "seal_sha256": "f2e4d24591093705077af641a1f87fc4e17d9eb40e355db5caa46dda50c62846"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "S",
+          50
+        ],
+        "seal_sha256": "50fa88bc0254eeba5da7465417ce8c7da20b7e86882bf13e64b13088c07119ee"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "S",
+          100
+        ],
+        "seal_sha256": "682e0ac7a0400a2b81896a17431d43cca78cb6bc51edc932e070644f4cbc79a9"
+      },
+      {
+        "identity": [
+          "A",
+          227,
+          "S",
+          200
+        ],
+        "seal_sha256": "d9b95b4091fa7444adfe3e58735538efa6ea639a7f2b9e59f8e1f7630fe6444a"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "T",
+          0
+        ],
+        "seal_sha256": "1729c57b558e17b73e721efea37636297774ba145386ef03b550cc7bad7d459c"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "T",
+          25
+        ],
+        "seal_sha256": "404daa3ae5bf99a9861d0fbbb8ea786309de715db34e27d80838ce8d138d311b"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "T",
+          50
+        ],
+        "seal_sha256": "c03ba7a47756eb82942219a0e109f923ae2c328a222c4dafec5e46fa769dd632"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "T",
+          100
+        ],
+        "seal_sha256": "f626fa06648ec3c9891ac51bc618c258a03ef391a5ef9d7f5ed6a5e2eed7e5d0"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "T",
+          200
+        ],
+        "seal_sha256": "657b87b81fd12fc0a7bdfa45d8bc044b6926e257734edb7917ca2bb90dd02ce9"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "S",
+          0
+        ],
+        "seal_sha256": "c4f8b8f29a6bb81464d38310de44fced8d8d2c9236f2d09fcaea181fc7cda88b"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "S",
+          25
+        ],
+        "seal_sha256": "0a86599ac99398d51a27d1f51fb92e3599954430242b1fe08028c284e3ef2d45"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "S",
+          50
+        ],
+        "seal_sha256": "6103e110a431d3be18527eb0ae3a4ff37f8db1ead1daf8c37d163243f93c4336"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "S",
+          100
+        ],
+        "seal_sha256": "347089fd4248da892a08a0d6294713fe715716cd187d909093bf764fa85003ee"
+      },
+      {
+        "identity": [
+          "B",
+          227,
+          "S",
+          200
+        ],
+        "seal_sha256": "2624df024087473b57724602435c0833e2941ea890c98aa15ba75921bf1f3cce"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "T",
+          0
+        ],
+        "seal_sha256": "f3bc030f6471028b2b3336b2717e91ac317d6b3f5272b8db7967daec78c930b8"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "T",
+          25
+        ],
+        "seal_sha256": "30a6ec355497299355a80a0de75b6b92d0d3b05e36a1f3c8333648126bc3f727"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "T",
+          50
+        ],
+        "seal_sha256": "4ce465a308a3bd09f9651671b223c440f42fa696acbc3f3b6c3dd703d5ed168f"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "T",
+          100
+        ],
+        "seal_sha256": "fabaa413e8112284d5a62f3466821336da8f8547442ce03cc82726f29df4880d"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "T",
+          200
+        ],
+        "seal_sha256": "10961509225f38f19f758c13d67ef89bca35534b2650e058671e8537f7679e79"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "S",
+          0
+        ],
+        "seal_sha256": "a6aa311cd40ecccc67857e89b2b098ab1ad091bfbb89b02d2401c003e480a1d0"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "S",
+          25
+        ],
+        "seal_sha256": "960286042f07e2b6b2192646ebe22b5f6fd25f41bcefead30964cf2b2bcf7e04"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "S",
+          50
+        ],
+        "seal_sha256": "4135506d3f71e473951af972f0e139276e3ae9ac9d3f48d2da6256b06ee5819f"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "S",
+          100
+        ],
+        "seal_sha256": "e6b941d010c25f3d749d2855fc38614b926bfc654dc77f2f4a659df1c65b96c3"
+      },
+      {
+        "identity": [
+          "A",
+          349,
+          "S",
+          200
+        ],
+        "seal_sha256": "1afafcef0b1eb87f69227c38ed6d4990e5e96cf4614cff15e248060be160b1b7"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "T",
+          0
+        ],
+        "seal_sha256": "4bf48b9863534f6aa097178dbc876fc6d0635e9444a75e16b1b4dba8c1b98acd"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "T",
+          25
+        ],
+        "seal_sha256": "d0093ec141c5bf8298603da5ed72de3a6b4325095c0deb9edda4d9f0133b06ec"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "T",
+          50
+        ],
+        "seal_sha256": "0d1b121765579c226ba59ca3631866435a315b0ab2de97a366f79e751be8db67"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "T",
+          100
+        ],
+        "seal_sha256": "f4bcccb9af238eb5166aec7f395e3c4a0a11626d4fce40f6db16550100fe38f8"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "T",
+          200
+        ],
+        "seal_sha256": "25ca01e901e2a1b03ab7cefccec9e9e37f6d448edca99a08691424be9ea8301c"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "S",
+          0
+        ],
+        "seal_sha256": "bc7d8900acf472bfd6e4da8b841550ea74442ed8c8be067c9d0058b75ba3d19d"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "S",
+          25
+        ],
+        "seal_sha256": "6f8466bc53ca9e38732d2fc6ab867668280c8a0999c7fc7005a8d2e583d02e42"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "S",
+          50
+        ],
+        "seal_sha256": "531cc118e1cdf1d3832c16906e830ec45de5a056875936f78b73974763aacf3e"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "S",
+          100
+        ],
+        "seal_sha256": "4172f966e43cf85ea6712a63afd6b7b64a7aa6dc2ea085df0b1adceb97512851"
+      },
+      {
+        "identity": [
+          "B",
+          349,
+          "S",
+          200
+        ],
+        "seal_sha256": "0a4d6aee6812abfc86b973c5aa64d32a2c5578e1554ab95fa2b1a29f49e017a5"
+      }
+    ],
+    "test_release_sha256": "65a6864ce2bdef3511d79eeab687b6a207c11926b65840866fc0d92521ad79cd",
+    "updates": 0
+  },
+  "test_release_sha256": "65a6864ce2bdef3511d79eeab687b6a207c11926b65840866fc0d92521ad79cd",
+  "test_release": {
+    "acquisition_closure_sha256": "961efaaa3f0eee3ae5be204be943216685f1425fd380e074bd4a73b249270e4c",
+    "features_sha256": "8aeca642ae781db47d7a5c10a607916c5b571fabd8989ee13b42bf82ffa58ca3",
+    "keys_sha256": "ce86d283e286c08509b389c5848fbc7b6a8e07e3eb6771fa8d466d68adf7e976",
+    "labels_released_to_evaluator": false,
+    "manifest_sha256": "590e8859eb95221ab6ee60fa060a80429ecf270400990a3301213c036af3caad",
+    "rows": 768,
+    "schema": "icc-tr01/eval-release/1",
+    "target_commitment_sha256": "3433a1b0013e8e7cea3b8400a58b978c39f3dd552a5131feaba35de252ea173d",
+    "test": 512,
+    "train": 256
+  },
+  "disposition": {
+    "A": "NO_CONSISTENT_MATERIAL_ADVANTAGE",
+    "B": "NO_CONSISTENT_MATERIAL_ADVANTAGE",
+    "primary_B": "NOT_SUPPORTED_SCOPED",
+    "secondary_A": "NOT_SUPPORTED_SCOPED",
+    "final_full_competence": {
+      "transfer": 5,
+      "scratch": 1
+    },
+    "evaluation_one_shot_consumed": true,
+    "distinct_scientific_acceptance": "PENDING",
+    "additional_training_authorized": false,
+    "additional_evaluation_authorized": false,
+    "additional_draw_authorized": false
+  },
+  "limitations": [
+    "Separate ordinary Native Evaluation accepted and terminal 6472 succeeded; historical blocked Acquisition was not retried by Author. Acquisition provenance remains operator-local, not Native attestation.",
+    "Native verifier checked target draw, custody and release, all 60 checkpoint and prediction seals, C03 parity and contrasts. Author re-read terminal/closure and recomputed gain from outcome counts; distinct Reviewer B raw replay pending.",
+    "One conditional target assignment, three paired initializations, fixed 200-update schedule and four equally weighted post-update budgets. No population inference, source retention, architecture superiority or causal localization claim.",
+    "Transfer endpoint full competence 5/6 vs scratch 1/6 is a separate scoped descriptive finding, not a substitute for all-three-seed primary gain criterion. B349 is valid observed negative gain and T endpoint nonexact, S exact.",
+    "Sampled resource assurance; no continuous hard thread enforcement or physical efficiency claim. No private table opening, roster or labels disclosed to chat."
+  ]
+}
