@@ -144,13 +144,13 @@ def score(rows,ledgers,partition):
     stats=defaultdict(lambda:[0,0]);correct={};loss=0.;nt=0;tc=0;bc=bn=0
     for rec,entry in zip(selected,ledgers):
         k,p,y=parse(rec["prompt"]);require(p==partition and y==rec["answer"],"oracle")
-        tf,fr=entry
+        tf,fr,emitted=entry
         require(len(tf)==len(y),"teacher rows")
         for z,t in zip(tf,y):
             require(len(z)==3 and all(math.isfinite(a) for a in z),"teacher finite")
             m=max(z);loss+=math.log(sum(math.exp(a-m) for a in z))+m-z[(9,10,18).index(t)]
             nt+=1;tc+=int(z.count(m)==1 and (9,10,18)[z.index(m)]==t)
-        pred,tie=decode(fr)
+        pred,tie=decode(fr);require(pred==emitted,"emitted token mismatch")
         ok=not tie and pred==y;correct[k]=ok
         for i,t in enumerate(y[:-1]):
             bn+=1
