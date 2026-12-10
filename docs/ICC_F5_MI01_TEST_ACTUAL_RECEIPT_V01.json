@@ -1,0 +1,1782 @@
+{
+  "operation": "ICC_F5_MI01_TEST_ONCE",
+  "date": "2026-12-10",
+  "parent_checkpoint": 54,
+  "design": "dd9596c49e0563903e863b70cb6c58e159fe5551",
+  "owner_test_release": "1b666a3fbc0cddf183cec8ddc479d7bff2003fea",
+  "frozen_model_source": "09585c74c7baaa335582419f758f494e7ddfeec2",
+  "test_orchestration_source": "2b2db95061b5a572c34e2006eb38d431602b8790",
+  "manifest_commit": "3b8233c405d30366ce86a0e3e1d003fcbdbb507e",
+  "manifest_sha256": "059512cbc36d620c2f8a0015818efbff0f2a803ab830e8bba3e565a7434b4f59",
+  "acquisition_receipt": "c7fd39872cb7e98b778a28ef29229818322aeb1b",
+  "allocation": "diagnostics/ICC_F5_MI01_TEST_V01",
+  "terminal_event": {
+    "acked_event_id": 0,
+    "exit_code": 0,
+    "job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+    "node_job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+    "proxy_job_id": "rjob_4f1865b3b7b97a0e214e13f35b376bac",
+    "result": {
+      "exit_code": 0,
+      "finished_at_ms": 1796907478748,
+      "job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+      "protocol_version": 1,
+      "state": "SUCCEEDED"
+    },
+    "state": "SUCCEEDED",
+    "terminal": true,
+    "terminal_event_id": 6488,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "MI01_TEST_PROGRESS free B-113-608 {'transitions': 138752, 'head_rows': 15104}\r\nMI01_TEST_PROGRESS free A-113-608 {'transitions': 277504, 'head_rows': 30208}\r\nMI01_TEST_PROGRESS free R-113-608 {'transitions': 416258, 'head_rows': 45314}\r\nMI01_TEST_PROGRESS free B-227-608 {'transitions': 555011, 'head_rows': 60419}\r\nMI01_TEST_PROGRESS free A-227-608 {'transitions': 693765, 'head_rows': 75525}\r\nMI01_TEST_PROGRESS free R-227-608 {'transitions': 832523, 'head_rows': 90635}\r\nMI01_TEST_PROGRESS free B-349-608 {'transitions': 971278, 'head_rows': 105742}\r\nMI01_TEST_PROGRESS free A-349-608 {'transitions': 1110030, 'head_rows': 120846}\r\nMI01_TEST_PROGRESS free R-349-608 {'transitions': 1248786, 'head_rows': 135954}\r\nMI01_TEST_PROGRESS teacher B-113-608 {'head_rows': 151058, 'transitions': 1387538}\r\nMI01_TEST_PROGRESS teacher A-113-608 {'head_rows': 166162, 'transitions': 1526290}\r\nMI01_TEST_PROGRESS teacher R-113-608 {'head_rows': 181266, 'transitions': 1665042}\r\nMI01_TEST_PROGRESS teacher B-227-608 {'head_rows': 196370, 'transitions': 1803794}\r\nMI01_TEST_PROGRESS teacher A-227-608 {'head_rows': 211474, 'transitions': 1942546}\r\nMI01_TEST_PROGRESS teacher R-227-608 {'head_rows': 226578, 'transitions': 2081298}\r\nMI01_TEST_PROGRESS teacher B-349-608 {'head_rows': 241682, 'transitions': 2220050}\r\nMI01_TEST_PROGRESS teacher A-349-608 {'head_rows': 256786, 'transitions': 2358802}\r\nMI01_TEST_PROGRESS teacher R-349-608 {'head_rows': 271890, 'transitions': 2497554}\r\nMI01_TEST_COMPLETE {\"B\": \"FAIL_SCOPED\", \"A\": \"FAIL_SCOPED\", \"R\": \"FAIL_SCOPED\"} {'transitions': 2497554, 'head_rows': 271890}\r\n",
+    "eof": true,
+    "job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+    "next_cursor": 1599,
+    "node_job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+    "proxy_job_id": "rjob_4f1865b3b7b97a0e214e13f35b376bac",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+    "next_cursor": 0,
+    "node_job_id": "job_ef22560202088979b5cec7fb72d8c5dd",
+    "proxy_job_id": "rjob_4f1865b3b7b97a0e214e13f35b376bac",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "sha256": {
+    "result": "70dc1e1479d2b8d1e7c1e5b4bb727610f709b8815a06c0f95ded5f8fdfdfa0a7",
+    "terminal": "5d22da98b29320ad05fdf187af709d221f21bf923e755a22f5fea15832831559",
+    "release": "86e4d1a55e41757f9add5c80b0672ad4aa9a94cd1d820057c6e282e4ff53b402",
+    "free": "ca0f8bd901dd8a14002dac8a35def30ea6b6011b7e67a7a8603b886e45e291e9",
+    "teacher": "dd852d400262c36e141d02476ba4f1a4a5633737d5501f4bbfb09d39f6ca48ec"
+  },
+  "result": {
+    "aggregate_counts": {
+      "head_rows": 2045471,
+      "presentations": 350208,
+      "targets": 1013760,
+      "transitions": 18625055,
+      "updates": 5472
+    },
+    "arm_verdicts": {
+      "A": "FAIL_SCOPED",
+      "B": "FAIL_SCOPED",
+      "R": "FAIL_SCOPED"
+    },
+    "audit": {
+      "counts": {
+        "TEST/C": 256,
+        "TEST/C_EXPOSED": 64,
+        "TEST/C_UNEXPOSED": 192,
+        "TEST/J": 2048,
+        "TEST/L": 1024,
+        "TEST/T": 2048,
+        "TRAIN/C": 256,
+        "TRAIN/J": 2048,
+        "TRAIN/L": 512,
+        "TRAIN/T": 2048
+      },
+      "unique": 10240,
+      "witness_counts": {
+        "C_first": 96,
+        "J_joint": 640,
+        "J_reset_invariance": 512,
+        "L_operand": 640,
+        "L_operator": 960,
+        "L_role": 320,
+        "T_keep_history": 320,
+        "T_reset_change": 320,
+        "T_reset_invariance": 512
+      }
+    },
+    "final_seals": [
+      {
+        "arm": "B",
+        "predictions": "28776b4612a226f884ca4c8a9ec786d2c063b5ae8c6f304c86f143881cbe7173",
+        "seed": 113,
+        "step": 608,
+        "weights": "64358828b1b282559d5ba15bb1c4ba496b35a34b4ee7de9413529f08671db733"
+      },
+      {
+        "arm": "A",
+        "predictions": "5b394176f3f20f736fa44e4173dcbf60426e2c00b115e1b981f88d9c33e121d9",
+        "seed": 113,
+        "step": 608,
+        "weights": "39a89b65354f9df05ef7071bb88d42ad747ae2534e3e85bbbc432bf53d5b6ec4"
+      },
+      {
+        "arm": "R",
+        "predictions": "29e2909946dca80ee77e0fa9ac5d4a22f70a47172f6440e33982c3d656eadc13",
+        "seed": 113,
+        "step": 608,
+        "weights": "2c8a587f7fe3c08f9bc8666ef1ec19d197f16462e546f49b379eac5e110d26a9"
+      },
+      {
+        "arm": "B",
+        "predictions": "310cbf5bcbc8bb9f06143f364dce23a7ce8bd64dd965cfd251e58ab1f777d149",
+        "seed": 227,
+        "step": 608,
+        "weights": "e9e3f1918535f0ca195f6e4be20410734437fe2b70feb877bd34a2fa04026513"
+      },
+      {
+        "arm": "A",
+        "predictions": "ce22cd4e65bdf17ff60199284b18b94c86e11e98fd0792dcfd77da3a79c3adc0",
+        "seed": 227,
+        "step": 608,
+        "weights": "4fda21ea5358646fc59f322a100337e690e187108f8c2192358110d29ceb4bae"
+      },
+      {
+        "arm": "R",
+        "predictions": "4ed51b48c6da78aeb64ade2b9e5818d4575b23739d6d8db3996f1398d8977d3a",
+        "seed": 227,
+        "step": 608,
+        "weights": "e78e8d875ef61d35b0fb2660704b1f072180e2fa00d24aab128d3d6417c5190c"
+      },
+      {
+        "arm": "B",
+        "predictions": "1a5f41ad1f62d4dc4a0e0c95fbad2afc95b42f68df6b8efad7e94bf2f9d6c116",
+        "seed": 349,
+        "step": 608,
+        "weights": "6c745c65150c401688686eed0105264ded1450764821b46b358443e4cf5f780d"
+      },
+      {
+        "arm": "A",
+        "predictions": "0687f5f60c8ac915f6cc508a7fdde3db3fca6ff5b1f9ffe37a5a151e5cb8c22e",
+        "seed": 349,
+        "step": 608,
+        "weights": "10f6bc65cc80e6d7e533c650602539ab60e826051ab8890a36b480a238e59038"
+      },
+      {
+        "arm": "R",
+        "predictions": "1c99019a2c72db13cdd87a7eded925929007e9d879f56ebc40f149df899a040c",
+        "seed": 349,
+        "step": 608,
+        "weights": "5299d4127cd3b8ae00d37aba489c0fa6da952ac0ec1ac2c7203282468c5b4ae7"
+      }
+    ],
+    "free_receipt_sha256": "ca0f8bd901dd8a14002dac8a35def30ea6b6011b7e67a7a8603b886e45e291e9",
+    "resources": {
+      "rss": 55959552,
+      "samples": 11,
+      "threads": 3
+    },
+    "results": {
+      "A-113-608": {
+        "bit_correct": 6356,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            88,
+            256
+          ],
+          "C_EXPOSED": [
+            12,
+            64
+          ],
+          "C_UNEXPOSED": [
+            76,
+            192
+          ],
+          "J": [
+            669,
+            2048
+          ],
+          "J_r0_b0": [
+            140,
+            512
+          ],
+          "J_r0_b1": [
+            146,
+            512
+          ],
+          "J_r1_b0": [
+            201,
+            512
+          ],
+          "J_r1_b1": [
+            182,
+            512
+          ],
+          "L": [
+            726,
+            1024
+          ],
+          "T": [
+            1572,
+            2048
+          ],
+          "T_r0_b0": [
+            359,
+            512
+          ],
+          "T_r0_b1": [
+            367,
+            512
+          ],
+          "T_r1_b0": [
+            418,
+            512
+          ],
+          "T_r1_b1": [
+            428,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            185,
+            512
+          ],
+          "witness_L_operand": [
+            76,
+            640
+          ],
+          "witness_L_operator": [
+            395,
+            960
+          ],
+          "witness_L_role": [
+            21,
+            320
+          ],
+          "witness_T_keep_history": [
+            27,
+            320
+          ],
+          "witness_T_reset_change": [
+            67,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            414,
+            512
+          ]
+        },
+        "teacher_ce": 0.3198219968631901,
+        "teacher_correct": 12370,
+        "teacher_targets": 15104
+      },
+      "A-227-608": {
+        "bit_correct": 6509,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            92,
+            256
+          ],
+          "C_EXPOSED": [
+            20,
+            64
+          ],
+          "C_UNEXPOSED": [
+            72,
+            192
+          ],
+          "J": [
+            543,
+            2048
+          ],
+          "J_r0_b0": [
+            109,
+            512
+          ],
+          "J_r0_b1": [
+            113,
+            512
+          ],
+          "J_r1_b0": [
+            162,
+            512
+          ],
+          "J_r1_b1": [
+            159,
+            512
+          ],
+          "L": [
+            741,
+            1024
+          ],
+          "T": [
+            1530,
+            2048
+          ],
+          "T_r0_b0": [
+            352,
+            512
+          ],
+          "T_r0_b1": [
+            361,
+            512
+          ],
+          "T_r1_b0": [
+            403,
+            512
+          ],
+          "T_r1_b1": [
+            414,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            151,
+            512
+          ],
+          "witness_L_operand": [
+            97,
+            640
+          ],
+          "witness_L_operator": [
+            413,
+            960
+          ],
+          "witness_L_role": [
+            17,
+            320
+          ],
+          "witness_T_keep_history": [
+            19,
+            320
+          ],
+          "witness_T_reset_change": [
+            56,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            398,
+            512
+          ]
+        },
+        "teacher_ce": 0.3352935621558543,
+        "teacher_correct": 12150,
+        "teacher_targets": 15104
+      },
+      "A-349-608": {
+        "bit_correct": 6937,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            95,
+            256
+          ],
+          "C_EXPOSED": [
+            18,
+            64
+          ],
+          "C_UNEXPOSED": [
+            77,
+            192
+          ],
+          "J": [
+            1023,
+            2048
+          ],
+          "J_r0_b0": [
+            217,
+            512
+          ],
+          "J_r0_b1": [
+            217,
+            512
+          ],
+          "J_r1_b0": [
+            289,
+            512
+          ],
+          "J_r1_b1": [
+            300,
+            512
+          ],
+          "L": [
+            719,
+            1024
+          ],
+          "T": [
+            1595,
+            2048
+          ],
+          "T_r0_b0": [
+            360,
+            512
+          ],
+          "T_r0_b1": [
+            375,
+            512
+          ],
+          "T_r1_b0": [
+            418,
+            512
+          ],
+          "T_r1_b1": [
+            442,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            276,
+            512
+          ],
+          "witness_L_operand": [
+            62,
+            640
+          ],
+          "witness_L_operator": [
+            388,
+            960
+          ],
+          "witness_L_role": [
+            24,
+            320
+          ],
+          "witness_T_keep_history": [
+            35,
+            320
+          ],
+          "witness_T_reset_change": [
+            70,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            425,
+            512
+          ]
+        },
+        "teacher_ce": 0.3029356391665648,
+        "teacher_correct": 12779,
+        "teacher_targets": 15104
+      },
+      "B-113-608": {
+        "bit_correct": 6925,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            98,
+            256
+          ],
+          "C_EXPOSED": [
+            22,
+            64
+          ],
+          "C_UNEXPOSED": [
+            76,
+            192
+          ],
+          "J": [
+            889,
+            2048
+          ],
+          "J_r0_b0": [
+            161,
+            512
+          ],
+          "J_r0_b1": [
+            156,
+            512
+          ],
+          "J_r1_b0": [
+            292,
+            512
+          ],
+          "J_r1_b1": [
+            280,
+            512
+          ],
+          "L": [
+            732,
+            1024
+          ],
+          "T": [
+            1550,
+            2048
+          ],
+          "T_r0_b0": [
+            358,
+            512
+          ],
+          "T_r0_b1": [
+            364,
+            512
+          ],
+          "T_r1_b0": [
+            412,
+            512
+          ],
+          "T_r1_b1": [
+            416,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            266,
+            512
+          ],
+          "witness_L_operand": [
+            101,
+            640
+          ],
+          "witness_L_operator": [
+            373,
+            960
+          ],
+          "witness_L_role": [
+            22,
+            320
+          ],
+          "witness_T_keep_history": [
+            31,
+            320
+          ],
+          "witness_T_reset_change": [
+            63,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            406,
+            512
+          ]
+        },
+        "teacher_ce": 0.31038594682165127,
+        "teacher_correct": 12694,
+        "teacher_targets": 15104
+      },
+      "B-227-608": {
+        "bit_correct": 6683,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            89,
+            256
+          ],
+          "C_EXPOSED": [
+            25,
+            64
+          ],
+          "C_UNEXPOSED": [
+            64,
+            192
+          ],
+          "J": [
+            746,
+            2048
+          ],
+          "J_r0_b0": [
+            168,
+            512
+          ],
+          "J_r0_b1": [
+            166,
+            512
+          ],
+          "J_r1_b0": [
+            203,
+            512
+          ],
+          "J_r1_b1": [
+            209,
+            512
+          ],
+          "L": [
+            723,
+            1024
+          ],
+          "T": [
+            1575,
+            2048
+          ],
+          "T_r0_b0": [
+            357,
+            512
+          ],
+          "T_r0_b1": [
+            357,
+            512
+          ],
+          "T_r1_b0": [
+            428,
+            512
+          ],
+          "T_r1_b1": [
+            433,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            196,
+            512
+          ],
+          "witness_L_operand": [
+            75,
+            640
+          ],
+          "witness_L_operator": [
+            370,
+            960
+          ],
+          "witness_L_role": [
+            18,
+            320
+          ],
+          "witness_T_keep_history": [
+            17,
+            320
+          ],
+          "witness_T_reset_change": [
+            60,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            426,
+            512
+          ]
+        },
+        "teacher_ce": 0.33119257007512776,
+        "teacher_correct": 12240,
+        "teacher_targets": 15104
+      },
+      "B-349-608": {
+        "bit_correct": 7368,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            99,
+            256
+          ],
+          "C_EXPOSED": [
+            21,
+            64
+          ],
+          "C_UNEXPOSED": [
+            78,
+            192
+          ],
+          "J": [
+            1140,
+            2048
+          ],
+          "J_r0_b0": [
+            234,
+            512
+          ],
+          "J_r0_b1": [
+            238,
+            512
+          ],
+          "J_r1_b0": [
+            322,
+            512
+          ],
+          "J_r1_b1": [
+            346,
+            512
+          ],
+          "L": [
+            724,
+            1024
+          ],
+          "T": [
+            1526,
+            2048
+          ],
+          "T_r0_b0": [
+            355,
+            512
+          ],
+          "T_r0_b1": [
+            363,
+            512
+          ],
+          "T_r1_b0": [
+            408,
+            512
+          ],
+          "T_r1_b1": [
+            400,
+            512
+          ],
+          "witness_C_first": [
+            9,
+            96
+          ],
+          "witness_J_joint": [
+            4,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            316,
+            512
+          ],
+          "witness_L_operand": [
+            65,
+            640
+          ],
+          "witness_L_operator": [
+            406,
+            960
+          ],
+          "witness_L_role": [
+            14,
+            320
+          ],
+          "witness_T_keep_history": [
+            15,
+            320
+          ],
+          "witness_T_reset_change": [
+            22,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            400,
+            512
+          ]
+        },
+        "teacher_ce": 0.29221004903134656,
+        "teacher_correct": 13078,
+        "teacher_targets": 15104
+      },
+      "R-113-608": {
+        "bit_correct": 6621,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            92,
+            256
+          ],
+          "C_EXPOSED": [
+            16,
+            64
+          ],
+          "C_UNEXPOSED": [
+            76,
+            192
+          ],
+          "J": [
+            803,
+            2048
+          ],
+          "J_r0_b0": [
+            175,
+            512
+          ],
+          "J_r0_b1": [
+            162,
+            512
+          ],
+          "J_r1_b0": [
+            232,
+            512
+          ],
+          "J_r1_b1": [
+            234,
+            512
+          ],
+          "L": [
+            722,
+            1024
+          ],
+          "T": [
+            1589,
+            2048
+          ],
+          "T_r0_b0": [
+            359,
+            512
+          ],
+          "T_r0_b1": [
+            356,
+            512
+          ],
+          "T_r1_b0": [
+            445,
+            512
+          ],
+          "T_r1_b1": [
+            429,
+            512
+          ],
+          "witness_C_first": [
+            5,
+            96
+          ],
+          "witness_J_joint": [
+            3,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            212,
+            512
+          ],
+          "witness_L_operand": [
+            87,
+            640
+          ],
+          "witness_L_operator": [
+            405,
+            960
+          ],
+          "witness_L_role": [
+            9,
+            320
+          ],
+          "witness_T_keep_history": [
+            31,
+            320
+          ],
+          "witness_T_reset_change": [
+            71,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            428,
+            512
+          ]
+        },
+        "teacher_ce": 0.31572518486791973,
+        "teacher_correct": 12605,
+        "teacher_targets": 15104
+      },
+      "R-227-608": {
+        "bit_correct": 6495,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            99,
+            256
+          ],
+          "C_EXPOSED": [
+            22,
+            64
+          ],
+          "C_UNEXPOSED": [
+            77,
+            192
+          ],
+          "J": [
+            636,
+            2048
+          ],
+          "J_r0_b0": [
+            96,
+            512
+          ],
+          "J_r0_b1": [
+            124,
+            512
+          ],
+          "J_r1_b0": [
+            180,
+            512
+          ],
+          "J_r1_b1": [
+            236,
+            512
+          ],
+          "L": [
+            693,
+            1024
+          ],
+          "T": [
+            1584,
+            2048
+          ],
+          "T_r0_b0": [
+            351,
+            512
+          ],
+          "T_r0_b1": [
+            349,
+            512
+          ],
+          "T_r1_b0": [
+            436,
+            512
+          ],
+          "T_r1_b1": [
+            448,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            192,
+            512
+          ],
+          "witness_L_operand": [
+            42,
+            640
+          ],
+          "witness_L_operator": [
+            372,
+            960
+          ],
+          "witness_L_role": [
+            10,
+            320
+          ],
+          "witness_T_keep_history": [
+            10,
+            320
+          ],
+          "witness_T_reset_change": [
+            3,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            431,
+            512
+          ]
+        },
+        "teacher_ce": 0.32692984301630207,
+        "teacher_correct": 12418,
+        "teacher_targets": 15104
+      },
+      "R-349-608": {
+        "bit_correct": 7150,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            102,
+            256
+          ],
+          "C_EXPOSED": [
+            25,
+            64
+          ],
+          "C_UNEXPOSED": [
+            77,
+            192
+          ],
+          "J": [
+            1182,
+            2048
+          ],
+          "J_r0_b0": [
+            242,
+            512
+          ],
+          "J_r0_b1": [
+            234,
+            512
+          ],
+          "J_r1_b0": [
+            359,
+            512
+          ],
+          "J_r1_b1": [
+            347,
+            512
+          ],
+          "L": [
+            711,
+            1024
+          ],
+          "T": [
+            1512,
+            2048
+          ],
+          "T_r0_b0": [
+            354,
+            512
+          ],
+          "T_r0_b1": [
+            350,
+            512
+          ],
+          "T_r1_b0": [
+            408,
+            512
+          ],
+          "T_r1_b1": [
+            400,
+            512
+          ],
+          "witness_C_first": [
+            6,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            345,
+            512
+          ],
+          "witness_L_operand": [
+            56,
+            640
+          ],
+          "witness_L_operator": [
+            437,
+            960
+          ],
+          "witness_L_role": [
+            20,
+            320
+          ],
+          "witness_T_keep_history": [
+            8,
+            320
+          ],
+          "witness_T_reset_change": [
+            11,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            397,
+            512
+          ]
+        },
+        "teacher_ce": 0.28276813677728374,
+        "teacher_correct": 12950,
+        "teacher_targets": 15104
+      }
+    },
+    "seed_verdicts": {
+      "A-113-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "A-227-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "FAIL_SCOPED"
+      },
+      "A-349-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "B-113-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "B-227-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "B-349-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "R-113-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "R-227-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "R-349-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      }
+    },
+    "status": "TEST_COMPLETE",
+    "teacher_receipt_sha256": "dd852d400262c36e141d02476ba4f1a4a5633737d5501f4bbfb09d39f6ca48ec",
+    "test_counts": {
+      "head_rows": 271890,
+      "transitions": 2497554
+    },
+    "updates": 0
+  },
+  "terminal": {
+    "aggregate_evidence_bytes_before_terminal": 68895205,
+    "elapsed": 35.71900000004098,
+    "result_sha256": "70dc1e1479d2b8d1e7c1e5b4bb727610f709b8815a06c0f95ded5f8fdfdfa0a7",
+    "status": "COMPLETE",
+    "test_once_consumed": true
+  },
+  "release": {
+    "audit": {
+      "counts": {
+        "TEST/C": 256,
+        "TEST/C_EXPOSED": 64,
+        "TEST/C_UNEXPOSED": 192,
+        "TEST/J": 2048,
+        "TEST/L": 1024,
+        "TEST/T": 2048,
+        "TRAIN/C": 256,
+        "TRAIN/J": 2048,
+        "TRAIN/L": 512,
+        "TRAIN/T": 2048
+      },
+      "unique": 10240,
+      "witness_counts": {
+        "C_first": 96,
+        "J_joint": 640,
+        "J_reset_invariance": 512,
+        "L_operand": 640,
+        "L_operator": 960,
+        "L_role": 320,
+        "T_keep_history": 320,
+        "T_reset_change": 320,
+        "T_reset_invariance": 512
+      }
+    },
+    "models": 9,
+    "prompt_sha256": "caa63b3408f06ab1a384fff79909251bfcdb6759cd6456c18a699f2b7daa65da",
+    "resources": {
+      "rss": 45817856,
+      "samples": 2,
+      "threads": 4
+    },
+    "roster_sha256": "b5c4d06a13aeaed73bcafa4cd1cd20f6873b447dee699e9c3d8d554000152f2f",
+    "teacher_sha256": "8d129687d9ddecd63c992d1dda4e32f7653b729887a61dfc1e8452351eaf7e55"
+  },
+  "free": {
+    "BLAS_threads": 1,
+    "counts": {
+      "head_rows": 135954,
+      "transitions": 1248786
+    },
+    "initial_counts": {
+      "head_rows": 0,
+      "transitions": 0
+    },
+    "members": [
+      {
+        "arm": "B",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "256eebbd682e09b0750d3baf701af05a8924c608b3db05cf21abc524f1c26c31",
+        "seed": 113,
+        "weights": "64358828b1b282559d5ba15bb1c4ba496b35a34b4ee7de9413529f08671db733"
+      },
+      {
+        "arm": "A",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "ca31c98afd294a704df29df053821fe162e0b31c62bfcbca11f755317ae5f0c3",
+        "seed": 113,
+        "weights": "39a89b65354f9df05ef7071bb88d42ad747ae2534e3e85bbbc432bf53d5b6ec4"
+      },
+      {
+        "arm": "R",
+        "counts": {
+          "head_rows": 15106,
+          "transitions": 138754
+        },
+        "panel": "1e5ea2295ec7ca24d29bc3b015b3094d5b110555ca66e80af93843f7655b316a",
+        "seed": 113,
+        "weights": "2c8a587f7fe3c08f9bc8666ef1ec19d197f16462e546f49b379eac5e110d26a9"
+      },
+      {
+        "arm": "B",
+        "counts": {
+          "head_rows": 15105,
+          "transitions": 138753
+        },
+        "panel": "1438015ac8c3318cedbf1f66b467dbcb058897f81312281e4330c3f5dd89ed5d",
+        "seed": 227,
+        "weights": "e9e3f1918535f0ca195f6e4be20410734437fe2b70feb877bd34a2fa04026513"
+      },
+      {
+        "arm": "A",
+        "counts": {
+          "head_rows": 15106,
+          "transitions": 138754
+        },
+        "panel": "2ae4b650bd8a5b41878353ef568abc9edf9f34f14d929b7b069a87efb79c335b",
+        "seed": 227,
+        "weights": "4fda21ea5358646fc59f322a100337e690e187108f8c2192358110d29ceb4bae"
+      },
+      {
+        "arm": "R",
+        "counts": {
+          "head_rows": 15110,
+          "transitions": 138758
+        },
+        "panel": "75391aff45d5ec76d5ae211c767bd4d3d76aefa6f5e7826d96c3f9e862c76395",
+        "seed": 227,
+        "weights": "e78e8d875ef61d35b0fb2660704b1f072180e2fa00d24aab128d3d6417c5190c"
+      },
+      {
+        "arm": "B",
+        "counts": {
+          "head_rows": 15107,
+          "transitions": 138755
+        },
+        "panel": "2ef297a30193d1b0560b83336c158324114b92f735a2fa308c9b969a6ca8ce40",
+        "seed": 349,
+        "weights": "6c745c65150c401688686eed0105264ded1450764821b46b358443e4cf5f780d"
+      },
+      {
+        "arm": "A",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "4ca4357c5d9527332608f458511f5c7ecdfdf35b10a06f5d56ac73c790364b8f",
+        "seed": 349,
+        "weights": "10f6bc65cc80e6d7e533c650602539ab60e826051ab8890a36b480a238e59038"
+      },
+      {
+        "arm": "R",
+        "counts": {
+          "head_rows": 15108,
+          "transitions": 138756
+        },
+        "panel": "2d7e3b19cd38c8fee477895a253609266df8e103b21b4cb12d4980fabb108e7e",
+        "seed": 349,
+        "weights": "5299d4127cd3b8ae00d37aba489c0fa6da952ac0ec1ac2c7203282468c5b4ae7"
+      }
+    ],
+    "resources": {
+      "rss": 43188224,
+      "samples": 766,
+      "threads": 4
+    },
+    "status": "COMPLETE",
+    "updates": 0
+  },
+  "teacher": {
+    "BLAS_threads": 1,
+    "counts": {
+      "head_rows": 271890,
+      "transitions": 2497554
+    },
+    "initial_counts": {
+      "head_rows": 135954,
+      "transitions": 1248786
+    },
+    "members": [
+      {
+        "arm": "B",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "aa60da4a399ac7625fd86cdfc1fec6eb650b5bcdf47b78f2c7ff061383dd0237",
+        "seed": 113,
+        "weights": "64358828b1b282559d5ba15bb1c4ba496b35a34b4ee7de9413529f08671db733"
+      },
+      {
+        "arm": "A",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "7a27fc3cc91091ffecb6640f6d0ab77b858c82f3173def76a3a6d1f68e57187a",
+        "seed": 113,
+        "weights": "39a89b65354f9df05ef7071bb88d42ad747ae2534e3e85bbbc432bf53d5b6ec4"
+      },
+      {
+        "arm": "R",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "57a509aaa8ab050449efec366d83a578889ef1922370e1b439bbe64d6365a3ab",
+        "seed": 113,
+        "weights": "2c8a587f7fe3c08f9bc8666ef1ec19d197f16462e546f49b379eac5e110d26a9"
+      },
+      {
+        "arm": "B",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "45e07205611b1c4018d8c068b5893bbe61b81bcf4d54c9a053c6fe43fccbd3e6",
+        "seed": 227,
+        "weights": "e9e3f1918535f0ca195f6e4be20410734437fe2b70feb877bd34a2fa04026513"
+      },
+      {
+        "arm": "A",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "bbe5aa3349da17408b8d319adaa1058e3a2a7036317e2d04f27cc1c9d69314a2",
+        "seed": 227,
+        "weights": "4fda21ea5358646fc59f322a100337e690e187108f8c2192358110d29ceb4bae"
+      },
+      {
+        "arm": "R",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "213b513394ca94af656a24be17084122c6db907dbeb877bdc5700480b6bd8e20",
+        "seed": 227,
+        "weights": "e78e8d875ef61d35b0fb2660704b1f072180e2fa00d24aab128d3d6417c5190c"
+      },
+      {
+        "arm": "B",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "1ccb805427ed4e0cf4b438ce2a28ed82f8a215b2090e9adbe6b3a0b589d341b4",
+        "seed": 349,
+        "weights": "6c745c65150c401688686eed0105264ded1450764821b46b358443e4cf5f780d"
+      },
+      {
+        "arm": "A",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "59bbb3e45e43a83ea1d5f6ebf2cee9491ed4f24a0aac3a25ddf15a1060af0019",
+        "seed": 349,
+        "weights": "10f6bc65cc80e6d7e533c650602539ab60e826051ab8890a36b480a238e59038"
+      },
+      {
+        "arm": "R",
+        "counts": {
+          "head_rows": 15104,
+          "transitions": 138752
+        },
+        "panel": "5ad8bfc88e8f79705bc0fadb6f73774571cc9a0ae9739cfdd0c812b50ae97f6e",
+        "seed": 349,
+        "weights": "5299d4127cd3b8ae00d37aba489c0fa6da952ac0ec1ac2c7203282468c5b4ae7"
+      }
+    ],
+    "resources": {
+      "rss": 40689664,
+      "samples": 766,
+      "threads": 4
+    },
+    "status": "COMPLETE",
+    "updates": 0
+  },
+  "summary": [
+    {
+      "arm": "B",
+      "counts": {
+        "C": [
+          286,
+          768
+        ],
+        "C_EXPOSED": [
+          68,
+          192
+        ],
+        "C_UNEXPOSED": [
+          218,
+          576
+        ],
+        "J": [
+          2775,
+          6144
+        ],
+        "J_r0_b0": [
+          563,
+          1536
+        ],
+        "J_r0_b1": [
+          560,
+          1536
+        ],
+        "J_r1_b0": [
+          817,
+          1536
+        ],
+        "J_r1_b1": [
+          835,
+          1536
+        ],
+        "L": [
+          2179,
+          3072
+        ],
+        "T": [
+          4651,
+          6144
+        ],
+        "T_r0_b0": [
+          1070,
+          1536
+        ],
+        "T_r0_b1": [
+          1084,
+          1536
+        ],
+        "T_r1_b0": [
+          1248,
+          1536
+        ],
+        "T_r1_b1": [
+          1249,
+          1536
+        ],
+        "witness_C_first": [
+          9,
+          288
+        ],
+        "witness_J_joint": [
+          4,
+          1920
+        ],
+        "witness_J_reset_invariance": [
+          778,
+          1536
+        ],
+        "witness_L_operand": [
+          241,
+          1920
+        ],
+        "witness_L_operator": [
+          1149,
+          2880
+        ],
+        "witness_L_role": [
+          54,
+          960
+        ],
+        "witness_T_keep_history": [
+          63,
+          960
+        ],
+        "witness_T_reset_change": [
+          145,
+          960
+        ],
+        "witness_T_reset_invariance": [
+          1232,
+          1536
+        ]
+      },
+      "whole": [
+        9891,
+        16128
+      ],
+      "teacher_ce": 0.3112628553093752,
+      "teacher_accuracy": [
+        38012,
+        45312
+      ],
+      "bit_accuracy": [
+        20976,
+        29184
+      ],
+      "verdict": "FAIL_SCOPED"
+    },
+    {
+      "arm": "A",
+      "counts": {
+        "C": [
+          275,
+          768
+        ],
+        "C_EXPOSED": [
+          50,
+          192
+        ],
+        "C_UNEXPOSED": [
+          225,
+          576
+        ],
+        "J": [
+          2235,
+          6144
+        ],
+        "J_r0_b0": [
+          466,
+          1536
+        ],
+        "J_r0_b1": [
+          476,
+          1536
+        ],
+        "J_r1_b0": [
+          652,
+          1536
+        ],
+        "J_r1_b1": [
+          641,
+          1536
+        ],
+        "L": [
+          2186,
+          3072
+        ],
+        "T": [
+          4697,
+          6144
+        ],
+        "T_r0_b0": [
+          1071,
+          1536
+        ],
+        "T_r0_b1": [
+          1103,
+          1536
+        ],
+        "T_r1_b0": [
+          1239,
+          1536
+        ],
+        "T_r1_b1": [
+          1284,
+          1536
+        ],
+        "witness_C_first": [
+          0,
+          288
+        ],
+        "witness_J_joint": [
+          0,
+          1920
+        ],
+        "witness_J_reset_invariance": [
+          612,
+          1536
+        ],
+        "witness_L_operand": [
+          235,
+          1920
+        ],
+        "witness_L_operator": [
+          1196,
+          2880
+        ],
+        "witness_L_role": [
+          62,
+          960
+        ],
+        "witness_T_keep_history": [
+          81,
+          960
+        ],
+        "witness_T_reset_change": [
+          193,
+          960
+        ],
+        "witness_T_reset_invariance": [
+          1237,
+          1536
+        ]
+      },
+      "whole": [
+        9393,
+        16128
+      ],
+      "teacher_ce": 0.3193503993952031,
+      "teacher_accuracy": [
+        37299,
+        45312
+      ],
+      "bit_accuracy": [
+        19802,
+        29184
+      ],
+      "verdict": "FAIL_SCOPED"
+    },
+    {
+      "arm": "R",
+      "counts": {
+        "C": [
+          293,
+          768
+        ],
+        "C_EXPOSED": [
+          63,
+          192
+        ],
+        "C_UNEXPOSED": [
+          230,
+          576
+        ],
+        "J": [
+          2621,
+          6144
+        ],
+        "J_r0_b0": [
+          513,
+          1536
+        ],
+        "J_r0_b1": [
+          520,
+          1536
+        ],
+        "J_r1_b0": [
+          771,
+          1536
+        ],
+        "J_r1_b1": [
+          817,
+          1536
+        ],
+        "L": [
+          2126,
+          3072
+        ],
+        "T": [
+          4685,
+          6144
+        ],
+        "T_r0_b0": [
+          1064,
+          1536
+        ],
+        "T_r0_b1": [
+          1055,
+          1536
+        ],
+        "T_r1_b0": [
+          1289,
+          1536
+        ],
+        "T_r1_b1": [
+          1277,
+          1536
+        ],
+        "witness_C_first": [
+          11,
+          288
+        ],
+        "witness_J_joint": [
+          3,
+          1920
+        ],
+        "witness_J_reset_invariance": [
+          749,
+          1536
+        ],
+        "witness_L_operand": [
+          185,
+          1920
+        ],
+        "witness_L_operator": [
+          1214,
+          2880
+        ],
+        "witness_L_role": [
+          39,
+          960
+        ],
+        "witness_T_keep_history": [
+          49,
+          960
+        ],
+        "witness_T_reset_change": [
+          85,
+          960
+        ],
+        "witness_T_reset_invariance": [
+          1256,
+          1536
+        ]
+      },
+      "whole": [
+        9725,
+        16128
+      ],
+      "teacher_ce": 0.3084743882205018,
+      "teacher_accuracy": [
+        37973,
+        45312
+      ],
+      "bit_accuracy": [
+        20266,
+        29184
+      ],
+      "verdict": "FAIL_SCOPED"
+    }
+  ],
+  "evidence_bytes": {
+    "test": 17466415,
+    "aggregate": 68895415
+  },
+  "scientific_disposition": "AUTHOR_FAIL_SCOPED_ALL_ARMS_PENDING_DISTINCT_ACCEPTANCE",
+  "train_updates": 0,
+  "test_invocations": 1,
+  "automatic_retry": false,
+  "scientific_lineage_mutated": false,
+  "assurance_scope": "Author receipt readback and unchanged independent verifier code; distinct independent raw-evidence adjudication pending. No mechanism attribution or comparative superiority claim."
+}

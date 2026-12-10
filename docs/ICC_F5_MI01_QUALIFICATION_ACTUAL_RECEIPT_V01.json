@@ -1,0 +1,130 @@
+{
+  "operation": "ICC_F5_MI01_BOUNDED_TECHNICAL_QUALIFICATION",
+  "design": "dd9596c49e0563903e863b70cb6c58e159fe5551",
+  "source_commit": "09585c74c7baaa335582419f758f494e7ddfeec2",
+  "manifest_sha256": "782b276f5a1b8f8903d752862a84185d0baed18fa8ec9c39f799badcd01b8ad8",
+  "terminal": {
+    "acked_event_id": 0,
+    "exit_code": 0,
+    "job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+    "node_job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+    "proxy_job_id": "rjob_961631aa44c67d1fa502ec05496b2ed5",
+    "result": {
+      "exit_code": 0,
+      "finished_at_ms": 1796904897788,
+      "job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+      "protocol_version": 1,
+      "state": "SUCCEEDED"
+    },
+    "state": "SUCCEEDED",
+    "terminal": true,
+    "terminal_event_id": 6484,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "{\"counts\": {\"fixture_forwards\": 246, \"fixture_updates\": 12, \"gradient_checks\": 102}, \"elapsed\": 1.0939999999245629, \"fixture_seed\": 907, \"projected_seconds\": {\"acquisition_compute\": 78.37500001990702, \"test_compute\": 7.875000007334165}, \"resource\": {\"rss\": 33521664, \"samples\": 130, \"threads\": 4}, \"scientific_forwards\": 0, \"scientific_models\": 0, \"scientific_rosters\": 0, \"scientific_updates\": 0, \"source\": {\"lc01/model.py\": \"78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5\", \"lc01/qualify_supervised.py\": \"08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6\", \"mi01/custody.py\": \"984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626\", \"mi01/model.py\": \"bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23\", \"mi01/qualification.py\": \"154b1466222ec8ca0b235a2b1b4120db6a0ae28876af1f1fd336e621663e1fcc\", \"mi01/runner.py\": \"996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce\", \"mi01/verifier.py\": \"cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259\"}, \"static\": {\"model_imports\": [\"hashlib\", \"math\", \"numpy\"], \"status\": \"PASS_SCOPED\"}, \"status\": \"PASS_SCOPED\", \"timings\": {\"A\": {\"teacher_free_seconds_per_64\": 0.011750000005122274, \"train_seconds_per_64\": 0.011750000005122274}, \"B\": {\"teacher_free_seconds_per_64\": 0.007750000018859282, \"train_seconds_per_64\": 0.011750000005122274}, \"R\": {\"teacher_free_seconds_per_64\": 0.011750000005122274, \"train_seconds_per_64\": 0.007749999989755452}}}\r\n",
+    "eof": true,
+    "job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+    "next_cursor": 1473,
+    "node_job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+    "proxy_job_id": "rjob_961631aa44c67d1fa502ec05496b2ed5",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+    "next_cursor": 0,
+    "node_job_id": "job_d19c19be26aea8a7151903c82c574d7b",
+    "proxy_job_id": "rjob_961631aa44c67d1fa502ec05496b2ed5",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "qualification_sha256": "90a02409ea718f9eab2f4f9a670cd1cd9aa99cdb2d5aa391296b9ec559163e18",
+  "qualification": {
+    "counts": {
+      "fixture_forwards": 246,
+      "fixture_updates": 12,
+      "gradient_checks": 102
+    },
+    "elapsed": 1.0939999999245629,
+    "fixture_seed": 907,
+    "projected_seconds": {
+      "acquisition_compute": 78.37500001990702,
+      "test_compute": 7.875000007334165
+    },
+    "resource": {
+      "rss": 33521664,
+      "samples": 130,
+      "threads": 4
+    },
+    "scientific_forwards": 0,
+    "scientific_models": 0,
+    "scientific_rosters": 0,
+    "scientific_updates": 0,
+    "source": {
+      "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+      "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+      "mi01/custody.py": "984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626",
+      "mi01/model.py": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23",
+      "mi01/qualification.py": "154b1466222ec8ca0b235a2b1b4120db6a0ae28876af1f1fd336e621663e1fcc",
+      "mi01/runner.py": "996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce",
+      "mi01/verifier.py": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259"
+    },
+    "static": {
+      "model_imports": [
+        "hashlib",
+        "math",
+        "numpy"
+      ],
+      "status": "PASS_SCOPED"
+    },
+    "status": "PASS_SCOPED",
+    "timings": {
+      "A": {
+        "teacher_free_seconds_per_64": 0.011750000005122274,
+        "train_seconds_per_64": 0.011750000005122274
+      },
+      "B": {
+        "teacher_free_seconds_per_64": 0.007750000018859282,
+        "train_seconds_per_64": 0.011750000005122274
+      },
+      "R": {
+        "teacher_free_seconds_per_64": 0.011750000005122274,
+        "train_seconds_per_64": 0.007749999989755452
+      }
+    }
+  },
+  "scope": "non-scientific fixture, sampled trusted assurance; no actual scientific feasibility result"
+}

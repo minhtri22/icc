@@ -1,0 +1,120 @@
+{
+  "design": "dd9596c49e0563903e863b70cb6c58e159fe5551",
+  "design_blob": "97d46bf8da672873f23864cb809e0389c7fab40c",
+  "release": "1b666a3fbc0cddf183cec8ddc479d7bff2003fea",
+  "release_blob": "c2231966a6bfaf64a2518eb250b0a34f820d8131",
+  "authority": "TEST_ONCE",
+  "train_authorized": false,
+  "test_authorized": true,
+  "no_retry": true,
+  "base": {
+    "head_rows": 1773581,
+    "presentations": 350208,
+    "targets": 1013760,
+    "transitions": 16127501,
+    "updates": 5472
+  },
+  "limits": {
+    "updates": 5472,
+    "presentations": 350208,
+    "targets": 1013760,
+    "transitions": 24127488,
+    "head_rows": 2248704
+  },
+  "arms": [
+    "B",
+    "A",
+    "R"
+  ],
+  "seeds": [
+    113,
+    227,
+    349
+  ],
+  "source": {
+    "mi01/model.py": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23",
+    "mi01/custody.py": "984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626",
+    "mi01/verifier.py": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259",
+    "mi01/qualification.py": "154b1466222ec8ca0b235a2b1b4120db6a0ae28876af1f1fd336e621663e1fcc",
+    "mi01/runner.py": "996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "mi01/test_once.py": "df2c0691e65147a3c26c504fcb62f895a2aa8ff6309b4dfbf1f275dbb307e90a"
+  },
+  "source_commit": "2b2db95061b5a572c34e2006eb38d431602b8790",
+  "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+  "acquisition_sha256": "4df6f48848f3b88ca1a9e321d8e425e470d0b662a4cc33442b904c8ce7becd00",
+  "train_audit_sha256": "5e3b842bf1849a206e58ce0a9ac01302471f374df590a048201292a9c68205cd",
+  "custody_sha256": "a4358cbdea5a873f8d13a57920dabbde9b8109c5ef92ffa30c1c39f6457fa369",
+  "roster_sha256": "b5c4d06a13aeaed73bcafa4cd1cd20f6873b447dee699e9c3d8d554000152f2f",
+  "final_seals": [
+    {
+      "arm": "B",
+      "predictions": "28776b4612a226f884ca4c8a9ec786d2c063b5ae8c6f304c86f143881cbe7173",
+      "seed": 113,
+      "step": 608,
+      "weights": "64358828b1b282559d5ba15bb1c4ba496b35a34b4ee7de9413529f08671db733"
+    },
+    {
+      "arm": "A",
+      "predictions": "5b394176f3f20f736fa44e4173dcbf60426e2c00b115e1b981f88d9c33e121d9",
+      "seed": 113,
+      "step": 608,
+      "weights": "39a89b65354f9df05ef7071bb88d42ad747ae2534e3e85bbbc432bf53d5b6ec4"
+    },
+    {
+      "arm": "R",
+      "predictions": "29e2909946dca80ee77e0fa9ac5d4a22f70a47172f6440e33982c3d656eadc13",
+      "seed": 113,
+      "step": 608,
+      "weights": "2c8a587f7fe3c08f9bc8666ef1ec19d197f16462e546f49b379eac5e110d26a9"
+    },
+    {
+      "arm": "B",
+      "predictions": "310cbf5bcbc8bb9f06143f364dce23a7ce8bd64dd965cfd251e58ab1f777d149",
+      "seed": 227,
+      "step": 608,
+      "weights": "e9e3f1918535f0ca195f6e4be20410734437fe2b70feb877bd34a2fa04026513"
+    },
+    {
+      "arm": "A",
+      "predictions": "ce22cd4e65bdf17ff60199284b18b94c86e11e98fd0792dcfd77da3a79c3adc0",
+      "seed": 227,
+      "step": 608,
+      "weights": "4fda21ea5358646fc59f322a100337e690e187108f8c2192358110d29ceb4bae"
+    },
+    {
+      "arm": "R",
+      "predictions": "4ed51b48c6da78aeb64ade2b9e5818d4575b23739d6d8db3996f1398d8977d3a",
+      "seed": 227,
+      "step": 608,
+      "weights": "e78e8d875ef61d35b0fb2660704b1f072180e2fa00d24aab128d3d6417c5190c"
+    },
+    {
+      "arm": "B",
+      "predictions": "1a5f41ad1f62d4dc4a0e0c95fbad2afc95b42f68df6b8efad7e94bf2f9d6c116",
+      "seed": 349,
+      "step": 608,
+      "weights": "6c745c65150c401688686eed0105264ded1450764821b46b358443e4cf5f780d"
+    },
+    {
+      "arm": "A",
+      "predictions": "0687f5f60c8ac915f6cc508a7fdde3db3fca6ff5b1f9ffe37a5a151e5cb8c22e",
+      "seed": 349,
+      "step": 608,
+      "weights": "10f6bc65cc80e6d7e533c650602539ab60e826051ab8890a36b480a238e59038"
+    },
+    {
+      "arm": "R",
+      "predictions": "1c99019a2c72db13cdd87a7eded925929007e9d879f56ebc40f149df899a040c",
+      "seed": 349,
+      "step": 608,
+      "weights": "5299d4127cd3b8ae00d37aba489c0fa6da952ac0ec1ac2c7203282468c5b4ae7"
+    }
+  ],
+  "test_rows": 5376,
+  "teacher_targets_per_model": 15104,
+  "allocation": "diagnostics/ICC_F5_MI01_TEST_V01",
+  "terminal_reserve_seconds": 60,
+  "test_ceiling_seconds": 600
+}

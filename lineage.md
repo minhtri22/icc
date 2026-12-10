@@ -70,3 +70,21 @@ Evidence: [design](docs/ICC_F4_TRANSFER_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V
 | TR01-K11 | UNRESOLVED — architecture superiority, general/cross-domain transfer, population-level effects and physical efficiency. | Single conditional task relation and finite budget; source historical training cost not free. |
 
 TR01 independently accepted and closed scoped with mixed scientific findings. Preserve both A/B, B349 counterexample and all 22 earlier entries. F4 remains OPEN pending Owner exit adjudication; no additional experiment authorized.
+
+## 2026-12-10 — ICC F5 MI01 V02
+
+Evidence: [exact scientific design](docs/ICC_F5_MI01_NATIVE_CAUSAL_TOKEN_COMPUTATION_SCIENTIFIC_DESIGN_V02_VI.md), [acquisition receipt](docs/ICC_F5_MI01_ACQUISITION_ACTUAL_RECEIPT_V01.json), [TEST receipt](docs/ICC_F5_MI01_TEST_ACTUAL_RECEIPT_V01.json), [full raw replay](docs/ICC_F5_MI01_DISTINCT_RAW_REPLAY_ACTUAL_RECEIPT_V01.json), [distinct terminal acceptance and closeout](docs/ICC_F5_MI01_DISTINCT_TERMINAL_ACCEPTANCE_RECEIPT_V01_VI.md). ACCEPTED_SCOPED; H-B/H-A/conventional RNN FAIL_SCOPED. Nine scratch models, three fixed seeds per arm, one V02 split, 5,472 updates; native terminal 6486 (TRAIN), 6488 (TEST), 6490 (raw replay); 7,298 comparisons, zero discrepancies. Trusted scientific execution; no new model run in review.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| MI01-K01 | FAIL_SCOPED — ICC-MI01-B fails the preregistered integrated competence prediction on all three seeds; whole TEST 9,891/16,128 (61.33%). | B1155; fixed raw-token grammar, split, three seeds, eight epochs. Not universal incapacity or architecture inferiority. |
+| MI01-K02 | FAIL_SCOPED — ICC-MI01-A fails the same integrated competence prediction on all three seeds; whole TEST 9,393/16,128 (58.24%). | A1411; same bounded contract. No causal conclusion about additional context parameters. |
+| MI01-K03 | FAIL_SCOPED — Conventional RNN reference also fails integrated competence on all three seeds; whole TEST 9,725/16,128 (60.30%). | R1149 matched comparator; not universal RNN insufficiency or a comparative superiority test. |
+| MI01-K04 | FAIL_SCOPED — None of the nine candidates reaches any of the four final TRAIN family competence thresholds (0/36); integrated acquisition not established. | Failure on observed TRAIN, not solely held-out generalization; does not imply absence of all learning. Capacity, optimization, objective and representation remain confounded. |
+| MI01-K05 | FAIL_SCOPED — None of the nine candidates satisfies the locked causal dependency witness criteria; joint witness triples B 4/1,920, A 0/1,920, R 3/1,920. | Behavioral sensitivity on related deterministic contrasts, not IID trials, causal localization inside the model, or physical information-loss estimate. |
+| MI01-K06 | FAIL_SCOPED — Both exposed and operator-pair unexposed C TEST strata fail the locked competence threshold in every model; B 68/192 and 218/576, A 50/192 and 225/576, R 63/192 and 230/576. | Distinct ordered-pair exposure strata; no causal benefit or harm attributed to exposure. |
+| MI01-K07 | FAIL_SCOPED — Historical utilization from raw tokens fails the locked dependency criterion; KEEP witness correctness B 63/960, A 81/960, R 49/960. | Does not distinguish formation, retention, access or computational use; not a memory capacity theorem. |
+| MI01-K08 | UNRESOLVED — Internal failure mechanism and localization among formation, retention, access, computation, coordination or optimization. | No intervention/causal localization experiment performed; no mechanism selected. |
+| MI01-K09 | UNRESOLVED — Architecture superiority, necessity of dedicated controller and generalization beyond MI01. | Neither superiority nor necessity established; no successor architecture or additional experiment selected. |
+
+MI01 CLOSED_NEGATIVE_SCOPED with distinct terminal acceptance; all 33 prior entries preserved. F5 remains OPEN; F0–F4 CLOSED preserved, F6/F7 UNOPENED. No new scientific execution or architecture selection authorized.

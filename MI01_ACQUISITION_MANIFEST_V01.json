@@ -1,0 +1,43 @@
+{
+  "design": "dd9596c49e0563903e863b70cb6c58e159fe5551",
+  "design_blob": "97d46bf8da672873f23864cb809e0389c7fab40c",
+  "owner": "9e850c9f42c2206f7894b9f6fadcf7cb9516f59f",
+  "source_commit": "09585c74c7baaa335582419f758f494e7ddfeec2",
+  "authority": "ACQUISITION_ONCE",
+  "test_authorized": false,
+  "scientific_execution": true,
+  "fixture_seed": 907,
+  "seeds": [
+    113,
+    227,
+    349
+  ],
+  "arms": [
+    "B",
+    "A",
+    "R"
+  ],
+  "limits": {
+    "updates": 5472,
+    "presentations": 350208,
+    "targets": 1013760,
+    "transitions": 24127488,
+    "head_rows": 2248704
+  },
+  "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+  "source": {
+    "mi01/model.py": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23",
+    "mi01/custody.py": "984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626",
+    "mi01/verifier.py": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259",
+    "mi01/qualification.py": "154b1466222ec8ca0b235a2b1b4120db6a0ae28876af1f1fd336e621663e1fcc",
+    "mi01/runner.py": "996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6"
+  },
+  "qualification_ceiling_seconds": 120,
+  "allocation": "diagnostics/ICC_F5_MI01_ACQUISITION_V01",
+  "no_retry": true,
+  "qualification_path": "diagnostics/ICC_F5_MI01_QUALIFICATION_V01/qualification.json",
+  "qualification_sha256": "90a02409ea718f9eab2f4f9a670cd1cd9aa99cdb2d5aa391296b9ec559163e18",
+  "qualification_receipt_commit": "a9d0666e397a8b3886f8f79cf44923a84473a33b"
+}

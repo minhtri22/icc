@@ -1,0 +1,2163 @@
+{
+  "operation": "ICC_F5_MI01_DISTINCT_RAW_EVIDENCE_REPLAY_COMPLETION",
+  "parent_checkpoint": 56,
+  "date": "2026-12-10",
+  "reviewer_report": "Owner-supplied E01-E09 receipt/witness adjudication; E10 incomplete",
+  "source_commit": "1e5e79ad9adab1ab9f7a6deec5c270a1510e16b5",
+  "source_blob": "9fc4b4346a754518b4f0bf8927cd13a12f8a6d58",
+  "source_sha256": "1d91807920484e2d4da9d3bd3666ecce85fddb0a72cf35e26c3631b004c9cf37",
+  "acquisition_receipt": "c7fd39872cb7e98b778a28ef29229818322aeb1b",
+  "test_receipt": "7abe04ed179b4ae9fd6a71216497764405540292",
+  "native_terminal": {
+    "acked_event_id": 0,
+    "exit_code": 0,
+    "job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+    "node_job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+    "proxy_job_id": "rjob_e0b9fa85d7830615398952deb1c23d49",
+    "result": {
+      "exit_code": 0,
+      "finished_at_ms": 1796909755176,
+      "job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+      "protocol_version": 1,
+      "state": "SUCCEEDED"
+    },
+    "state": "SUCCEEDED",
+    "terminal": true,
+    "terminal_event_id": 6490,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "{\"acquisition_counts\":{\"head_rows\":1773581,\"presentations\":350208,\"targets\":1013760,\"transitions\":16127501,\"updates\":5472},\"aggregate_counts\":{\"head_rows\":2045471,\"presentations\":350208,\"targets\":1013760,\"transitions\":18625055,\"updates\":5472},\"arm_verdicts\":{\"A\":\"FAIL_SCOPED\",\"B\":\"FAIL_SCOPED\",\"R\":\"FAIL_SCOPED\"},\"checks\":{\"comparisons\":7298,\"journal_updates\":5472,\"test_free_panels\":9,\"test_rows_each_mode\":48384,\"test_teacher_panels\":9,\"train_panels\":27,\"train_rows\":131328,\"weight_seals\":27},\"elapsed\":2.702999999979511,\"evidence_bytes\":68895415,\"files\":{\"MI01_TEST_MANIFEST_V01.json\":{\"bytes\":4369,\"sha256\":\"059512cbc36d620c2f8a0015818efbff0f2a803ab830e8bba3e565a7434b4f59\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-113-0.bin\":{\"bytes\":11288,\"sha256\":\"35eeee553a7bb0745937c6e9dcb1149ec4ce39ce7dcb6cd70b103e33bfb510f7\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-113-0.pred.jl\":{\"bytes\":2032713,\"sha256\":\"fa2b99bc190dba2dd60d96b2c17ce303ede062509e2d03810f7aa7a24d48b211\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-113-304.bin\":{\"bytes\":11288,\"sha256\":\"4b98b2a79f3009cb70a26ad7afe5ac20790521cb1d17893f8869df85c7fc7cad\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-113-304.pred.jl\":{\"bytes\":1734213,\"sha256\":\"b62ac03ffac33ac3f72e22ec35387a296cb1ebb022aeeec4e62d4996ca98670a\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-113-608.bin\":{\"bytes\":11288,\"sha256\":\"39a89b65354f9df05ef7071bb88d42ad747ae2534e3e85bbbc432bf53d5b6ec4\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-113-608.pred.jl\":{\"bytes\":1725690,\"sha256\":\"5b394176f3f20f736fa44e4173dcbf60426e2c00b115e1b981f88d9c33e121d9\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-227-0.bin\":{\"bytes\":11288,\"sha256\":\"de7704d78306a49bab0c77d724cc0ed4c2b7d38465ac2f7b50030ea3099ff78b\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-227-0.pred.jl\":{\"bytes\":1900338,\"sha256\":\"2b96997627c92e64c8e699f2076cb5786390b6910a02e0309b84fff3b0da5cf8\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-227-304.bin\":{\"bytes\":11288,\"sha256\":\"0f0a9c20d3c6e46fb2a6ad4425bc54f865da9b6ad9c2eb0e68ad6e83df5edb9c\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-227-304.pred.jl\":{\"bytes\":1733251,\"sha256\":\"933f6bed8773e5af21c68c6407ff0ecbf39dad755ca85c1fb2cd484752980584\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-227-608.bin\":{\"bytes\":11288,\"sha256\":\"4fda21ea5358646fc59f322a100337e690e187108f8c2192358110d29ceb4bae\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-227-608.pred.jl\":{\"bytes\":1728201,\"sha256\":\"ce22cd4e65bdf17ff60199284b18b94c86e11e98fd0792dcfd77da3a79c3adc0\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-349-0.bin\":{\"bytes\":11288,\"sha256\":\"aaff1125f54e48f03e22939da4b39d95c743ac212f5996f893167a5a0985b9d2\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-349-0.pred.jl\":{\"bytes\":1493206,\"sha256\":\"cac1942d9fc0c6c54b7848ebc797f185fef8c08ef39d97643dc10622dd1eb6b2\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-349-304.bin\":{\"bytes\":11288,\"sha256\":\"6c87162ba038e7fefc8dd4b9898824719bc47e64be6cf435996fa9bc23c9f6e1\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-349-304.pred.jl\":{\"bytes\":1724805,\"sha256\":\"d2c52ae8ea29d751e4c235298e45621a5e01f5780587fb3219c753bc25f6cb05\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-349-608.bin\":{\"bytes\":11288,\"sha256\":\"10f6bc65cc80e6d7e533c650602539ab60e826051ab8890a36b480a238e59038\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\A-349-608.pred.jl\":{\"bytes\":1719232,\"sha256\":\"0687f5f60c8ac915f6cc508a7fdde3db3fca6ff5b1f9ffe37a5a151e5cb8c22e\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-113-0.bin\":{\"bytes\":9240,\"sha256\":\"661dc2f42499e98bdf899ee66770d3e5add7a08c8e11099a787ecfb26eb878da\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-113-0.pred.jl\":{\"bytes\":2032713,\"sha256\":\"fa2b99bc190dba2dd60d96b2c17ce303ede062509e2d03810f7aa7a24d48b211\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-113-304.bin\":{\"bytes\":9240,\"sha256\":\"ac9a59ef1514f3c37c40c97dffe636a2e34dc832fdb66c3ffbe3c25c03ec6e89\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-113-304.pred.jl\":{\"bytes\":1747743,\"sha256\":\"739700afc0de15e305b74f99cba68711b479a2bad253fbd966bf453c02601f74\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-113-608.bin\":{\"bytes\":9240,\"sha256\":\"64358828b1b282559d5ba15bb1c4ba496b35a34b4ee7de9413529f08671db733\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-113-608.pred.jl\":{\"bytes\":1738002,\"sha256\":\"28776b4612a226f884ca4c8a9ec786d2c063b5ae8c6f304c86f143881cbe7173\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-227-0.bin\":{\"bytes\":9240,\"sha256\":\"4b6ba972730fb76cdab9b890b2dff3c5c6402a01cd33ab72ca69c971bf8ddfc7\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-227-0.pred.jl\":{\"bytes\":1900338,\"sha256\":\"2b96997627c92e64c8e699f2076cb5786390b6910a02e0309b84fff3b0da5cf8\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-227-304.bin\":{\"bytes\":9240,\"sha256\":\"3076925601f0e5bb2dfd76062a658e5fa2fa1c8c1bfbd2f35ea1627b270982cf\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-227-304.pred.jl\":{\"bytes\":1751315,\"sha256\":\"3bb8f72af6f06a1a06e8d2b1da9333ef5dc71ec7765d6924d2a8fbab7780f3a6\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-227-608.bin\":{\"bytes\":9240,\"sha256\":\"e9e3f1918535f0ca195f6e4be20410734437fe2b70feb877bd34a2fa04026513\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-227-608.pred.jl\":{\"bytes\":1732590,\"sha256\":\"310cbf5bcbc8bb9f06143f364dce23a7ce8bd64dd965cfd251e58ab1f777d149\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-349-0.bin\":{\"bytes\":9240,\"sha256\":\"9b8ee8d992ae38fe349900e97b7c4ea4261c0d8b923c3499884d64d17f6c0de2\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-349-0.pred.jl\":{\"bytes\":1493206,\"sha256\":\"cac1942d9fc0c6c54b7848ebc797f185fef8c08ef39d97643dc10622dd1eb6b2\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-349-304.bin\":{\"bytes\":9240,\"sha256\":\"aa5a99572f5d3f9fc562aad397954697799d5bbff7fb809406a051818748de09\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-349-304.pred.jl\":{\"bytes\":1733626,\"sha256\":\"9c9c6349bda1bd514a2f6162a9cdd3d944358f4e99cb35115027a9f19686607e\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-349-608.bin\":{\"bytes\":9240,\"sha256\":\"6c745c65150c401688686eed0105264ded1450764821b46b358443e4cf5f780d\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\B-349-608.pred.jl\":{\"bytes\":1722709,\"sha256\":\"1a5f41ad1f62d4dc4a0e0c95fbad2afc95b42f68df6b8efad7e94bf2f9d6c116\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-113-0.bin\":{\"bytes\":9192,\"sha256\":\"33e59493ee4fe0ca671a894349e9cd25fe8372942abe0dd6ec21575ec46d2cd4\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-113-0.pred.jl\":{\"bytes\":2152809,\"sha256\":\"5ed98a319c134882d2f9d614a849a474a9b26ba0374d0dabe0f61e05fe20569e\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-113-304.bin\":{\"bytes\":9192,\"sha256\":\"f0e7bb0a252516178f4372196a0dfda897d27602fe3cac136c90bc10151a46cb\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-113-304.pred.jl\":{\"bytes\":1719116,\"sha256\":\"af9b400bcf73bbbab3b7447326a346feef9d8c116301960695579e788afc5319\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-113-608.bin\":{\"bytes\":9192,\"sha256\":\"2c8a587f7fe3c08f9bc8666ef1ec19d197f16462e546f49b379eac5e110d26a9\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-113-608.pred.jl\":{\"bytes\":1714647,\"sha256\":\"29e2909946dca80ee77e0fa9ac5d4a22f70a47172f6440e33982c3d656eadc13\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-227-0.bin\":{\"bytes\":9192,\"sha256\":\"4611422f1e68cc6d47cfac33f12d69958ba4012b8d8bbce60a682f53a521d997\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-227-0.pred.jl\":{\"bytes\":2087694,\"sha256\":\"4adfd5b81dfd812a27ed602956cfa1d8332002638f6be0639bd5068e0f2bb5c3\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-227-304.bin\":{\"bytes\":9192,\"sha256\":\"1bfaf361693b895962334429e76454f96e6effa079f9a26fd28bf8a66196c6b0\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-227-304.pred.jl\":{\"bytes\":1720487,\"sha256\":\"2f0687a4a840899d8eee0cae3596051a6e7a62482572d64f05b932e3a406ea03\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-227-608.bin\":{\"bytes\":9192,\"sha256\":\"e78e8d875ef61d35b0fb2660704b1f072180e2fa00d24aab128d3d6417c5190c\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-227-608.pred.jl\":{\"bytes\":1715680,\"sha256\":\"4ed51b48c6da78aeb64ade2b9e5818d4575b23739d6d8db3996f1398d8977d3a\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-349-0.bin\":{\"bytes\":9192,\"sha256\":\"32298ad78b650b1e19ccd2d315bb869301fb586c7cd8ac893c1f0e2d87efdc05\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-349-0.pred.jl\":{\"bytes\":1572037,\"sha256\":\"9277e1f49761de5aa913aff10ee917fbf80f3c47cc22d2ecc388efec78e256ad\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-349-304.bin\":{\"bytes\":9192,\"sha256\":\"5ee4beca5bd723b6228ae20bac265b3a20b360132e742f4a99bc7320d6eacf4f\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-349-304.pred.jl\":{\"bytes\":1719972,\"sha256\":\"a90557093629e70779bf2cba938e04ba12db05470ccb022950581f406c71d2d2\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-349-608.bin\":{\"bytes\":9192,\"sha256\":\"5299d4127cd3b8ae00d37aba489c0fa6da952ac0ec1ac2c7203282468c5b4ae7\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\R-349-608.pred.jl\":{\"bytes\":1718007,\"sha256\":\"1c99019a2c72db13cdd87a7eded925929007e9d879f56ebc40f149df899a040c\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\acquisition.jl\":{\"bytes\":1265007,\"sha256\":\"1820e1ed707e1425a78d998312028dda780127b5ddb5d06a8dae6dbf3712c897\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\acquisition.json\":{\"bytes\":5481,\"sha256\":\"4df6f48848f3b88ca1a9e321d8e425e470d0b662a4cc33442b904c8ce7becd00\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\custody.json\":{\"bytes\":601,\"sha256\":\"a4358cbdea5a873f8d13a57920dabbde9b8109c5ef92ffa30c1c39f6457fa369\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\private_roster.json\":{\"bytes\":1766245,\"sha256\":\"b5c4d06a13aeaed73bcafa4cd1cd20f6873b447dee699e9c3d8d554000152f2f\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\train.json\":{\"bytes\":353957,\"sha256\":\"5543cd2094fb7ef0d2a13923cd8548c30647d8b6d8a092e8f96d65fbc668801a\"},\"diagnostics\\\\ICC_F5_MI01_ACQUISITION_V01\\\\train_audit.json\":{\"bytes\":5849,\"sha256\":\"5e3b842bf1849a206e58ce0a9ac01302471f374df590a048201292a9c68205cd\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\A-113-608.free.jl\":{\"bytes\":962288,\"sha256\":\"ca31c98afd294a704df29df053821fe162e0b31c62bfcbca11f755317ae5f0c3\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\A-113-608.teacher.jl\":{\"bytes\":899840,\"sha256\":\"7a27fc3cc91091ffecb6640f6d0ab77b858c82f3173def76a3a6d1f68e57187a\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\A-227-608.free.jl\":{\"bytes\":962798,\"sha256\":\"2ae4b650bd8a5b41878353ef568abc9edf9f34f14d929b7b069a87efb79c335b\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\A-227-608.teacher.jl\":{\"bytes\":902374,\"sha256\":\"bbe5aa3349da17408b8d319adaa1058e3a2a7036317e2d04f27cc1c9d69314a2\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\A-349-608.free.jl\":{\"bytes\":958810,\"sha256\":\"4ca4357c5d9527332608f458511f5c7ecdfdf35b10a06f5d56ac73c790364b8f\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\A-349-608.teacher.jl\":{\"bytes\":896888,\"sha256\":\"59bbb3e45e43a83ea1d5f6ebf2cee9491ed4f24a0aac3a25ddf15a1060af0019\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\B-113-608.free.jl\":{\"bytes\":968595,\"sha256\":\"256eebbd682e09b0750d3baf701af05a8924c608b3db05cf21abc524f1c26c31\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\B-113-608.teacher.jl\":{\"bytes\":906305,\"sha256\":\"aa60da4a399ac7625fd86cdfc1fec6eb650b5bcdf47b78f2c7ff061383dd0237\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\B-227-608.free.jl\":{\"bytes\":965158,\"sha256\":\"1438015ac8c3318cedbf1f66b467dbcb058897f81312281e4330c3f5dd89ed5d\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\B-227-608.teacher.jl\":{\"bytes\":905153,\"sha256\":\"45e07205611b1c4018d8c068b5893bbe61b81bcf4d54c9a053c6fe43fccbd3e6\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\B-349-608.free.jl\":{\"bytes\":960854,\"sha256\":\"2ef297a30193d1b0560b83336c158324114b92f735a2fa308c9b969a6ca8ce40\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\B-349-608.teacher.jl\":{\"bytes\":898171,\"sha256\":\"1ccb805427ed4e0cf4b438ce2a28ed82f8a215b2090e9adbe6b3a0b589d341b4\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\R-113-608.free.jl\":{\"bytes\":956664,\"sha256\":\"1e5ea2295ec7ca24d29bc3b015b3094d5b110555ca66e80af93843f7655b316a\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\R-113-608.teacher.jl\":{\"bytes\":894302,\"sha256\":\"57a509aaa8ab050449efec366d83a578889ef1922370e1b439bbe64d6365a3ab\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\R-227-608.free.jl\":{\"bytes\":957518,\"sha256\":\"75391aff45d5ec76d5ae211c767bd4d3d76aefa6f5e7826d96c3f9e862c76395\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\R-227-608.teacher.jl\":{\"bytes\":894876,\"sha256\":\"213b513394ca94af656a24be17084122c6db907dbeb877bdc5700480b6bd8e20\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\R-349-608.free.jl\":{\"bytes\":958146,\"sha256\":\"2d7e3b19cd38c8fee477895a253609266df8e103b21b4cb12d4980fabb108e7e\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\R-349-608.teacher.jl\":{\"bytes\":896579,\"sha256\":\"5ad8bfc88e8f79705bc0fadb6f73774571cc9a0ae9739cfdd0c812b50ae97f6e\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\free.json\":{\"bytes\":2243,\"sha256\":\"ca0f8bd901dd8a14002dac8a35def30ea6b6011b7e67a7a8603b886e45e291e9\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\prompts.json\":{\"bytes\":322305,\"sha256\":\"caa63b3408f06ab1a384fff79909251bfcdb6759cd6456c18a699f2b7daa65da\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\release.json\":{\"bytes\":691,\"sha256\":\"86e4d1a55e41757f9add5c80b0672ad4aa9a94cd1d820057c6e282e4ff53b402\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\teacher.json\":{\"bytes\":383425,\"sha256\":\"8d129687d9ddecd63c992d1dda4e32f7653b729887a61dfc1e8452351eaf7e55\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\teacher.json.receipt\":{\"bytes\":2254,\"sha256\":\"dd852d400262c36e141d02476ba4f1a4a5633737d5501f4bbfb09d39f6ca48ec\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\terminal.json\":{\"bytes\":210,\"sha256\":\"5d22da98b29320ad05fdf187af709d221f21bf923e755a22f5fea15832831559\"},\"diagnostics\\\\ICC_F5_MI01_TEST_V01\\\\test_result.json\":{\"bytes\":9968,\"sha256\":\"70dc1e1479d2b8d1e7c1e5b4bb727610f709b8815a06c0f95ded5f8fdfdfa0a7\"},\"lc01\\\\model.py\":{\"bytes\":5311,\"sha256\":\"78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5\"},\"lc01\\\\qualify_supervised.py\":{\"bytes\":16899,\"sha256\":\"08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6\"},\"mi01\\\\custody.py\":{\"bytes\":3436,\"sha256\":\"984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626\"},\"mi01\\\\model.py\":{\"bytes\":9053,\"sha256\":\"bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23\"},\"mi01\\\\qualification.py\":{\"bytes\":5330,\"sha256\":\"154b1466222ec8ca0b235a2b1b4120db6a0ae28876af1f1fd336e621663e1fcc\"},\"mi01\\\\runner.py\":{\"bytes\":15539,\"sha256\":\"996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce\"},\"mi01\\\\test_once.py\":{\"bytes\":13219,\"sha256\":\"df2c0691e65147a3c26c504fcb62f895a2aa8ff6309b4dfbf1f275dbb307e90a\"},\"mi01\\\\verifier.py\":{\"bytes\":9060,\"sha256\":\"cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259\"}},\"final_train_criteria_pass\":0,\"issues\":[],\"issues_count\":0,\"optimizer_updates\":0,\"roster_rows\":10240,\"scientific_model_invocations\":0,\"seed_verdicts\":{\"A-113-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"A-227-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"FAIL_SCOPED\"},\"A-349-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"B-113-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"B-227-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"B-349-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"R-113-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"R-227-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"},\"R-349-608\":{\"acquisition\":\"NOT_ESTABLISHED\",\"competence\":\"FAIL_SCOPED\",\"joint\":\"FAIL_SCOPED\",\"regression\":\"PASS_SCOPED\"}},\"status\":\"PASS_SCOPED\",\"test_counts\":{\"head_rows\":271890,\"transitions\":2497554},\"test_criteria_pass\":0,\"test_criteria_total\":207,\"test_scores\":{\"A-113-608\":{\"bit_correct\":6356,\"bit_targets\":9728,\"strict\":{\"C\":[88,256],\"C_EXPOSED\":[12,64],\"C_UNEXPOSED\":[76,192],\"J\":[669,2048],\"J_r0_b0\":[140,512],\"J_r0_b1\":[146,512],\"J_r1_b0\":[201,512],\"J_r1_b1\":[182,512],\"L\":[726,1024],\"T\":[1572,2048],\"T_r0_b0\":[359,512],\"T_r0_b1\":[367,512],\"T_r1_b0\":[418,512],\"T_r1_b1\":[428,512],\"witness_C_first\":[0,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[185,512],\"witness_L_operand\":[76,640],\"witness_L_operator\":[395,960],\"witness_L_role\":[21,320],\"witness_T_keep_history\":[27,320],\"witness_T_reset_change\":[67,320],\"witness_T_reset_invariance\":[414,512]},\"teacher_ce\":0.3198219968631901,\"teacher_correct\":12370,\"teacher_targets\":15104},\"A-227-608\":{\"bit_correct\":6509,\"bit_targets\":9728,\"strict\":{\"C\":[92,256],\"C_EXPOSED\":[20,64],\"C_UNEXPOSED\":[72,192],\"J\":[543,2048],\"J_r0_b0\":[109,512],\"J_r0_b1\":[113,512],\"J_r1_b0\":[162,512],\"J_r1_b1\":[159,512],\"L\":[741,1024],\"T\":[1530,2048],\"T_r0_b0\":[352,512],\"T_r0_b1\":[361,512],\"T_r1_b0\":[403,512],\"T_r1_b1\":[414,512],\"witness_C_first\":[0,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[151,512],\"witness_L_operand\":[97,640],\"witness_L_operator\":[413,960],\"witness_L_role\":[17,320],\"witness_T_keep_history\":[19,320],\"witness_T_reset_change\":[56,320],\"witness_T_reset_invariance\":[398,512]},\"teacher_ce\":0.3352935621558543,\"teacher_correct\":12150,\"teacher_targets\":15104},\"A-349-608\":{\"bit_correct\":6937,\"bit_targets\":9728,\"strict\":{\"C\":[95,256],\"C_EXPOSED\":[18,64],\"C_UNEXPOSED\":[77,192],\"J\":[1023,2048],\"J_r0_b0\":[217,512],\"J_r0_b1\":[217,512],\"J_r1_b0\":[289,512],\"J_r1_b1\":[300,512],\"L\":[719,1024],\"T\":[1595,2048],\"T_r0_b0\":[360,512],\"T_r0_b1\":[375,512],\"T_r1_b0\":[418,512],\"T_r1_b1\":[442,512],\"witness_C_first\":[0,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[276,512],\"witness_L_operand\":[62,640],\"witness_L_operator\":[388,960],\"witness_L_role\":[24,320],\"witness_T_keep_history\":[35,320],\"witness_T_reset_change\":[70,320],\"witness_T_reset_invariance\":[425,512]},\"teacher_ce\":0.3029356391665648,\"teacher_correct\":12779,\"teacher_targets\":15104},\"B-113-608\":{\"bit_correct\":6925,\"bit_targets\":9728,\"strict\":{\"C\":[98,256],\"C_EXPOSED\":[22,64],\"C_UNEXPOSED\":[76,192],\"J\":[889,2048],\"J_r0_b0\":[161,512],\"J_r0_b1\":[156,512],\"J_r1_b0\":[292,512],\"J_r1_b1\":[280,512],\"L\":[732,1024],\"T\":[1550,2048],\"T_r0_b0\":[358,512],\"T_r0_b1\":[364,512],\"T_r1_b0\":[412,512],\"T_r1_b1\":[416,512],\"witness_C_first\":[0,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[266,512],\"witness_L_operand\":[101,640],\"witness_L_operator\":[373,960],\"witness_L_role\":[22,320],\"witness_T_keep_history\":[31,320],\"witness_T_reset_change\":[63,320],\"witness_T_reset_invariance\":[406,512]},\"teacher_ce\":0.31038594682165127,\"teacher_correct\":12694,\"teacher_targets\":15104},\"B-227-608\":{\"bit_correct\":6683,\"bit_targets\":9728,\"strict\":{\"C\":[89,256],\"C_EXPOSED\":[25,64],\"C_UNEXPOSED\":[64,192],\"J\":[746,2048],\"J_r0_b0\":[168,512],\"J_r0_b1\":[166,512],\"J_r1_b0\":[203,512],\"J_r1_b1\":[209,512],\"L\":[723,1024],\"T\":[1575,2048],\"T_r0_b0\":[357,512],\"T_r0_b1\":[357,512],\"T_r1_b0\":[428,512],\"T_r1_b1\":[433,512],\"witness_C_first\":[0,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[196,512],\"witness_L_operand\":[75,640],\"witness_L_operator\":[370,960],\"witness_L_role\":[18,320],\"witness_T_keep_history\":[17,320],\"witness_T_reset_change\":[60,320],\"witness_T_reset_invariance\":[426,512]},\"teacher_ce\":0.33119257007512776,\"teacher_correct\":12240,\"teacher_targets\":15104},\"B-349-608\":{\"bit_correct\":7368,\"bit_targets\":9728,\"strict\":{\"C\":[99,256],\"C_EXPOSED\":[21,64],\"C_UNEXPOSED\":[78,192],\"J\":[1140,2048],\"J_r0_b0\":[234,512],\"J_r0_b1\":[238,512],\"J_r1_b0\":[322,512],\"J_r1_b1\":[346,512],\"L\":[724,1024],\"T\":[1526,2048],\"T_r0_b0\":[355,512],\"T_r0_b1\":[363,512],\"T_r1_b0\":[408,512],\"T_r1_b1\":[400,512],\"witness_C_first\":[9,96],\"witness_J_joint\":[4,640],\"witness_J_reset_invariance\":[316,512],\"witness_L_operand\":[65,640],\"witness_L_operator\":[406,960],\"witness_L_role\":[14,320],\"witness_T_keep_history\":[15,320],\"witness_T_reset_change\":[22,320],\"witness_T_reset_invariance\":[400,512]},\"teacher_ce\":0.29221004903134656,\"teacher_correct\":13078,\"teacher_targets\":15104},\"R-113-608\":{\"bit_correct\":6621,\"bit_targets\":9728,\"strict\":{\"C\":[92,256],\"C_EXPOSED\":[16,64],\"C_UNEXPOSED\":[76,192],\"J\":[803,2048],\"J_r0_b0\":[175,512],\"J_r0_b1\":[162,512],\"J_r1_b0\":[232,512],\"J_r1_b1\":[234,512],\"L\":[722,1024],\"T\":[1589,2048],\"T_r0_b0\":[359,512],\"T_r0_b1\":[356,512],\"T_r1_b0\":[445,512],\"T_r1_b1\":[429,512],\"witness_C_first\":[5,96],\"witness_J_joint\":[3,640],\"witness_J_reset_invariance\":[212,512],\"witness_L_operand\":[87,640],\"witness_L_operator\":[405,960],\"witness_L_role\":[9,320],\"witness_T_keep_history\":[31,320],\"witness_T_reset_change\":[71,320],\"witness_T_reset_invariance\":[428,512]},\"teacher_ce\":0.31572518486791973,\"teacher_correct\":12605,\"teacher_targets\":15104},\"R-227-608\":{\"bit_correct\":6495,\"bit_targets\":9728,\"strict\":{\"C\":[99,256],\"C_EXPOSED\":[22,64],\"C_UNEXPOSED\":[77,192],\"J\":[636,2048],\"J_r0_b0\":[96,512],\"J_r0_b1\":[124,512],\"J_r1_b0\":[180,512],\"J_r1_b1\":[236,512],\"L\":[693,1024],\"T\":[1584,2048],\"T_r0_b0\":[351,512],\"T_r0_b1\":[349,512],\"T_r1_b0\":[436,512],\"T_r1_b1\":[448,512],\"witness_C_first\":[0,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[192,512],\"witness_L_operand\":[42,640],\"witness_L_operator\":[372,960],\"witness_L_role\":[10,320],\"witness_T_keep_history\":[10,320],\"witness_T_reset_change\":[3,320],\"witness_T_reset_invariance\":[431,512]},\"teacher_ce\":0.32692984301630207,\"teacher_correct\":12418,\"teacher_targets\":15104},\"R-349-608\":{\"bit_correct\":7150,\"bit_targets\":9728,\"strict\":{\"C\":[102,256],\"C_EXPOSED\":[25,64],\"C_UNEXPOSED\":[77,192],\"J\":[1182,2048],\"J_r0_b0\":[242,512],\"J_r0_b1\":[234,512],\"J_r1_b0\":[359,512],\"J_r1_b1\":[347,512],\"L\":[711,1024],\"T\":[1512,2048],\"T_r0_b0\":[354,512],\"T_r0_b1\":[350,512],\"T_r1_b0\":[408,512],\"T_r1_b1\":[400,512],\"witness_C_first\":[6,96],\"witness_J_joint\":[0,640],\"witness_J_reset_invariance\":[345,512],\"witness_L_operand\":[56,640],\"witness_L_operator\":[437,960],\"witness_L_role\":[20,320],\"witness_T_keep_history\":[8,320],\"witness_T_reset_change\":[11,320],\"witness_T_reset_invariance\":[397,512]},\"teacher_ce\":0.28276813677728374,\"teacher_correct\":12950,\"teacher_targets\":15104}},\"train_criteria_pass\":0,\"train_scores\":{\"A-113-0\":{\"bit_correct\":3363,\"bit_targets\":9216,\"strict\":{\"C\":[74,256],\"J\":[112,2048],\"L\":[47,512],\"T\":[251,2048]},\"teacher_ce\":1.0672121731256632,\"teacher_correct\":5486,\"teacher_targets\":14080},\"A-113-304\":{\"bit_correct\":6293,\"bit_targets\":9216,\"strict\":{\"C\":[98,256],\"J\":[698,2048],\"L\":[366,512],\"T\":[1543,2048]},\"teacher_ce\":0.35544218522239635,\"teacher_correct\":11337,\"teacher_targets\":14080},\"A-113-608\":{\"bit_correct\":5995,\"bit_targets\":9216,\"strict\":{\"C\":[92,256],\"J\":[656,2048],\"L\":[360,512],\"T\":[1580,2048]},\"teacher_ce\":0.31911927992274997,\"teacher_correct\":11495,\"teacher_targets\":14080},\"A-227-0\":{\"bit_correct\":4102,\"bit_targets\":9216,\"strict\":{\"C\":[54,256],\"J\":[86,2048],\"L\":[5,512],\"T\":[12,2048]},\"teacher_ce\":1.0409998783078633,\"teacher_correct\":6772,\"teacher_targets\":14080},\"A-227-304\":{\"bit_correct\":6265,\"bit_targets\":9216,\"strict\":{\"C\":[104,256],\"J\":[784,2048],\"L\":[350,512],\"T\":[1535,2048]},\"teacher_ce\":0.3719098936292567,\"teacher_correct\":11300,\"teacher_targets\":14080},\"A-227-608\":{\"bit_correct\":6126,\"bit_targets\":9216,\"strict\":{\"C\":[103,256],\"J\":[533,2048],\"L\":[359,512],\"T\":[1529,2048]},\"teacher_ce\":0.3345181705342635,\"teacher_correct\":11274,\"teacher_targets\":14080},\"A-349-0\":{\"bit_correct\":1576,\"bit_targets\":9216,\"strict\":{\"C\":[0,256],\"J\":[25,2048],\"L\":[110,512],\"T\":[402,2048]},\"teacher_ce\":1.0892704110550433,\"teacher_correct\":5092,\"teacher_targets\":14080},\"A-349-304\":{\"bit_correct\":6274,\"bit_targets\":9216,\"strict\":{\"C\":[110,256],\"J\":[720,2048],\"L\":[357,512],\"T\":[1498,2048]},\"teacher_ce\":0.35524805698139816,\"teacher_correct\":11323,\"teacher_targets\":14080},\"A-349-608\":{\"bit_correct\":6613,\"bit_targets\":9216,\"strict\":{\"C\":[105,256],\"J\":[1049,2048],\"L\":[355,512],\"T\":[1588,2048]},\"teacher_ce\":0.2972364360162443,\"teacher_correct\":11958,\"teacher_targets\":14080},\"B-113-0\":{\"bit_correct\":3363,\"bit_targets\":9216,\"strict\":{\"C\":[74,256],\"J\":[112,2048],\"L\":[47,512],\"T\":[251,2048]},\"teacher_ce\":1.0672121731256632,\"teacher_correct\":5486,\"teacher_targets\":14080},\"B-113-304\":{\"bit_correct\":6353,\"bit_targets\":9216,\"strict\":{\"C\":[98,256],\"J\":[757,2048],\"L\":[364,512],\"T\":[1546,2048]},\"teacher_ce\":0.3573873545736595,\"teacher_correct\":11319,\"teacher_targets\":14080},\"B-113-608\":{\"bit_correct\":6579,\"bit_targets\":9216,\"strict\":{\"C\":[97,256],\"J\":[883,2048],\"L\":[361,512],\"T\":[1575,2048]},\"teacher_ce\":0.31070986715118243,\"teacher_correct\":11830,\"teacher_targets\":14080},\"B-227-0\":{\"bit_correct\":4102,\"bit_targets\":9216,\"strict\":{\"C\":[54,256],\"J\":[86,2048],\"L\":[5,512],\"T\":[12,2048]},\"teacher_ce\":1.0409998783078633,\"teacher_correct\":6772,\"teacher_targets\":14080},\"B-227-304\":{\"bit_correct\":6257,\"bit_targets\":9216,\"strict\":{\"C\":[100,256],\"J\":[784,2048],\"L\":[348,512],\"T\":[1537,2048]},\"teacher_ce\":0.36658099868917715,\"teacher_correct\":11294,\"teacher_targets\":14080},\"B-227-608\":{\"bit_correct\":6328,\"bit_targets\":9216,\"strict\":{\"C\":[104,256],\"J\":[741,2048],\"L\":[360,512],\"T\":[1574,2048]},\"teacher_ce\":0.3311849647740045,\"teacher_correct\":11384,\"teacher_targets\":14080},\"B-349-0\":{\"bit_correct\":1576,\"bit_targets\":9216,\"strict\":{\"C\":[0,256],\"J\":[25,2048],\"L\":[110,512],\"T\":[402,2048]},\"teacher_ce\":1.0892704110550433,\"teacher_correct\":5092,\"teacher_targets\":14080},\"B-349-304\":{\"bit_correct\":6341,\"bit_targets\":9216,\"strict\":{\"C\":[101,256],\"J\":[741,2048],\"L\":[359,512],\"T\":[1554,2048]},\"teacher_ce\":0.36208622088879705,\"teacher_correct\":11298,\"teacher_targets\":14080},\"B-349-608\":{\"bit_correct\":7034,\"bit_targets\":9216,\"strict\":{\"C\":[116,256],\"J\":[1140,2048],\"L\":[363,512],\"T\":[1528,2048]},\"teacher_ce\":0.2856901075260652,\"teacher_correct\":12245,\"teacher_targets\":14080},\"R-113-0\":{\"bit_correct\":3732,\"bit_targets\":9216,\"strict\":{\"C\":[0,256],\"J\":[0,2048],\"L\":[0,512],\"T\":[0,2048]},\"teacher_ce\":1.1739460839012341,\"teacher_correct\":3732,\"teacher_targets\":14080},\"R-113-304\":{\"bit_correct\":6269,\"bit_targets\":9216,\"strict\":{\"C\":[126,256],\"J\":[784,2048],\"L\":[359,512],\"T\":[1515,2048]},\"teacher_ce\":0.3483987839313584,\"teacher_correct\":11321,\"teacher_targets\":14080},\"R-113-608\":{\"bit_correct\":6326,\"bit_targets\":9216,\"strict\":{\"C\":[119,256],\"J\":[816,2048],\"L\":[360,512],\"T\":[1585,2048]},\"teacher_ce\":0.30996393255671173,\"teacher_correct\":11793,\"teacher_targets\":14080},\"R-227-0\":{\"bit_correct\":5648,\"bit_targets\":9216,\"strict\":{\"C\":[0,256],\"J\":[546,2048],\"L\":[0,512],\"T\":[0,2048]},\"teacher_ce\":1.0802507992683608,\"teacher_correct\":7203,\"teacher_targets\":14080},\"R-227-304\":{\"bit_correct\":6256,\"bit_targets\":9216,\"strict\":{\"C\":[91,256],\"J\":[659,2048],\"L\":[354,512],\"T\":[1549,2048]},\"teacher_ce\":0.34982218461245485,\"teacher_correct\":11351,\"teacher_targets\":14080},\"R-227-608\":{\"bit_correct\":6228,\"bit_targets\":9216,\"strict\":{\"C\":[112,256],\"J\":[664,2048],\"L\":[356,512],\"T\":[1579,2048]},\"teacher_ce\":0.323244051727179,\"teacher_correct\":11624,\"teacher_targets\":14080},\"R-349-0\":{\"bit_correct\":2216,\"bit_targets\":9216,\"strict\":{\"C\":[0,256],\"J\":[59,2048],\"L\":[99,512],\"T\":[228,2048]},\"teacher_ce\":1.1117132835184078,\"teacher_correct\":5034,\"teacher_targets\":14080},\"R-349-304\":{\"bit_correct\":6267,\"bit_targets\":9216,\"strict\":{\"C\":[107,256],\"J\":[633,2048],\"L\":[347,512],\"T\":[1472,2048]},\"teacher_ce\":0.3496999436632429,\"teacher_correct\":11340,\"teacher_targets\":14080},\"R-349-608\":{\"bit_correct\":6822,\"bit_targets\":9216,\"strict\":{\"C\":[113,256],\"J\":[1174,2048],\"L\":[353,512],\"T\":[1512,2048]},\"teacher_ce\":0.276044214131439,\"teacher_correct\":12100,\"teacher_targets\":14080}},\"witness_counts\":{\"C_first\":96,\"J_joint\":640,\"J_reset_invariance\":512,\"L_operand\":640,\"L_operator\":960,\"L_role\":320,\"T_keep_history\":320,\"T_reset_change\":320,\"T_reset_invariance\":512}}\r\n",
+    "eof": true,
+    "job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+    "next_cursor": 27592,
+    "node_job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+    "proxy_job_id": "rjob_e0b9fa85d7830615398952deb1c23d49",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+    "next_cursor": 0,
+    "node_job_id": "job_21e40764a1cf2be63fcddb4861d17c66",
+    "proxy_job_id": "rjob_e0b9fa85d7830615398952deb1c23d49",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "replay": {
+    "acquisition_counts": {
+      "head_rows": 1773581,
+      "presentations": 350208,
+      "targets": 1013760,
+      "transitions": 16127501,
+      "updates": 5472
+    },
+    "aggregate_counts": {
+      "head_rows": 2045471,
+      "presentations": 350208,
+      "targets": 1013760,
+      "transitions": 18625055,
+      "updates": 5472
+    },
+    "arm_verdicts": {
+      "A": "FAIL_SCOPED",
+      "B": "FAIL_SCOPED",
+      "R": "FAIL_SCOPED"
+    },
+    "checks": {
+      "comparisons": 7298,
+      "journal_updates": 5472,
+      "test_free_panels": 9,
+      "test_rows_each_mode": 48384,
+      "test_teacher_panels": 9,
+      "train_panels": 27,
+      "train_rows": 131328,
+      "weight_seals": 27
+    },
+    "elapsed": 2.702999999979511,
+    "evidence_bytes": 68895415,
+    "files": {
+      "MI01_TEST_MANIFEST_V01.json": {
+        "bytes": 4369,
+        "sha256": "059512cbc36d620c2f8a0015818efbff0f2a803ab830e8bba3e565a7434b4f59"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-113-0.bin": {
+        "bytes": 11288,
+        "sha256": "35eeee553a7bb0745937c6e9dcb1149ec4ce39ce7dcb6cd70b103e33bfb510f7"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-113-0.pred.jl": {
+        "bytes": 2032713,
+        "sha256": "fa2b99bc190dba2dd60d96b2c17ce303ede062509e2d03810f7aa7a24d48b211"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-113-304.bin": {
+        "bytes": 11288,
+        "sha256": "4b98b2a79f3009cb70a26ad7afe5ac20790521cb1d17893f8869df85c7fc7cad"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-113-304.pred.jl": {
+        "bytes": 1734213,
+        "sha256": "b62ac03ffac33ac3f72e22ec35387a296cb1ebb022aeeec4e62d4996ca98670a"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-113-608.bin": {
+        "bytes": 11288,
+        "sha256": "39a89b65354f9df05ef7071bb88d42ad747ae2534e3e85bbbc432bf53d5b6ec4"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-113-608.pred.jl": {
+        "bytes": 1725690,
+        "sha256": "5b394176f3f20f736fa44e4173dcbf60426e2c00b115e1b981f88d9c33e121d9"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-227-0.bin": {
+        "bytes": 11288,
+        "sha256": "de7704d78306a49bab0c77d724cc0ed4c2b7d38465ac2f7b50030ea3099ff78b"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-227-0.pred.jl": {
+        "bytes": 1900338,
+        "sha256": "2b96997627c92e64c8e699f2076cb5786390b6910a02e0309b84fff3b0da5cf8"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-227-304.bin": {
+        "bytes": 11288,
+        "sha256": "0f0a9c20d3c6e46fb2a6ad4425bc54f865da9b6ad9c2eb0e68ad6e83df5edb9c"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-227-304.pred.jl": {
+        "bytes": 1733251,
+        "sha256": "933f6bed8773e5af21c68c6407ff0ecbf39dad755ca85c1fb2cd484752980584"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-227-608.bin": {
+        "bytes": 11288,
+        "sha256": "4fda21ea5358646fc59f322a100337e690e187108f8c2192358110d29ceb4bae"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-227-608.pred.jl": {
+        "bytes": 1728201,
+        "sha256": "ce22cd4e65bdf17ff60199284b18b94c86e11e98fd0792dcfd77da3a79c3adc0"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-349-0.bin": {
+        "bytes": 11288,
+        "sha256": "aaff1125f54e48f03e22939da4b39d95c743ac212f5996f893167a5a0985b9d2"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-349-0.pred.jl": {
+        "bytes": 1493206,
+        "sha256": "cac1942d9fc0c6c54b7848ebc797f185fef8c08ef39d97643dc10622dd1eb6b2"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-349-304.bin": {
+        "bytes": 11288,
+        "sha256": "6c87162ba038e7fefc8dd4b9898824719bc47e64be6cf435996fa9bc23c9f6e1"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-349-304.pred.jl": {
+        "bytes": 1724805,
+        "sha256": "d2c52ae8ea29d751e4c235298e45621a5e01f5780587fb3219c753bc25f6cb05"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-349-608.bin": {
+        "bytes": 11288,
+        "sha256": "10f6bc65cc80e6d7e533c650602539ab60e826051ab8890a36b480a238e59038"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\A-349-608.pred.jl": {
+        "bytes": 1719232,
+        "sha256": "0687f5f60c8ac915f6cc508a7fdde3db3fca6ff5b1f9ffe37a5a151e5cb8c22e"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-113-0.bin": {
+        "bytes": 9240,
+        "sha256": "661dc2f42499e98bdf899ee66770d3e5add7a08c8e11099a787ecfb26eb878da"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-113-0.pred.jl": {
+        "bytes": 2032713,
+        "sha256": "fa2b99bc190dba2dd60d96b2c17ce303ede062509e2d03810f7aa7a24d48b211"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-113-304.bin": {
+        "bytes": 9240,
+        "sha256": "ac9a59ef1514f3c37c40c97dffe636a2e34dc832fdb66c3ffbe3c25c03ec6e89"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-113-304.pred.jl": {
+        "bytes": 1747743,
+        "sha256": "739700afc0de15e305b74f99cba68711b479a2bad253fbd966bf453c02601f74"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-113-608.bin": {
+        "bytes": 9240,
+        "sha256": "64358828b1b282559d5ba15bb1c4ba496b35a34b4ee7de9413529f08671db733"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-113-608.pred.jl": {
+        "bytes": 1738002,
+        "sha256": "28776b4612a226f884ca4c8a9ec786d2c063b5ae8c6f304c86f143881cbe7173"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-227-0.bin": {
+        "bytes": 9240,
+        "sha256": "4b6ba972730fb76cdab9b890b2dff3c5c6402a01cd33ab72ca69c971bf8ddfc7"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-227-0.pred.jl": {
+        "bytes": 1900338,
+        "sha256": "2b96997627c92e64c8e699f2076cb5786390b6910a02e0309b84fff3b0da5cf8"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-227-304.bin": {
+        "bytes": 9240,
+        "sha256": "3076925601f0e5bb2dfd76062a658e5fa2fa1c8c1bfbd2f35ea1627b270982cf"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-227-304.pred.jl": {
+        "bytes": 1751315,
+        "sha256": "3bb8f72af6f06a1a06e8d2b1da9333ef5dc71ec7765d6924d2a8fbab7780f3a6"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-227-608.bin": {
+        "bytes": 9240,
+        "sha256": "e9e3f1918535f0ca195f6e4be20410734437fe2b70feb877bd34a2fa04026513"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-227-608.pred.jl": {
+        "bytes": 1732590,
+        "sha256": "310cbf5bcbc8bb9f06143f364dce23a7ce8bd64dd965cfd251e58ab1f777d149"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-349-0.bin": {
+        "bytes": 9240,
+        "sha256": "9b8ee8d992ae38fe349900e97b7c4ea4261c0d8b923c3499884d64d17f6c0de2"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-349-0.pred.jl": {
+        "bytes": 1493206,
+        "sha256": "cac1942d9fc0c6c54b7848ebc797f185fef8c08ef39d97643dc10622dd1eb6b2"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-349-304.bin": {
+        "bytes": 9240,
+        "sha256": "aa5a99572f5d3f9fc562aad397954697799d5bbff7fb809406a051818748de09"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-349-304.pred.jl": {
+        "bytes": 1733626,
+        "sha256": "9c9c6349bda1bd514a2f6162a9cdd3d944358f4e99cb35115027a9f19686607e"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-349-608.bin": {
+        "bytes": 9240,
+        "sha256": "6c745c65150c401688686eed0105264ded1450764821b46b358443e4cf5f780d"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\B-349-608.pred.jl": {
+        "bytes": 1722709,
+        "sha256": "1a5f41ad1f62d4dc4a0e0c95fbad2afc95b42f68df6b8efad7e94bf2f9d6c116"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-113-0.bin": {
+        "bytes": 9192,
+        "sha256": "33e59493ee4fe0ca671a894349e9cd25fe8372942abe0dd6ec21575ec46d2cd4"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-113-0.pred.jl": {
+        "bytes": 2152809,
+        "sha256": "5ed98a319c134882d2f9d614a849a474a9b26ba0374d0dabe0f61e05fe20569e"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-113-304.bin": {
+        "bytes": 9192,
+        "sha256": "f0e7bb0a252516178f4372196a0dfda897d27602fe3cac136c90bc10151a46cb"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-113-304.pred.jl": {
+        "bytes": 1719116,
+        "sha256": "af9b400bcf73bbbab3b7447326a346feef9d8c116301960695579e788afc5319"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-113-608.bin": {
+        "bytes": 9192,
+        "sha256": "2c8a587f7fe3c08f9bc8666ef1ec19d197f16462e546f49b379eac5e110d26a9"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-113-608.pred.jl": {
+        "bytes": 1714647,
+        "sha256": "29e2909946dca80ee77e0fa9ac5d4a22f70a47172f6440e33982c3d656eadc13"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-227-0.bin": {
+        "bytes": 9192,
+        "sha256": "4611422f1e68cc6d47cfac33f12d69958ba4012b8d8bbce60a682f53a521d997"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-227-0.pred.jl": {
+        "bytes": 2087694,
+        "sha256": "4adfd5b81dfd812a27ed602956cfa1d8332002638f6be0639bd5068e0f2bb5c3"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-227-304.bin": {
+        "bytes": 9192,
+        "sha256": "1bfaf361693b895962334429e76454f96e6effa079f9a26fd28bf8a66196c6b0"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-227-304.pred.jl": {
+        "bytes": 1720487,
+        "sha256": "2f0687a4a840899d8eee0cae3596051a6e7a62482572d64f05b932e3a406ea03"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-227-608.bin": {
+        "bytes": 9192,
+        "sha256": "e78e8d875ef61d35b0fb2660704b1f072180e2fa00d24aab128d3d6417c5190c"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-227-608.pred.jl": {
+        "bytes": 1715680,
+        "sha256": "4ed51b48c6da78aeb64ade2b9e5818d4575b23739d6d8db3996f1398d8977d3a"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-349-0.bin": {
+        "bytes": 9192,
+        "sha256": "32298ad78b650b1e19ccd2d315bb869301fb586c7cd8ac893c1f0e2d87efdc05"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-349-0.pred.jl": {
+        "bytes": 1572037,
+        "sha256": "9277e1f49761de5aa913aff10ee917fbf80f3c47cc22d2ecc388efec78e256ad"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-349-304.bin": {
+        "bytes": 9192,
+        "sha256": "5ee4beca5bd723b6228ae20bac265b3a20b360132e742f4a99bc7320d6eacf4f"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-349-304.pred.jl": {
+        "bytes": 1719972,
+        "sha256": "a90557093629e70779bf2cba938e04ba12db05470ccb022950581f406c71d2d2"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-349-608.bin": {
+        "bytes": 9192,
+        "sha256": "5299d4127cd3b8ae00d37aba489c0fa6da952ac0ec1ac2c7203282468c5b4ae7"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\R-349-608.pred.jl": {
+        "bytes": 1718007,
+        "sha256": "1c99019a2c72db13cdd87a7eded925929007e9d879f56ebc40f149df899a040c"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\acquisition.jl": {
+        "bytes": 1265007,
+        "sha256": "1820e1ed707e1425a78d998312028dda780127b5ddb5d06a8dae6dbf3712c897"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\acquisition.json": {
+        "bytes": 5481,
+        "sha256": "4df6f48848f3b88ca1a9e321d8e425e470d0b662a4cc33442b904c8ce7becd00"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\custody.json": {
+        "bytes": 601,
+        "sha256": "a4358cbdea5a873f8d13a57920dabbde9b8109c5ef92ffa30c1c39f6457fa369"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\private_roster.json": {
+        "bytes": 1766245,
+        "sha256": "b5c4d06a13aeaed73bcafa4cd1cd20f6873b447dee699e9c3d8d554000152f2f"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\train.json": {
+        "bytes": 353957,
+        "sha256": "5543cd2094fb7ef0d2a13923cd8548c30647d8b6d8a092e8f96d65fbc668801a"
+      },
+      "diagnostics\\ICC_F5_MI01_ACQUISITION_V01\\train_audit.json": {
+        "bytes": 5849,
+        "sha256": "5e3b842bf1849a206e58ce0a9ac01302471f374df590a048201292a9c68205cd"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\A-113-608.free.jl": {
+        "bytes": 962288,
+        "sha256": "ca31c98afd294a704df29df053821fe162e0b31c62bfcbca11f755317ae5f0c3"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\A-113-608.teacher.jl": {
+        "bytes": 899840,
+        "sha256": "7a27fc3cc91091ffecb6640f6d0ab77b858c82f3173def76a3a6d1f68e57187a"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\A-227-608.free.jl": {
+        "bytes": 962798,
+        "sha256": "2ae4b650bd8a5b41878353ef568abc9edf9f34f14d929b7b069a87efb79c335b"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\A-227-608.teacher.jl": {
+        "bytes": 902374,
+        "sha256": "bbe5aa3349da17408b8d319adaa1058e3a2a7036317e2d04f27cc1c9d69314a2"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\A-349-608.free.jl": {
+        "bytes": 958810,
+        "sha256": "4ca4357c5d9527332608f458511f5c7ecdfdf35b10a06f5d56ac73c790364b8f"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\A-349-608.teacher.jl": {
+        "bytes": 896888,
+        "sha256": "59bbb3e45e43a83ea1d5f6ebf2cee9491ed4f24a0aac3a25ddf15a1060af0019"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\B-113-608.free.jl": {
+        "bytes": 968595,
+        "sha256": "256eebbd682e09b0750d3baf701af05a8924c608b3db05cf21abc524f1c26c31"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\B-113-608.teacher.jl": {
+        "bytes": 906305,
+        "sha256": "aa60da4a399ac7625fd86cdfc1fec6eb650b5bcdf47b78f2c7ff061383dd0237"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\B-227-608.free.jl": {
+        "bytes": 965158,
+        "sha256": "1438015ac8c3318cedbf1f66b467dbcb058897f81312281e4330c3f5dd89ed5d"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\B-227-608.teacher.jl": {
+        "bytes": 905153,
+        "sha256": "45e07205611b1c4018d8c068b5893bbe61b81bcf4d54c9a053c6fe43fccbd3e6"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\B-349-608.free.jl": {
+        "bytes": 960854,
+        "sha256": "2ef297a30193d1b0560b83336c158324114b92f735a2fa308c9b969a6ca8ce40"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\B-349-608.teacher.jl": {
+        "bytes": 898171,
+        "sha256": "1ccb805427ed4e0cf4b438ce2a28ed82f8a215b2090e9adbe6b3a0b589d341b4"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\R-113-608.free.jl": {
+        "bytes": 956664,
+        "sha256": "1e5ea2295ec7ca24d29bc3b015b3094d5b110555ca66e80af93843f7655b316a"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\R-113-608.teacher.jl": {
+        "bytes": 894302,
+        "sha256": "57a509aaa8ab050449efec366d83a578889ef1922370e1b439bbe64d6365a3ab"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\R-227-608.free.jl": {
+        "bytes": 957518,
+        "sha256": "75391aff45d5ec76d5ae211c767bd4d3d76aefa6f5e7826d96c3f9e862c76395"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\R-227-608.teacher.jl": {
+        "bytes": 894876,
+        "sha256": "213b513394ca94af656a24be17084122c6db907dbeb877bdc5700480b6bd8e20"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\R-349-608.free.jl": {
+        "bytes": 958146,
+        "sha256": "2d7e3b19cd38c8fee477895a253609266df8e103b21b4cb12d4980fabb108e7e"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\R-349-608.teacher.jl": {
+        "bytes": 896579,
+        "sha256": "5ad8bfc88e8f79705bc0fadb6f73774571cc9a0ae9739cfdd0c812b50ae97f6e"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\free.json": {
+        "bytes": 2243,
+        "sha256": "ca0f8bd901dd8a14002dac8a35def30ea6b6011b7e67a7a8603b886e45e291e9"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\prompts.json": {
+        "bytes": 322305,
+        "sha256": "caa63b3408f06ab1a384fff79909251bfcdb6759cd6456c18a699f2b7daa65da"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\release.json": {
+        "bytes": 691,
+        "sha256": "86e4d1a55e41757f9add5c80b0672ad4aa9a94cd1d820057c6e282e4ff53b402"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\teacher.json": {
+        "bytes": 383425,
+        "sha256": "8d129687d9ddecd63c992d1dda4e32f7653b729887a61dfc1e8452351eaf7e55"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\teacher.json.receipt": {
+        "bytes": 2254,
+        "sha256": "dd852d400262c36e141d02476ba4f1a4a5633737d5501f4bbfb09d39f6ca48ec"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\terminal.json": {
+        "bytes": 210,
+        "sha256": "5d22da98b29320ad05fdf187af709d221f21bf923e755a22f5fea15832831559"
+      },
+      "diagnostics\\ICC_F5_MI01_TEST_V01\\test_result.json": {
+        "bytes": 9968,
+        "sha256": "70dc1e1479d2b8d1e7c1e5b4bb727610f709b8815a06c0f95ded5f8fdfdfa0a7"
+      },
+      "lc01\\model.py": {
+        "bytes": 5311,
+        "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5"
+      },
+      "lc01\\qualify_supervised.py": {
+        "bytes": 16899,
+        "sha256": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6"
+      },
+      "mi01\\custody.py": {
+        "bytes": 3436,
+        "sha256": "984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626"
+      },
+      "mi01\\model.py": {
+        "bytes": 9053,
+        "sha256": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23"
+      },
+      "mi01\\qualification.py": {
+        "bytes": 5330,
+        "sha256": "154b1466222ec8ca0b235a2b1b4120db6a0ae28876af1f1fd336e621663e1fcc"
+      },
+      "mi01\\runner.py": {
+        "bytes": 15539,
+        "sha256": "996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce"
+      },
+      "mi01\\test_once.py": {
+        "bytes": 13219,
+        "sha256": "df2c0691e65147a3c26c504fcb62f895a2aa8ff6309b4dfbf1f275dbb307e90a"
+      },
+      "mi01\\verifier.py": {
+        "bytes": 9060,
+        "sha256": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259"
+      }
+    },
+    "final_train_criteria_pass": 0,
+    "issues": [],
+    "issues_count": 0,
+    "optimizer_updates": 0,
+    "roster_rows": 10240,
+    "scientific_model_invocations": 0,
+    "seed_verdicts": {
+      "A-113-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "A-227-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "FAIL_SCOPED"
+      },
+      "A-349-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "B-113-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "B-227-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "B-349-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "R-113-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "R-227-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      },
+      "R-349-608": {
+        "acquisition": "NOT_ESTABLISHED",
+        "competence": "FAIL_SCOPED",
+        "joint": "FAIL_SCOPED",
+        "regression": "PASS_SCOPED"
+      }
+    },
+    "status": "PASS_SCOPED",
+    "test_counts": {
+      "head_rows": 271890,
+      "transitions": 2497554
+    },
+    "test_criteria_pass": 0,
+    "test_criteria_total": 207,
+    "test_scores": {
+      "A-113-608": {
+        "bit_correct": 6356,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            88,
+            256
+          ],
+          "C_EXPOSED": [
+            12,
+            64
+          ],
+          "C_UNEXPOSED": [
+            76,
+            192
+          ],
+          "J": [
+            669,
+            2048
+          ],
+          "J_r0_b0": [
+            140,
+            512
+          ],
+          "J_r0_b1": [
+            146,
+            512
+          ],
+          "J_r1_b0": [
+            201,
+            512
+          ],
+          "J_r1_b1": [
+            182,
+            512
+          ],
+          "L": [
+            726,
+            1024
+          ],
+          "T": [
+            1572,
+            2048
+          ],
+          "T_r0_b0": [
+            359,
+            512
+          ],
+          "T_r0_b1": [
+            367,
+            512
+          ],
+          "T_r1_b0": [
+            418,
+            512
+          ],
+          "T_r1_b1": [
+            428,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            185,
+            512
+          ],
+          "witness_L_operand": [
+            76,
+            640
+          ],
+          "witness_L_operator": [
+            395,
+            960
+          ],
+          "witness_L_role": [
+            21,
+            320
+          ],
+          "witness_T_keep_history": [
+            27,
+            320
+          ],
+          "witness_T_reset_change": [
+            67,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            414,
+            512
+          ]
+        },
+        "teacher_ce": 0.3198219968631901,
+        "teacher_correct": 12370,
+        "teacher_targets": 15104
+      },
+      "A-227-608": {
+        "bit_correct": 6509,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            92,
+            256
+          ],
+          "C_EXPOSED": [
+            20,
+            64
+          ],
+          "C_UNEXPOSED": [
+            72,
+            192
+          ],
+          "J": [
+            543,
+            2048
+          ],
+          "J_r0_b0": [
+            109,
+            512
+          ],
+          "J_r0_b1": [
+            113,
+            512
+          ],
+          "J_r1_b0": [
+            162,
+            512
+          ],
+          "J_r1_b1": [
+            159,
+            512
+          ],
+          "L": [
+            741,
+            1024
+          ],
+          "T": [
+            1530,
+            2048
+          ],
+          "T_r0_b0": [
+            352,
+            512
+          ],
+          "T_r0_b1": [
+            361,
+            512
+          ],
+          "T_r1_b0": [
+            403,
+            512
+          ],
+          "T_r1_b1": [
+            414,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            151,
+            512
+          ],
+          "witness_L_operand": [
+            97,
+            640
+          ],
+          "witness_L_operator": [
+            413,
+            960
+          ],
+          "witness_L_role": [
+            17,
+            320
+          ],
+          "witness_T_keep_history": [
+            19,
+            320
+          ],
+          "witness_T_reset_change": [
+            56,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            398,
+            512
+          ]
+        },
+        "teacher_ce": 0.3352935621558543,
+        "teacher_correct": 12150,
+        "teacher_targets": 15104
+      },
+      "A-349-608": {
+        "bit_correct": 6937,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            95,
+            256
+          ],
+          "C_EXPOSED": [
+            18,
+            64
+          ],
+          "C_UNEXPOSED": [
+            77,
+            192
+          ],
+          "J": [
+            1023,
+            2048
+          ],
+          "J_r0_b0": [
+            217,
+            512
+          ],
+          "J_r0_b1": [
+            217,
+            512
+          ],
+          "J_r1_b0": [
+            289,
+            512
+          ],
+          "J_r1_b1": [
+            300,
+            512
+          ],
+          "L": [
+            719,
+            1024
+          ],
+          "T": [
+            1595,
+            2048
+          ],
+          "T_r0_b0": [
+            360,
+            512
+          ],
+          "T_r0_b1": [
+            375,
+            512
+          ],
+          "T_r1_b0": [
+            418,
+            512
+          ],
+          "T_r1_b1": [
+            442,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            276,
+            512
+          ],
+          "witness_L_operand": [
+            62,
+            640
+          ],
+          "witness_L_operator": [
+            388,
+            960
+          ],
+          "witness_L_role": [
+            24,
+            320
+          ],
+          "witness_T_keep_history": [
+            35,
+            320
+          ],
+          "witness_T_reset_change": [
+            70,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            425,
+            512
+          ]
+        },
+        "teacher_ce": 0.3029356391665648,
+        "teacher_correct": 12779,
+        "teacher_targets": 15104
+      },
+      "B-113-608": {
+        "bit_correct": 6925,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            98,
+            256
+          ],
+          "C_EXPOSED": [
+            22,
+            64
+          ],
+          "C_UNEXPOSED": [
+            76,
+            192
+          ],
+          "J": [
+            889,
+            2048
+          ],
+          "J_r0_b0": [
+            161,
+            512
+          ],
+          "J_r0_b1": [
+            156,
+            512
+          ],
+          "J_r1_b0": [
+            292,
+            512
+          ],
+          "J_r1_b1": [
+            280,
+            512
+          ],
+          "L": [
+            732,
+            1024
+          ],
+          "T": [
+            1550,
+            2048
+          ],
+          "T_r0_b0": [
+            358,
+            512
+          ],
+          "T_r0_b1": [
+            364,
+            512
+          ],
+          "T_r1_b0": [
+            412,
+            512
+          ],
+          "T_r1_b1": [
+            416,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            266,
+            512
+          ],
+          "witness_L_operand": [
+            101,
+            640
+          ],
+          "witness_L_operator": [
+            373,
+            960
+          ],
+          "witness_L_role": [
+            22,
+            320
+          ],
+          "witness_T_keep_history": [
+            31,
+            320
+          ],
+          "witness_T_reset_change": [
+            63,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            406,
+            512
+          ]
+        },
+        "teacher_ce": 0.31038594682165127,
+        "teacher_correct": 12694,
+        "teacher_targets": 15104
+      },
+      "B-227-608": {
+        "bit_correct": 6683,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            89,
+            256
+          ],
+          "C_EXPOSED": [
+            25,
+            64
+          ],
+          "C_UNEXPOSED": [
+            64,
+            192
+          ],
+          "J": [
+            746,
+            2048
+          ],
+          "J_r0_b0": [
+            168,
+            512
+          ],
+          "J_r0_b1": [
+            166,
+            512
+          ],
+          "J_r1_b0": [
+            203,
+            512
+          ],
+          "J_r1_b1": [
+            209,
+            512
+          ],
+          "L": [
+            723,
+            1024
+          ],
+          "T": [
+            1575,
+            2048
+          ],
+          "T_r0_b0": [
+            357,
+            512
+          ],
+          "T_r0_b1": [
+            357,
+            512
+          ],
+          "T_r1_b0": [
+            428,
+            512
+          ],
+          "T_r1_b1": [
+            433,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            196,
+            512
+          ],
+          "witness_L_operand": [
+            75,
+            640
+          ],
+          "witness_L_operator": [
+            370,
+            960
+          ],
+          "witness_L_role": [
+            18,
+            320
+          ],
+          "witness_T_keep_history": [
+            17,
+            320
+          ],
+          "witness_T_reset_change": [
+            60,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            426,
+            512
+          ]
+        },
+        "teacher_ce": 0.33119257007512776,
+        "teacher_correct": 12240,
+        "teacher_targets": 15104
+      },
+      "B-349-608": {
+        "bit_correct": 7368,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            99,
+            256
+          ],
+          "C_EXPOSED": [
+            21,
+            64
+          ],
+          "C_UNEXPOSED": [
+            78,
+            192
+          ],
+          "J": [
+            1140,
+            2048
+          ],
+          "J_r0_b0": [
+            234,
+            512
+          ],
+          "J_r0_b1": [
+            238,
+            512
+          ],
+          "J_r1_b0": [
+            322,
+            512
+          ],
+          "J_r1_b1": [
+            346,
+            512
+          ],
+          "L": [
+            724,
+            1024
+          ],
+          "T": [
+            1526,
+            2048
+          ],
+          "T_r0_b0": [
+            355,
+            512
+          ],
+          "T_r0_b1": [
+            363,
+            512
+          ],
+          "T_r1_b0": [
+            408,
+            512
+          ],
+          "T_r1_b1": [
+            400,
+            512
+          ],
+          "witness_C_first": [
+            9,
+            96
+          ],
+          "witness_J_joint": [
+            4,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            316,
+            512
+          ],
+          "witness_L_operand": [
+            65,
+            640
+          ],
+          "witness_L_operator": [
+            406,
+            960
+          ],
+          "witness_L_role": [
+            14,
+            320
+          ],
+          "witness_T_keep_history": [
+            15,
+            320
+          ],
+          "witness_T_reset_change": [
+            22,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            400,
+            512
+          ]
+        },
+        "teacher_ce": 0.29221004903134656,
+        "teacher_correct": 13078,
+        "teacher_targets": 15104
+      },
+      "R-113-608": {
+        "bit_correct": 6621,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            92,
+            256
+          ],
+          "C_EXPOSED": [
+            16,
+            64
+          ],
+          "C_UNEXPOSED": [
+            76,
+            192
+          ],
+          "J": [
+            803,
+            2048
+          ],
+          "J_r0_b0": [
+            175,
+            512
+          ],
+          "J_r0_b1": [
+            162,
+            512
+          ],
+          "J_r1_b0": [
+            232,
+            512
+          ],
+          "J_r1_b1": [
+            234,
+            512
+          ],
+          "L": [
+            722,
+            1024
+          ],
+          "T": [
+            1589,
+            2048
+          ],
+          "T_r0_b0": [
+            359,
+            512
+          ],
+          "T_r0_b1": [
+            356,
+            512
+          ],
+          "T_r1_b0": [
+            445,
+            512
+          ],
+          "T_r1_b1": [
+            429,
+            512
+          ],
+          "witness_C_first": [
+            5,
+            96
+          ],
+          "witness_J_joint": [
+            3,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            212,
+            512
+          ],
+          "witness_L_operand": [
+            87,
+            640
+          ],
+          "witness_L_operator": [
+            405,
+            960
+          ],
+          "witness_L_role": [
+            9,
+            320
+          ],
+          "witness_T_keep_history": [
+            31,
+            320
+          ],
+          "witness_T_reset_change": [
+            71,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            428,
+            512
+          ]
+        },
+        "teacher_ce": 0.31572518486791973,
+        "teacher_correct": 12605,
+        "teacher_targets": 15104
+      },
+      "R-227-608": {
+        "bit_correct": 6495,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            99,
+            256
+          ],
+          "C_EXPOSED": [
+            22,
+            64
+          ],
+          "C_UNEXPOSED": [
+            77,
+            192
+          ],
+          "J": [
+            636,
+            2048
+          ],
+          "J_r0_b0": [
+            96,
+            512
+          ],
+          "J_r0_b1": [
+            124,
+            512
+          ],
+          "J_r1_b0": [
+            180,
+            512
+          ],
+          "J_r1_b1": [
+            236,
+            512
+          ],
+          "L": [
+            693,
+            1024
+          ],
+          "T": [
+            1584,
+            2048
+          ],
+          "T_r0_b0": [
+            351,
+            512
+          ],
+          "T_r0_b1": [
+            349,
+            512
+          ],
+          "T_r1_b0": [
+            436,
+            512
+          ],
+          "T_r1_b1": [
+            448,
+            512
+          ],
+          "witness_C_first": [
+            0,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            192,
+            512
+          ],
+          "witness_L_operand": [
+            42,
+            640
+          ],
+          "witness_L_operator": [
+            372,
+            960
+          ],
+          "witness_L_role": [
+            10,
+            320
+          ],
+          "witness_T_keep_history": [
+            10,
+            320
+          ],
+          "witness_T_reset_change": [
+            3,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            431,
+            512
+          ]
+        },
+        "teacher_ce": 0.32692984301630207,
+        "teacher_correct": 12418,
+        "teacher_targets": 15104
+      },
+      "R-349-608": {
+        "bit_correct": 7150,
+        "bit_targets": 9728,
+        "strict": {
+          "C": [
+            102,
+            256
+          ],
+          "C_EXPOSED": [
+            25,
+            64
+          ],
+          "C_UNEXPOSED": [
+            77,
+            192
+          ],
+          "J": [
+            1182,
+            2048
+          ],
+          "J_r0_b0": [
+            242,
+            512
+          ],
+          "J_r0_b1": [
+            234,
+            512
+          ],
+          "J_r1_b0": [
+            359,
+            512
+          ],
+          "J_r1_b1": [
+            347,
+            512
+          ],
+          "L": [
+            711,
+            1024
+          ],
+          "T": [
+            1512,
+            2048
+          ],
+          "T_r0_b0": [
+            354,
+            512
+          ],
+          "T_r0_b1": [
+            350,
+            512
+          ],
+          "T_r1_b0": [
+            408,
+            512
+          ],
+          "T_r1_b1": [
+            400,
+            512
+          ],
+          "witness_C_first": [
+            6,
+            96
+          ],
+          "witness_J_joint": [
+            0,
+            640
+          ],
+          "witness_J_reset_invariance": [
+            345,
+            512
+          ],
+          "witness_L_operand": [
+            56,
+            640
+          ],
+          "witness_L_operator": [
+            437,
+            960
+          ],
+          "witness_L_role": [
+            20,
+            320
+          ],
+          "witness_T_keep_history": [
+            8,
+            320
+          ],
+          "witness_T_reset_change": [
+            11,
+            320
+          ],
+          "witness_T_reset_invariance": [
+            397,
+            512
+          ]
+        },
+        "teacher_ce": 0.28276813677728374,
+        "teacher_correct": 12950,
+        "teacher_targets": 15104
+      }
+    },
+    "train_criteria_pass": 0,
+    "train_scores": {
+      "A-113-0": {
+        "bit_correct": 3363,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            74,
+            256
+          ],
+          "J": [
+            112,
+            2048
+          ],
+          "L": [
+            47,
+            512
+          ],
+          "T": [
+            251,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0672121731256632,
+        "teacher_correct": 5486,
+        "teacher_targets": 14080
+      },
+      "A-113-304": {
+        "bit_correct": 6293,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            98,
+            256
+          ],
+          "J": [
+            698,
+            2048
+          ],
+          "L": [
+            366,
+            512
+          ],
+          "T": [
+            1543,
+            2048
+          ]
+        },
+        "teacher_ce": 0.35544218522239635,
+        "teacher_correct": 11337,
+        "teacher_targets": 14080
+      },
+      "A-113-608": {
+        "bit_correct": 5995,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            92,
+            256
+          ],
+          "J": [
+            656,
+            2048
+          ],
+          "L": [
+            360,
+            512
+          ],
+          "T": [
+            1580,
+            2048
+          ]
+        },
+        "teacher_ce": 0.31911927992274997,
+        "teacher_correct": 11495,
+        "teacher_targets": 14080
+      },
+      "A-227-0": {
+        "bit_correct": 4102,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            54,
+            256
+          ],
+          "J": [
+            86,
+            2048
+          ],
+          "L": [
+            5,
+            512
+          ],
+          "T": [
+            12,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0409998783078633,
+        "teacher_correct": 6772,
+        "teacher_targets": 14080
+      },
+      "A-227-304": {
+        "bit_correct": 6265,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            104,
+            256
+          ],
+          "J": [
+            784,
+            2048
+          ],
+          "L": [
+            350,
+            512
+          ],
+          "T": [
+            1535,
+            2048
+          ]
+        },
+        "teacher_ce": 0.3719098936292567,
+        "teacher_correct": 11300,
+        "teacher_targets": 14080
+      },
+      "A-227-608": {
+        "bit_correct": 6126,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            103,
+            256
+          ],
+          "J": [
+            533,
+            2048
+          ],
+          "L": [
+            359,
+            512
+          ],
+          "T": [
+            1529,
+            2048
+          ]
+        },
+        "teacher_ce": 0.3345181705342635,
+        "teacher_correct": 11274,
+        "teacher_targets": 14080
+      },
+      "A-349-0": {
+        "bit_correct": 1576,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            0,
+            256
+          ],
+          "J": [
+            25,
+            2048
+          ],
+          "L": [
+            110,
+            512
+          ],
+          "T": [
+            402,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0892704110550433,
+        "teacher_correct": 5092,
+        "teacher_targets": 14080
+      },
+      "A-349-304": {
+        "bit_correct": 6274,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            110,
+            256
+          ],
+          "J": [
+            720,
+            2048
+          ],
+          "L": [
+            357,
+            512
+          ],
+          "T": [
+            1498,
+            2048
+          ]
+        },
+        "teacher_ce": 0.35524805698139816,
+        "teacher_correct": 11323,
+        "teacher_targets": 14080
+      },
+      "A-349-608": {
+        "bit_correct": 6613,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            105,
+            256
+          ],
+          "J": [
+            1049,
+            2048
+          ],
+          "L": [
+            355,
+            512
+          ],
+          "T": [
+            1588,
+            2048
+          ]
+        },
+        "teacher_ce": 0.2972364360162443,
+        "teacher_correct": 11958,
+        "teacher_targets": 14080
+      },
+      "B-113-0": {
+        "bit_correct": 3363,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            74,
+            256
+          ],
+          "J": [
+            112,
+            2048
+          ],
+          "L": [
+            47,
+            512
+          ],
+          "T": [
+            251,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0672121731256632,
+        "teacher_correct": 5486,
+        "teacher_targets": 14080
+      },
+      "B-113-304": {
+        "bit_correct": 6353,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            98,
+            256
+          ],
+          "J": [
+            757,
+            2048
+          ],
+          "L": [
+            364,
+            512
+          ],
+          "T": [
+            1546,
+            2048
+          ]
+        },
+        "teacher_ce": 0.3573873545736595,
+        "teacher_correct": 11319,
+        "teacher_targets": 14080
+      },
+      "B-113-608": {
+        "bit_correct": 6579,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            97,
+            256
+          ],
+          "J": [
+            883,
+            2048
+          ],
+          "L": [
+            361,
+            512
+          ],
+          "T": [
+            1575,
+            2048
+          ]
+        },
+        "teacher_ce": 0.31070986715118243,
+        "teacher_correct": 11830,
+        "teacher_targets": 14080
+      },
+      "B-227-0": {
+        "bit_correct": 4102,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            54,
+            256
+          ],
+          "J": [
+            86,
+            2048
+          ],
+          "L": [
+            5,
+            512
+          ],
+          "T": [
+            12,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0409998783078633,
+        "teacher_correct": 6772,
+        "teacher_targets": 14080
+      },
+      "B-227-304": {
+        "bit_correct": 6257,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            100,
+            256
+          ],
+          "J": [
+            784,
+            2048
+          ],
+          "L": [
+            348,
+            512
+          ],
+          "T": [
+            1537,
+            2048
+          ]
+        },
+        "teacher_ce": 0.36658099868917715,
+        "teacher_correct": 11294,
+        "teacher_targets": 14080
+      },
+      "B-227-608": {
+        "bit_correct": 6328,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            104,
+            256
+          ],
+          "J": [
+            741,
+            2048
+          ],
+          "L": [
+            360,
+            512
+          ],
+          "T": [
+            1574,
+            2048
+          ]
+        },
+        "teacher_ce": 0.3311849647740045,
+        "teacher_correct": 11384,
+        "teacher_targets": 14080
+      },
+      "B-349-0": {
+        "bit_correct": 1576,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            0,
+            256
+          ],
+          "J": [
+            25,
+            2048
+          ],
+          "L": [
+            110,
+            512
+          ],
+          "T": [
+            402,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0892704110550433,
+        "teacher_correct": 5092,
+        "teacher_targets": 14080
+      },
+      "B-349-304": {
+        "bit_correct": 6341,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            101,
+            256
+          ],
+          "J": [
+            741,
+            2048
+          ],
+          "L": [
+            359,
+            512
+          ],
+          "T": [
+            1554,
+            2048
+          ]
+        },
+        "teacher_ce": 0.36208622088879705,
+        "teacher_correct": 11298,
+        "teacher_targets": 14080
+      },
+      "B-349-608": {
+        "bit_correct": 7034,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            116,
+            256
+          ],
+          "J": [
+            1140,
+            2048
+          ],
+          "L": [
+            363,
+            512
+          ],
+          "T": [
+            1528,
+            2048
+          ]
+        },
+        "teacher_ce": 0.2856901075260652,
+        "teacher_correct": 12245,
+        "teacher_targets": 14080
+      },
+      "R-113-0": {
+        "bit_correct": 3732,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            0,
+            256
+          ],
+          "J": [
+            0,
+            2048
+          ],
+          "L": [
+            0,
+            512
+          ],
+          "T": [
+            0,
+            2048
+          ]
+        },
+        "teacher_ce": 1.1739460839012341,
+        "teacher_correct": 3732,
+        "teacher_targets": 14080
+      },
+      "R-113-304": {
+        "bit_correct": 6269,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            126,
+            256
+          ],
+          "J": [
+            784,
+            2048
+          ],
+          "L": [
+            359,
+            512
+          ],
+          "T": [
+            1515,
+            2048
+          ]
+        },
+        "teacher_ce": 0.3483987839313584,
+        "teacher_correct": 11321,
+        "teacher_targets": 14080
+      },
+      "R-113-608": {
+        "bit_correct": 6326,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            119,
+            256
+          ],
+          "J": [
+            816,
+            2048
+          ],
+          "L": [
+            360,
+            512
+          ],
+          "T": [
+            1585,
+            2048
+          ]
+        },
+        "teacher_ce": 0.30996393255671173,
+        "teacher_correct": 11793,
+        "teacher_targets": 14080
+      },
+      "R-227-0": {
+        "bit_correct": 5648,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            0,
+            256
+          ],
+          "J": [
+            546,
+            2048
+          ],
+          "L": [
+            0,
+            512
+          ],
+          "T": [
+            0,
+            2048
+          ]
+        },
+        "teacher_ce": 1.0802507992683608,
+        "teacher_correct": 7203,
+        "teacher_targets": 14080
+      },
+      "R-227-304": {
+        "bit_correct": 6256,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            91,
+            256
+          ],
+          "J": [
+            659,
+            2048
+          ],
+          "L": [
+            354,
+            512
+          ],
+          "T": [
+            1549,
+            2048
+          ]
+        },
+        "teacher_ce": 0.34982218461245485,
+        "teacher_correct": 11351,
+        "teacher_targets": 14080
+      },
+      "R-227-608": {
+        "bit_correct": 6228,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            112,
+            256
+          ],
+          "J": [
+            664,
+            2048
+          ],
+          "L": [
+            356,
+            512
+          ],
+          "T": [
+            1579,
+            2048
+          ]
+        },
+        "teacher_ce": 0.323244051727179,
+        "teacher_correct": 11624,
+        "teacher_targets": 14080
+      },
+      "R-349-0": {
+        "bit_correct": 2216,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            0,
+            256
+          ],
+          "J": [
+            59,
+            2048
+          ],
+          "L": [
+            99,
+            512
+          ],
+          "T": [
+            228,
+            2048
+          ]
+        },
+        "teacher_ce": 1.1117132835184078,
+        "teacher_correct": 5034,
+        "teacher_targets": 14080
+      },
+      "R-349-304": {
+        "bit_correct": 6267,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            107,
+            256
+          ],
+          "J": [
+            633,
+            2048
+          ],
+          "L": [
+            347,
+            512
+          ],
+          "T": [
+            1472,
+            2048
+          ]
+        },
+        "teacher_ce": 0.3496999436632429,
+        "teacher_correct": 11340,
+        "teacher_targets": 14080
+      },
+      "R-349-608": {
+        "bit_correct": 6822,
+        "bit_targets": 9216,
+        "strict": {
+          "C": [
+            113,
+            256
+          ],
+          "J": [
+            1174,
+            2048
+          ],
+          "L": [
+            353,
+            512
+          ],
+          "T": [
+            1512,
+            2048
+          ]
+        },
+        "teacher_ce": 0.276044214131439,
+        "teacher_correct": 12100,
+        "teacher_targets": 14080
+      }
+    },
+    "witness_counts": {
+      "C_first": 96,
+      "J_joint": 640,
+      "J_reset_invariance": 512,
+      "L_operand": 640,
+      "L_operator": 960,
+      "L_role": 320,
+      "T_keep_history": 320,
+      "T_reset_change": 320,
+      "T_reset_invariance": 512
+    }
+  },
+  "disposition": "E10_RAW_REPLAY_COMPLETE_PASS_SCOPED_AUTHOR_REVIEW_SUPPORT",
+  "distinct_terminal_acceptance": "PENDING_DISTINCT_REVIEWER_CONFIRMATION",
+  "canonical_lineage": "UNCHANGED_PENDING_DISTINCT_ACCEPTANCE",
+  "limitations": "Independent implementation of read-only replay, executed by same conversation previously acting as Author; no claim of organizational reviewer independence. No new model execution, no proof of mechanism or raw forward recomputation."
+}
