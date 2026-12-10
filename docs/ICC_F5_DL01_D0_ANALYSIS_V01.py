@@ -58,7 +58,8 @@ def load(path,h=None):
     name=Path(path).as_posix();req(name in PINS,"unbound historical path "+name)
     size,digest=PINS[name]
     req(h is None or h==digest,"receipt hash reference "+name)
-    p=Path(name);req(p.is_file() and not p.is_symlink(),"missing/unsafe input "+name)
+    p=Path(name);req(not p.is_symlink(),"unsafe input "+name)
+    if not p.is_file():raise Stop("missing evidence "+name)
     req(p.stat().st_size==size,"input size "+name)
     req(READS[name]<2 and READ_BYTES+size<=INPUT_CAP,"read ceiling")
     observe();b=p.read_bytes();READS[name]+=1;READ_BYTES+=len(b)
@@ -143,6 +144,7 @@ def grade_panel(E,rows,panel,part,w,anchor,ident):
             else:pc["teacher_end/"+end_state(tf[j])]+=1
             if j>=len(fr):
                 pc["free/MISSING"]+=1
+                if first is not None and j>first:pc["after_first_fault/MISSING"]+=1
             else:
                 z=fr[j];match=em[:j]==y[:j];strict=match and not any(ties[:j]);ctx="STRICT" if strict else "TOKEN_ONLY" if match else "DIVERGENT"
                 pc["context/"+ctx]+=1
@@ -155,6 +157,9 @@ def grade_panel(E,rows,panel,part,w,anchor,ident):
                     rk=order(z)==order(tf[j])
                     pc["compare/matched"]+=1;pc["compare/numeric_residual"]+=int(scaled>1e-10);pc["compare/ranking_residual"]+=int(not rk)
                     pc["compare/fully_comparable"]+=int(scaled<=1e-10 and rk)
+                    if isbit:
+                        pc["matched_binary/"+ctx+"/"+binary(tf[j],a)+"/"+binary(z,a)]+=1
+                    else:pc["matched_end/"+ctx+"/"+end_state(tf[j])+"/"+end_state(z)]+=1
                     for gn in g:
                         key=gn+"/"+str(j+1)
                         maxdev[key]["abs"]=max(maxdev[key]["abs"],dev);maxdev[key]["scaled"]=max(maxdev[key]["scaled"],scaled)
@@ -193,7 +198,7 @@ def grade_panel(E,rows,panel,part,w,anchor,ident):
             req(c["strict_all"]==score["strict"]["witness_"+name][0],"witness anchor")
             wc[name]=dict(c)
     l=by["L"];n=l["N"];h0=100*l["first_binary/free/C"]>=95*n
-    primary={"correct":l["first_binary/free/C"],"n":n,"H0":"PASS_SCOPED" if h0 else "FAIL_SCOPED","U":"PASS_SCOPED" if l["first_binary/free/C"]==n else "FAIL_SCOPED","teacher_correct":l["first_binary/teacher/C"]}
+    primary={"correct":l["first_binary/free/C"],"n":n,"H0":("PASS_SCOPED" if h0 else "FAIL_SCOPED") if ident.endswith("-608") else "NOT_ASSESSED","U":"PASS_SCOPED" if l["first_binary/free/C"]==n else "FAIL_SCOPED","teacher_correct":l["first_binary/teacher/C"]}
     TOTAL["paired_rows"]+=len(rows);TOTAL["teacher_rows"]+=sum(by[f]["teacher_rows"] for f in F);TOTAL["free_rows"]+=sum(by[f]["free_rows"] for f in F);TOTAL["serialization_pairs"]+=len(serial);TOTAL["witness_joins"]+=sum(x["N"] for x in wc.values());TOTAL["paired_panels"]+=1;TOTAL["comparability_residuals"]+=len(residuals)
     return {"part":part,"original_score":score,"primary_L":primary,"groups":plain(by),"positions":plain(pos),"max_deviation":dict(maxdev),"comparability_residuals":residuals,"serialization":plain(ser),"witnesses":wc},flags
 
@@ -261,13 +266,20 @@ def main():
 def save(out):
     out.update({"design":DESIGN,"owner":OWNER,"panels":COMPLETED,"counts":dict(TOTAL),"historical_read_bytes":READ_BYTES,"historical_reads":dict(READS),"resources":PEAK,"model_invocations":0,"optimizer_updates":0,"train_test_invocations":0,"new_roster_rows":0,"elapsed":time.monotonic()-START})
     b=json.dumps(out,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
+    if len(b)>OUTPUT_CAP-65536:
+        # Pre-breach stop: preserve exact aggregate/primary results; detailed output is incomplete.
+        out={"status":"UNRESOLVED","error":"prospective diagnostic evidence cap","design":DESIGN,"owner":OWNER,"counts":dict(TOTAL),"historical_read_bytes":READ_BYTES,"resources":PEAK,"model_invocations":0,"optimizer_updates":0,"train_test_invocations":0,"primary_L":{k:v["primary_L"] for k,v in COMPLETED.items()},"completed_panel_ids":list(COMPLETED),"elapsed":time.monotonic()-START}
+        b=json.dumps(out,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
     req(len(b)<=OUTPUT_CAP-65536,"diagnostic evidence cap")
     p=OUT/"result.json"
     with p.open("xb") as f:f.write(b);f.flush()
     req(p.read_bytes()==b,"diagnostic readback")
     req(time.monotonic()-START<=120,"actual wall ceiling")
     summary={"status":out["status"],"sha256":sha(b),"bytes":len(b),"counts":dict(TOTAL),"read_bytes":READ_BYTES,"resources":PEAK,"elapsed":time.monotonic()-START,"verdicts":out.get("verdicts"),"error":out.get("error"),"L":{k:v["primary_L"] for k,v in COMPLETED.items() if "-608/" in k},"family":{k:{f:{z:n for z,n in v["groups"][f].items() if z=="N" or z.startswith(("first/","stop/","first_binary/"))} for f in F} for k,v in COMPLETED.items() if "-608/" in k}}
-    print("D0_RESULT "+json.dumps(summary,sort_keys=True,separators=(",",":"),allow_nan=False),flush=True)
+    line="D0_RESULT "+json.dumps(summary,sort_keys=True,separators=(",",":"),allow_nan=False)
+    req(len(line.encode())+len(b)<OUTPUT_CAP-4096,"stdout evidence cap")
+    print(line,flush=True)
+    return out["status"]
 
 if __name__=="__main__":
     OUT.mkdir(parents=True,exist_ok=False)
@@ -275,5 +287,5 @@ if __name__=="__main__":
     except Stop as e:out={"status":"UNRESOLVED","error":str(e)}
     except Invalid as e:out={"status":"INVALID","error":str(e)}
     except Exception as e:out={"status":"UNRESOLVED_TECHNICAL","error":repr(e)}
-    save(out)
-    sys.exit(0 if out["status"]=="COMPLETE" else 2)
+    status=save(out)
+    sys.exit(0 if status=="COMPLETE" else 2)
