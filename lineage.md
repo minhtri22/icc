@@ -50,3 +50,23 @@ Evidence: [TS01 design](docs/ICC_F4_TEMPORAL_AND_TRANSFER_SCIENTIFIC_QUESTION_AN
 | TS01-K08 | UNRESOLVED — autonomous learned memory/write/forget, arbitrary horizons or state domain, cross-task transfer, comparative superiority and physical efficiency. | Not tested or established; no negative verdict inferred. |
 
 TS01 closed scoped with limitations; preserve A/B and prior 14 entries. F4 remains open: Transfer unresolved. No TS02 or new execution required by TS01.
+
+## 2026-12-10 — ICC F4 TR01 V01
+
+Evidence: [design](docs/ICC_F4_TRANSFER_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md), [C01–C03](docs/ICC_F4_TR01_DISTINCT_SCIENTIFIC_DESIGN_ACCEPTANCE_RECEIPT_V01_VI.md), [acquisition settlement](docs/ICC_F4_TR01_OPERATOR_LOCAL_ACQUISITION_SETTLEMENT_RECEIPT_V01.json), [evaluation receipt](docs/ICC_F4_TR01_ACTUAL_EVALUATION_RECEIPT_V01.json), [distinct acceptance](docs/ICC_F4_TR01_DISTINCT_SCIENTIFIC_ACCEPTANCE_RECEIPT_V01.json). Independent raw replay terminal 6476, PASS_SCOPED; original evaluation terminal 6472, outcome SHA-256 59ecfb5bc8bb7b5ebca6496fd78094c05b48287f045353252d8d78a0d263663e. One conditional target assignment, three paired seeds per arm, same 200 target updates and 256 TRAIN rows per update, 512 held-out target TEST rows. Source and scratch both train all existing parameters with fresh Adam state.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| TR01-K01 | PASS_SCOPED (PROVEN_SCOPED) — disjoint target table family with altered parity count; conditional assignment cardinalities 24/72/144, source-only information insufficient for exactness across the family; target TRAIN identifies all four target tables under the shared operator contract. | Fixed-length information bounds 5/7/8 bits, not physical storage or neural sample-complexity minima; no global feature novelty claim. |
+| TR01-K02 | PASS_SCOPED (PROVEN_SCOPED) — existing B306 and A562 represent the target contract via finite softmax routing and 16 ReLU case detectors. | Existence construction, not oracle initialization or proof of successful optimization. |
+| TR01-K03 | PASS_SCOPED — full target acquisition observed in A T 3/3, B T 2/3, A S 0/3, B S 1/3; pooled descriptively T5/6 vs S1/6. All 12 runs finish TRAIN256/256. | Full competence requires TEST512/512, contrasts1152/1152 and routes64/64. Counts not population probabilities or substitute for preregistered gain. |
+| TR01-K04 | PASS_SCOPED — functional routing reuse maintained across all 30/30 Transfer panels (1920/1920 route cases), independently bound to sealed R; only one Scratch run achieves exact routing at update200. | Observed checkpoints, not continuous-time preservation or unique causal mediation. |
+| TR01-K05 | FAIL_SCOPED — A consistent material positive transfer prediction NOT_SUPPORTED; paired G_int +287,+189,+45, threshold +103 on all three seeds. | Mean accuracy difference over four fixed checkpoints, denominator2048; not equivalence, universal negative transfer or failed target competence. |
+| TR01-K06 | FAIL_SCOPED — B primary consistent material positive transfer prediction NOT_SUPPORTED; paired G_int +175,+155,-170, threshold +103 on all three seeds. | Same metric and scope; no posthoc 2/3 rule. |
+| TR01-K07 | PASS_SCOPED — seed-dependent material negative transfer observed at B349, G_int=-170 (-8.3008 pp); T TEST507/512 and S512/512 at update200. Neither arm supports all-three-seed material negative transfer. | B349 retained; no population inference, no causal source-interference conclusion. |
+| TR01-K08 | FAIL_SCOPED — exact routing is insufficient to guarantee full target competence: B349 T route64/64, TEST507/512, contrast1137/1152. | Counterexample within the observed contract, not a claim that routing is unimportant. |
+| TR01-K09 | UNRESOLVED — causal mechanism of transfer and source-task interference. | No component intervention or ablation; no exclusive mediation. |
+| TR01-K10 | UNRESOLVED — source knowledge retention after adaptation. | Untested; no simultaneous source/target skill or forgetting claim. |
+| TR01-K11 | UNRESOLVED — architecture superiority, general/cross-domain transfer, population-level effects and physical efficiency. | Single conditional task relation and finite budget; source historical training cost not free. |
+
+TR01 independently accepted and closed scoped with mixed scientific findings. Preserve both A/B, B349 counterexample and all 22 earlier entries. F4 remains OPEN pending Owner exit adjudication; no additional experiment authorized.
