@@ -1,0 +1,333 @@
+{
+  "schema": "icc-f4-tr01/distinct-scientific-acceptance/1",
+  "date": "2026-12-10",
+  "operation": "ICC_F4_TR01_DISTINCT_SCIENTIFIC_ACCEPTANCE",
+  "reviewed_head": "88e6c864051666ef5b48c8272a46e605b07f330d",
+  "report_provenance": "Owner supplied the Reviewer Rex report in the conversation. This is Author acceptance of that report and direct corroboration against terminal 6476, CP46 and original outcome, not byte-exact republication or authenticated signature of an original report, nor a new independent review.",
+  "reviewer": "Rex — Distinct Independent Reviewer (as reported)",
+  "parent_checkpoint": 45,
+  "reviewer_checkpoint": 46,
+  "reviewer_result": {
+    "acked_event_id": 0,
+    "exit_code": 0,
+    "job_id": "job_391c680102fff972efd84c0685186256",
+    "node_job_id": "job_391c680102fff972efd84c0685186256",
+    "proxy_job_id": "rjob_505e54daa5f81902f098d254712d0aa4",
+    "result": {
+      "exit_code": 0,
+      "finished_at_ms": 1796870043943,
+      "job_id": "job_391c680102fff972efd84c0685186256",
+      "protocol_version": 1,
+      "state": "SUCCEEDED"
+    },
+    "state": "SUCCEEDED",
+    "terminal": true,
+    "terminal_event_id": 6476,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "reviewer_stdout": {
+    "cursor": 0,
+    "data": "{\"status\": \"INDEPENDENT_RAW_REPLAY_PASS\", \"rows\": 46080, \"panels\": 60, \"contrasts\": 69120, \"routes\": 3840, \"D0_parity\": 4608, \"gains\": [[\"A\", 113, [-74, 38, 139, 184], 287], [\"A\", 227, [-200, 37, 160, 192], 189], [\"A\", 349, [-167, -32, 74, 170], 45], [\"B\", 113, [-139, 18, 104, 192], 175], [\"B\", 227, [-161, 4, 120, 192], 155], [\"B\", 349, [-169, 36, -32, -5], -170]], \"final\": [[\"A\", 113, \"T\", 200, 256, 512, 1152, 64, 0, true], [\"A\", 113, \"S\", 200, 256, 328, 733, 48, 0, false], [\"B\", 113, \"T\", 200, 256, 512, 1152, 64, 0, true], [\"B\", 113, \"S\", 200, 256, 320, 704, 32, 0, false], [\"A\", 227, \"T\", 200, 256, 512, 1152, 64, 0, true], [\"A\", 227, \"S\", 200, 256, 320, 704, 32, 0, false], [\"B\", 227, \"T\", 200, 256, 512, 1152, 64, 0, true], [\"B\", 227, \"S\", 200, 256, 320, 704, 32, 0, false], [\"A\", 349, \"T\", 200, 256, 512, 1152, 64, 0, true], [\"A\", 349, \"S\", 200, 256, 342, 750, 48, 0, false], [\"B\", 349, \"T\", 200, 256, 507, 1137, 64, 0, false], [\"B\", 349, \"S\", 200, 256, 512, 1152, 64, 0, true]], \"all_transfer_routing_exact\": true, \"model_invocations\": 0, \"new_updates\": 0, \"new_draws\": 0, \"writes\": 0}\r\n",
+    "eof": true,
+    "job_id": "job_391c680102fff972efd84c0685186256",
+    "next_cursor": 1100,
+    "node_job_id": "job_391c680102fff972efd84c0685186256",
+    "proxy_job_id": "rjob_505e54daa5f81902f098d254712d0aa4",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "reviewer_stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_391c680102fff972efd84c0685186256",
+    "next_cursor": 0,
+    "node_job_id": "job_391c680102fff972efd84c0685186256",
+    "proxy_job_id": "rjob_505e54daa5f81902f098d254712d0aa4",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "raw_replay": {
+    "status": "INDEPENDENT_RAW_REPLAY_PASS",
+    "rows": 46080,
+    "panels": 60,
+    "contrasts": 69120,
+    "routes": 3840,
+    "D0_parity": 4608,
+    "gains": [
+      [
+        "A",
+        113,
+        [
+          -74,
+          38,
+          139,
+          184
+        ],
+        287
+      ],
+      [
+        "A",
+        227,
+        [
+          -200,
+          37,
+          160,
+          192
+        ],
+        189
+      ],
+      [
+        "A",
+        349,
+        [
+          -167,
+          -32,
+          74,
+          170
+        ],
+        45
+      ],
+      [
+        "B",
+        113,
+        [
+          -139,
+          18,
+          104,
+          192
+        ],
+        175
+      ],
+      [
+        "B",
+        227,
+        [
+          -161,
+          4,
+          120,
+          192
+        ],
+        155
+      ],
+      [
+        "B",
+        349,
+        [
+          -169,
+          36,
+          -32,
+          -5
+        ],
+        -170
+      ]
+    ],
+    "final": [
+      [
+        "A",
+        113,
+        "T",
+        200,
+        256,
+        512,
+        1152,
+        64,
+        0,
+        true
+      ],
+      [
+        "A",
+        113,
+        "S",
+        200,
+        256,
+        328,
+        733,
+        48,
+        0,
+        false
+      ],
+      [
+        "B",
+        113,
+        "T",
+        200,
+        256,
+        512,
+        1152,
+        64,
+        0,
+        true
+      ],
+      [
+        "B",
+        113,
+        "S",
+        200,
+        256,
+        320,
+        704,
+        32,
+        0,
+        false
+      ],
+      [
+        "A",
+        227,
+        "T",
+        200,
+        256,
+        512,
+        1152,
+        64,
+        0,
+        true
+      ],
+      [
+        "A",
+        227,
+        "S",
+        200,
+        256,
+        320,
+        704,
+        32,
+        0,
+        false
+      ],
+      [
+        "B",
+        227,
+        "T",
+        200,
+        256,
+        512,
+        1152,
+        64,
+        0,
+        true
+      ],
+      [
+        "B",
+        227,
+        "S",
+        200,
+        256,
+        320,
+        704,
+        32,
+        0,
+        false
+      ],
+      [
+        "A",
+        349,
+        "T",
+        200,
+        256,
+        512,
+        1152,
+        64,
+        0,
+        true
+      ],
+      [
+        "A",
+        349,
+        "S",
+        200,
+        256,
+        342,
+        750,
+        48,
+        0,
+        false
+      ],
+      [
+        "B",
+        349,
+        "T",
+        200,
+        256,
+        507,
+        1137,
+        64,
+        0,
+        false
+      ],
+      [
+        "B",
+        349,
+        "S",
+        200,
+        256,
+        512,
+        1152,
+        64,
+        0,
+        true
+      ]
+    ],
+    "all_transfer_routing_exact": true,
+    "model_invocations": 0,
+    "new_updates": 0,
+    "new_draws": 0,
+    "writes": 0
+  },
+  "original_terminal": 6472,
+  "original_outcome_sha256": "59ecfb5bc8bb7b5ebca6496fd78094c05b48287f045353252d8d78a0d263663e",
+  "original_receipt_commit": "88e6c864051666ef5b48c8272a46e605b07f330d",
+  "acquisition_provenance": "Operator-local PowerShell; no Native-attested Acquisition claim; historical platform HOLD preserved.",
+  "accepted_report_findings": {
+    "evidence_acceptance": "PASS_SCOPED",
+    "primary_B": "NOT_SUPPORTED_SCOPED",
+    "secondary_A": "NOT_SUPPORTED_SCOPED",
+    "A_B_consistent_negative": "NOT_SUPPORTED",
+    "B349_negative": "OBSERVED_SCOPED",
+    "target_acquisition": "ESTABLISHED_SCOPED",
+    "routing_reuse": "SUPPORTED_SCOPED",
+    "routing_suffices": "FALSIFIED_SCOPED",
+    "mechanism": "UNRESOLVED",
+    "source_retention": "UNTESTED",
+    "B_superiority": "NOT_ESTABLISHED",
+    "transfer_endpoint_full": 5,
+    "scratch_endpoint_full": 1,
+    "transfer_exact_route_panels": 30,
+    "transfer_exact_route_cases": 1920
+  },
+  "limitations": [
+    "One conditional target assignment, three paired seeds per arm, fixed 200 updates; no population inference or cross-domain transfer.",
+    "Transfer endpoint counts are descriptive, not the locked four-checkpoint gain criterion. B349 is retained; no causal localization of source-task interference.",
+    "Structural source/target custody and raw evidence replay are not adversarial runtime attestation. Author has verified terminal and aggregate concordance, not rerun reviewer code or independently verified its exact source in this operation.",
+    "Source knowledge retention after adaptation untested; source training cost not free; no physical efficiency or architecture superiority claim."
+  ],
+  "disposition": "TR01 scientifically accepted scoped; close assay with mixed findings; phase exit Owner adjudication pending; no further experiment authorized."
+}
