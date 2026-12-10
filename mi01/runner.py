@@ -116,7 +116,7 @@ def account(counts,delta):
         counts[k]+=n
         require(counts[k]<=LIMITS[k],"actual "+k+" breach")
 
-def evaluation(arm,w,rows,counts,observe):
+def evaluation(arm,w,rows,counts,observe,partial=None):
     from mi01 import model
     ledger=[]
     for i in range(0,len(rows),64):
@@ -125,9 +125,11 @@ def evaluation(arm,w,rows,counts,observe):
                "head_rows":sum(len(y)+4 for p,y in batch)}
         reserve(counts,bound)
         _,tf,ts=model.teacher(arm,w,batch)
-        fr,fs=model.free(arm,w,[p for p,y in batch])
+        fr,emitted,fs=model.free(arm,w,[p for p,y in batch])
         account(counts,{k:ts[k]+fs[k] for k in ("transitions","head_rows")})
-        ledger.extend([[a,b] for a,b in zip(tf,fr)])
+        chunk=[[a,b,c] for a,b,c in zip(tf,fr,emitted)]
+        ledger.extend(chunk)
+        if partial is not None:partial(i,chunk)
     return ledger
 
 def train(root,m,deadline):
@@ -142,7 +144,12 @@ def train(root,m,deadline):
         require(bytes_used(root)+len(line)<=CAP,"journal cap")
         with journal.open("ab") as f:
             f.write(line);f.flush();os.fsync(f.fileno())
-    log({"event":"begin","custody":sha((root/"custody.json").read_bytes())})
+    log({"event":"begin","custody":sha((root/"custody.json").read_bytes()),
+         "forward_linear_MACs_per_transition":384,
+         "forward_linear_MACs_per_head":{"B":552,"A":808,"R":556},
+         "cost_scope":"matrix/vector multiplications only; nonlinearities and backward/Adam separately not equal-cost",
+         "canonical_row_index":"zero-based ordinal in canonical TRAIN release",
+         "source":m["source"]})
     try:
         with limits(limits=1):
             pools=info();require(pools and all(p["num_threads"]==1 for p in pools),"BLAS")
@@ -154,8 +161,18 @@ def train(root,m,deadline):
                         ident=f"{arm}-{seed}-{step}"
                         raw=model.checkpoint(arm,w)
                         seal=persist(root,ident+".bin",raw)
-                        ledger=evaluation(arm,w,rows,counts,observe)
-                        p=save(root,ident+".pred.json",ledger)
+                        # Append each completed batch once. No duplicate full panel or deletion.
+                        partial_file=root/(ident+".pred.jl")
+                        require(not partial_file.exists(),"prediction journal exists")
+                        def partial(i,chunk):
+                            raw=encoded({"start":i,"rows":chunk})+b"\n"
+                            require(bytes_used(root)+len(raw)<=CAP,"partial evidence cap")
+                            with partial_file.open("ab") as f:
+                                f.write(raw);f.flush();os.fsync(f.fileno())
+                        ledger=evaluation(arm,w,rows,counts,observe,partial)
+                        raw=partial_file.read_bytes()
+                        require(read_panel(raw)==ledger,"panel readback")
+                        p=sha(raw)
                         member={"arm":arm,"seed":seed,"step":step,"weights":seal,"predictions":p}
                         seals.append(member);log({"event":"snapshot",**member,"counts":counts.copy()})
                     snapshot()
@@ -187,18 +204,39 @@ def train(root,m,deadline):
              "error":str(e),"counts":counts,"seals":seals,"resources":observe.peak})
         raise
 
-def audit_train(root):
+def read_panel(raw):
+    rows=[]
+    for line in raw.splitlines():
+        x=json.loads(line);require(x["start"]==len(rows),"panel order")
+        rows.extend(x["rows"])
+    return rows
+
+def audit_train(root,observe):
     from mi01 import verifier
     a=read(root/"acquisition.json");c=read(root/"custody.json");raw=(root/"private_roster.json").read_bytes()
     require(sha(raw)==c["roster"] and a["custody_sha256"]==sha((root/"custody.json").read_bytes()),"custody binding")
-    rows=json.loads(raw);audit=verifier.audit(rows)
+    observe();rows=json.loads(raw);audit=verifier.audit(rows);observe()
+    require(a["status"]=="ACQUISITION_COMPLETE" and a["test_released"] is False,"acquisition status")
+    require(a["counts"]["updates"]==5472 and a["counts"]["presentations"]==350208 and a["counts"]["targets"]==1013760,"budget totals")
+    journal=[json.loads(line) for line in (root/"acquisition.jl").read_bytes().splitlines()]
+    updates=[j for j in journal if j["event"]=="update"]
+    expected=[(arm,seed,step) for seed in SEEDS for arm in ARMS for step in range(1,609)]
+    require([(j["arm"],j["seed"],j["step"]) for j in updates]==expected,"update identity/order")
+    require(all(j["counts"]["updates"]==i+1 and j["counts"]["presentations"]==64*(i+1)
+                for i,j in enumerate(updates)),"journal counters")
+    for k in LIMITS:
+        values=[j["counts"][k] for j in journal if "counts" in j]
+        require(all(x<=y for x,y in zip(values,values[1:])) and values[-1]==a["counts"][k]<=LIMITS[k],"journal "+k)
+    require([(j["arm"],j["seed"],j["step"]) for j in a["seals"]]==
+            [(arm,seed,step) for seed in SEEDS for arm in ARMS for step in (0,304,608)],"snapshot identity/order")
     results={}
     for s in a["seals"]:
+        observe()
         ident=f"{s['arm']}-{s['seed']}-{s['step']}"
-        w=(root/(ident+".bin")).read_bytes();p=(root/(ident+".pred.json")).read_bytes()
+        w=(root/(ident+".bin")).read_bytes();p=(root/(ident+".pred.jl")).read_bytes()
         require(sha(w)==s["weights"] and sha(p)==s["predictions"],"snapshot seal")
-        results[ident]=verifier.score(rows,json.loads(p),"TRAIN")
-    save(root,"train_audit.json",{"audit":audit,"results":results,"test_released":False})
+        results[ident]=verifier.score(rows,read_panel(p),"TRAIN")
+    observe();save(root,"train_audit.json",{"audit":audit,"results":results,"resources":observe.peak,"test_released":False})
 
 def launch_child(role,manifest,digest,root,deadline):
     env={**os.environ,**THREAD_ENV,"PYTHONDONTWRITEBYTECODE":"1"}
@@ -235,8 +273,9 @@ def main():
             require(m["authority"]=="ACQUISITION_ONCE","acquisition only")
             if args.role=="custody_worker":
                 from mi01 import custody
-                custody.commit(root)
+                observe=Observe(args.deadline,root);observe();custody.commit(root);observe()
+                save(root,"custody_resources.json",observe.peak)
             elif args.role=="train_worker":train(root,m,args.deadline)
-            else:audit_train(root)
+            else:audit_train(root,Observe(args.deadline,root))
 
 if __name__=="__main__":main()
