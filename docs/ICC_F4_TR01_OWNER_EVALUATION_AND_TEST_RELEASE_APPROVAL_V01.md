@@ -1,0 +1,7 @@
+# ICC F4 TR01 — Owner Evaluation and TEST release approval V01
+
+2026-12-10 Asia/Bangkok.
+Owner instruction:
+> Tôi chính thức phê duyệt ICC F4 TR01 Evaluation V01 cùng C01–C03, sử dụng đúng 60 sealed snapshots hiện hữu, 46.080 logical score rows, 60 batches, 69.120 contrast joins, 3.840 functional route cases, 60 giây gồm 15 giây terminal reserve, 4 sampled worker threads, BLAS 1, RSS 2 GiB, tổng artifacts hai stages 64 MiB. Cho phép TEST release đúng contract và một lần Evaluation nếu điều kiện thực thi hợp lệ. Không TRAIN, không target draw mới, không tuning, không retry, không nghiên cứu hạ tầng.
+
+Design ac83a7accc78c4e80fffcd42320cb8c93f2acdff, C01–C03 1bacc96e0215738232f4c2b3fd89b779289242ae; acquisition settlement 22e9c3416227f0bc9c0dc1edb69594decb4af924; admission adjudication 1d535c6d21417dda7af4f70b92a9011c0b82c849. Acquisition closure SHA-256 961efaaa3f0eee3ae5be204be943216685f1425fd380e074bd4a73b249270e4c. One distinct frozen Evaluation only, conditional on lawful ordinary execution admission. Existing Acquisition one-shot consumed; no additional draw or optimizer update. TEST release features only to evaluator, private target truth only authorized independent verifier after prediction seals; no feedback. Preserve all original evidence and exact decision rules. Prior blocked Acquisition dispatch not retried; no alternate path or platform bypass. Scientific authorization does not establish platform admission. No empirical verdict until evidence.
