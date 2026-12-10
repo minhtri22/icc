@@ -1,0 +1,128 @@
+{
+  "schema": "icc-f4-tr01/evaluation-manifest/1",
+  "operation": "ICC_F4_TR01_OWNER_EVALUATION_AND_TEST_RELEASE_APPROVAL",
+  "authority": {
+    "evaluation": true,
+    "test": true,
+    "train": false,
+    "draw": false
+  },
+  "design_commit": "ac83a7accc78c4e80fffcd42320cb8c93f2acdff",
+  "design_acceptance_commit": "1bacc96e0215738232f4c2b3fd89b779289242ae",
+  "owner_receipt_commit": "9e48d0e4a23916699e7cfe3e3b8ea55eadcd0e4d",
+  "acquisition_settlement_commit": "22e9c3416227f0bc9c0dc1edb69594decb4af924",
+  "source_commit": "dc032a16f72f61b1b6630228e44b37d94f12574f",
+  "source": [
+    {
+      "path": "lc01/model.py",
+      "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+      "git_blob": "2fdc6e5f7f7dda708d6ee16103f012c18080d01f"
+    },
+    {
+      "path": "lc01/verifier.py",
+      "sha256": "577427c12c091dfa298ef6bf37c9ab6e9b7308312a4d5910bbc311bede242ebd",
+      "git_blob": "d8502e326794753f36f9ffb5212b534b6dec0991"
+    },
+    {
+      "path": "lc01/evidence.py",
+      "sha256": "7c7ed8d900b5cd9c92e0f1900f2818d0b268c1e23e4888c018d6da6891a862f8",
+      "git_blob": "d960143d25d9c551ffb102e9020379780326eacc"
+    },
+    {
+      "path": "cc03/evidence.py",
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+      "git_blob": "c7987f1c8e0ec183e87058f212cc28eeea1d9ecb"
+    },
+    {
+      "path": "lc01/qualify_supervised.py",
+      "sha256": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+      "git_blob": "3afbd7ba6e512831dca62c0bb19b9e2ed7650a5c"
+    },
+    {
+      "path": "lc01/trusted_acquisition_v02.py",
+      "sha256": "ce52fc7f9ecf6fc4da842d25b07cd23717fd35a1cdfb71ed2d2bfa13276be1d2",
+      "git_blob": "3f1ddd18818255e8a6127042687ff11de06e1f7a"
+    },
+    {
+      "path": "lc01/custodian.py",
+      "sha256": "cd168990a1988af3e50b681c0aee0aa302201d19534d004d77ecb04abb5b0260",
+      "git_blob": "45c8d6fbc79ffb8669367ae5ccedd3c9256d22c8"
+    },
+    {
+      "path": "cc03/reference.py",
+      "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+      "git_blob": "2389bea47ae9a05c0dc7405061cdf8a6463c55b8"
+    },
+    {
+      "path": "cc03/forward.py",
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    {
+      "path": "lc01/tr01_evaluation.py",
+      "sha256": "a3d21da11faf1ee64f249f9c4cce5b9a1dd09e5643e9dbb1b52ec036e7473800",
+      "git_blob": "0af3fb20fb7db1a59aeb9c0d81719907935bb262"
+    },
+    {
+      "path": "docs/ICC_F4_TR01_OWNER_EVALUATION_AND_TEST_RELEASE_APPROVAL_V01.md",
+      "sha256": "031b5b8d16defd50a5af4950d006715c53264aae53fcd71af1f6b39c738b9cf9",
+      "git_blob": "b3cd8dc9a496ad1a7eaa716b044236e9e93845ab"
+    }
+  ],
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "acquisition_manifest_sha256": "7da327d17e8fec8f3886b7c9c83db2d66b7a4c9cdb74e80dfd997a6b22395c26",
+  "acquisition_terminal_sha256": "2eba117bc2d6ffc3aeccaee19da22da5f88d5753d0d33b3e088357cd9271d380",
+  "acquisition_closure_sha256": "961efaaa3f0eee3ae5be204be943216685f1425fd380e074bd4a73b249270e4c",
+  "source_draw_sha256": "3551574d8c99cde5a54075538f22f3873d13593cd4e7adee5602f041fcefb44c",
+  "f2_outcome_sha256": "f7170b4501d04f9862eb3a3256f3ccf8e1856cedd5ecb8f3cc2abc087f8cddeb",
+  "science": {
+    "snapshots": 60,
+    "rows": 46080,
+    "batches": 60,
+    "contrasts": 69120,
+    "routes": 3840,
+    "updates": 0,
+    "draws": 0,
+    "wall_seconds": 60,
+    "reserve_seconds": 15,
+    "artifact_cap_bytes": 67108864
+  },
+  "resources": {
+    "sampled_worker_threads": 4,
+    "blas_threads": 1,
+    "rss_bytes": 2147483648,
+    "retries": 0,
+    "precision": "FP64"
+  },
+  "evidence": {
+    "keys": "canonical q,i,j,x0,x1,x2,x3 lex; distinct roles 1..4",
+    "rows": "little-endian <4d z0,z1,ui,uj; 768 rows/panel; shared sealed input hashes",
+    "decision": "V01 integer gain sum at u25,50,100,200; threshold +/-103; all three paired seeds",
+    "custody": "features only to evaluator, opening consumed only by verifier after all seals; no draw"
+  },
+  "allocation": "diagnostics/ICC_F4_TR01_EVALUATION_V01",
+  "assurance": "Existing trusted scientific controls; no changes to platform controls or previous acquisition HOLD."
+}
