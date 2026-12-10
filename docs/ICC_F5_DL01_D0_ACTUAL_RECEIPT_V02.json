@@ -1,0 +1,86 @@
+{
+  "operation": "ICC_F5_DL01_D0_V02_READONLY_ONCE",
+  "parent_checkpoint": 64,
+  "design": "7c1b308fe54d0f2b78bde792daeb31e129c6dd8f",
+  "design_blob": "aaf53d280e244996073c6737be140322663a1442",
+  "owner": "8034cfe6ddcacd574216fe4c6af1495b565f4d65",
+  "source_commit": "8707836ca644d5bf8ca83937d1c84274bb4edcd2",
+  "source_blob": "a43d34a45d0aed9f89b51d8e62fb581b42f36131",
+  "source_sha256": "165f7a1ae26dca2b9176653f580c217c66c3ed9f9c38c1f6649575b0cf322848",
+  "native_terminal": {
+    "acked_event_id": 0,
+    "exit_code": 2,
+    "job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+    "node_job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+    "proxy_job_id": "rjob_c6917bce5fe32f8a93ba0619b4a94882",
+    "result": {
+      "exit_code": 2,
+      "finished_at_ms": 1796916212911,
+      "job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+      "protocol_version": 1,
+      "state": "FAILED"
+    },
+    "state": "FAILED",
+    "terminal": true,
+    "terminal_event_id": 6504,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "D0_RESULT {\"L\":{},\"bytes\":1970,\"counts\":{},\"elapsed\":0.0779999999795109,\"error\":\"child identity guard POSSIBLE_DESCENDANT\",\"family\":{},\"process_observation\":{\"candidate_samples\":1,\"first\":{\"candidates\":[{\"classification\":\"POSSIBLE_DESCENDANT\",\"identity\":{\"created\":134413898123867342,\"exited\":0,\"image\":\"C:\\\\Windows\\\\System32\\\\conhost.exe\",\"pid\":2540},\"image\":\"conhost.exe\",\"parent\":32016,\"pid\":2540,\"threads\":3}],\"decision\":\"POSSIBLE_DESCENDANT\",\"legacy_child_predicate\":true,\"rss\":22941696,\"threads\":4,\"worker\":{\"created\":134413898123753096,\"exited\":0,\"image\":\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\",\"pid\":32016},\"worker_pid\":32016},\"last\":{\"candidates\":[{\"classification\":\"POSSIBLE_DESCENDANT\",\"identity\":{\"created\":134413898123867342,\"exited\":0,\"image\":\"C:\\\\Windows\\\\System32\\\\conhost.exe\",\"pid\":2540},\"image\":\"conhost.exe\",\"parent\":32016,\"pid\":2540,\"threads\":3}],\"decision\":\"POSSIBLE_DESCENDANT\",\"legacy_child_predicate\":true,\"rss\":22941696,\"threads\":4,\"worker\":{\"created\":134413898123753096,\"exited\":0,\"image\":\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\",\"pid\":32016},\"worker_pid\":32016},\"older_non_descendant_samples\":0,\"stop\":{\"candidates\":[{\"classification\":\"POSSIBLE_DESCENDANT\",\"identity\":{\"created\":134413898123867342,\"exited\":0,\"image\":\"C:\\\\Windows\\\\System32\\\\conhost.exe\",\"pid\":2540},\"image\":\"conhost.exe\",\"parent\":32016,\"pid\":2540,\"threads\":3}],\"decision\":\"POSSIBLE_DESCENDANT\",\"legacy_child_predicate\":true,\"rss\":22941696,\"threads\":4,\"worker\":{\"created\":134413898123753096,\"exited\":0,\"image\":\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\",\"pid\":32016},\"worker_pid\":32016}},\"read_bytes\":0,\"resources\":{\"rss\":22941696,\"samples\":1,\"threads\":4},\"sha256\":\"4627ca997875939a6fe40b92f793024f83a251ef3b18a3e14b825400f0e8505c\",\"status\":\"INVALID\",\"verdicts\":null}\r\n",
+    "eof": true,
+    "job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+    "next_cursor": 1866,
+    "node_job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+    "proxy_job_id": "rjob_c6917bce5fe32f8a93ba0619b4a94882",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+    "next_cursor": 0,
+    "node_job_id": "job_a10782219eaeabd7a9c809a2c48e2810",
+    "proxy_job_id": "rjob_c6917bce5fe32f8a93ba0619b4a94882",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "result_sha256": "4627ca997875939a6fe40b92f793024f83a251ef3b18a3e14b825400f0e8505c",
+  "result_raw_text": "{\"counts\":{},\"design\":\"7c1b308fe54d0f2b78bde792daeb31e129c6dd8f\",\"elapsed\":0.06299999996554106,\"error\":\"child identity guard POSSIBLE_DESCENDANT\",\"historical_read_bytes\":0,\"historical_reads\":{},\"model_invocations\":0,\"new_roster_rows\":0,\"optimizer_updates\":0,\"owner\":\"8034cfe6ddcacd574216fe4c6af1495b565f4d65\",\"panels\":{},\"process_observation\":{\"candidate_samples\":1,\"first\":{\"candidates\":[{\"classification\":\"POSSIBLE_DESCENDANT\",\"identity\":{\"created\":134413898123867342,\"exited\":0,\"image\":\"C:\\\\Windows\\\\System32\\\\conhost.exe\",\"pid\":2540},\"image\":\"conhost.exe\",\"parent\":32016,\"pid\":2540,\"threads\":3}],\"decision\":\"POSSIBLE_DESCENDANT\",\"legacy_child_predicate\":true,\"rss\":22941696,\"threads\":4,\"worker\":{\"created\":134413898123753096,\"exited\":0,\"image\":\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\",\"pid\":32016},\"worker_pid\":32016},\"last\":{\"candidates\":[{\"classification\":\"POSSIBLE_DESCENDANT\",\"identity\":{\"created\":134413898123867342,\"exited\":0,\"image\":\"C:\\\\Windows\\\\System32\\\\conhost.exe\",\"pid\":2540},\"image\":\"conhost.exe\",\"parent\":32016,\"pid\":2540,\"threads\":3}],\"decision\":\"POSSIBLE_DESCENDANT\",\"legacy_child_predicate\":true,\"rss\":22941696,\"threads\":4,\"worker\":{\"created\":134413898123753096,\"exited\":0,\"image\":\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\",\"pid\":32016},\"worker_pid\":32016},\"older_non_descendant_samples\":0,\"stop\":{\"candidates\":[{\"classification\":\"POSSIBLE_DESCENDANT\",\"identity\":{\"created\":134413898123867342,\"exited\":0,\"image\":\"C:\\\\Windows\\\\System32\\\\conhost.exe\",\"pid\":2540},\"image\":\"conhost.exe\",\"parent\":32016,\"pid\":2540,\"threads\":3}],\"decision\":\"POSSIBLE_DESCENDANT\",\"legacy_child_predicate\":true,\"rss\":22941696,\"threads\":4,\"worker\":{\"created\":134413898123753096,\"exited\":0,\"image\":\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\",\"pid\":32016},\"worker_pid\":32016}},\"resources\":{\"rss\":22941696,\"samples\":1,\"threads\":4},\"status\":\"INVALID\",\"train_test_invocations\":0}",
+  "disposition": "TECHNICAL_HOLD_OBSERVED_CONHOST_POSSIBLE_DESCENDANT_BEFORE_EVIDENCE_READ",
+  "scientific_hypotheses": "NOT_ASSESSED",
+  "analysis_grant_consumed": true,
+  "automatic_retry": false,
+  "lineage_mutated": false,
+  "observation": "V02 recorded conhost.exe PID2540, parent PID32016, matching Python worker PID and newer creation time by 114246 FILETIME units (11.4246 ms). Path C:\\Windows\\System32\\conhost.exe. Identity queries and repeated enumeration passed; classification POSSIBLE_DESCENDANT stops as authorized. Does not establish creation mechanism, authenticity by signature or historical V01 identity. No historical scientific input bytes read. No bypass, no retry. Preserve exact raw text to avoid rounding 64-bit FILETIME integers in JSON processing. Both grants consumed. Future disposition requires separately approved operational contract if needed; do not use name-based allowlist."
+}
