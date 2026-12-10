@@ -39,9 +39,9 @@
     "mi01/runner.py": "996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce",
     "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
     "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
-    "mi01/test_once.py": "7cdc81931e702a6429d634f73feb33ccc22da309eedb31221d1632b2ff702cf1"
+    "mi01/test_once.py": "df2c0691e65147a3c26c504fcb62f895a2aa8ff6309b4dfbf1f275dbb307e90a"
   },
-  "source_commit": "7b7387e70c3a2a8554729632fdd61366818f5a35",
+  "source_commit": "2b2db95061b5a572c34e2006eb38d431602b8790",
   "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
   "acquisition_sha256": "4df6f48848f3b88ca1a9e321d8e425e470d0b662a4cc33442b904c8ce7becd00",
   "train_audit_sha256": "5e3b842bf1849a206e58ce0a9ac01302471f374df590a048201292a9c68205cd",
@@ -113,7 +113,7 @@
     }
   ],
   "test_rows": 5376,
-  "teacher_targets_per_model": 17152,
+  "teacher_targets_per_model": 15104,
   "allocation": "diagnostics/ICC_F5_MI01_TEST_V01",
   "terminal_reserve_seconds": 60,
   "test_ceiling_seconds": 600
