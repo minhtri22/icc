@@ -1,0 +1,251 @@
+{
+  "schema": "icc-f4-tr01/acquisition-manifest/1",
+  "operation": "ICC_F4_TR01_OWNER_CUSTODY_AND_ACQUISITION_BUDGET_APPROVAL",
+  "mode": "TRUSTED_SCIENTIFIC_EXECUTION",
+  "authority": {
+    "custody": true,
+    "train": true,
+    "test": false
+  },
+  "design_commit": "ac83a7accc78c4e80fffcd42320cb8c93f2acdff",
+  "distinct_acceptance_commit": "1bacc96e0215738232f4c2b3fd89b779289242ae",
+  "owner_receipt_commit": "131496ce5ccbe181121fd2387815400d847678bf",
+  "source_commit": "0f25a4b1af3187bef54c0f374f8302eeeb8eed40",
+  "source": [
+    {
+      "path": "lc01/model.py",
+      "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+      "git_blob": "2fdc6e5f7f7dda708d6ee16103f012c18080d01f"
+    },
+    {
+      "path": "lc01/verifier.py",
+      "sha256": "577427c12c091dfa298ef6bf37c9ab6e9b7308312a4d5910bbc311bede242ebd",
+      "git_blob": "d8502e326794753f36f9ffb5212b534b6dec0991"
+    },
+    {
+      "path": "lc01/evidence.py",
+      "sha256": "7c7ed8d900b5cd9c92e0f1900f2818d0b268c1e23e4888c018d6da6891a862f8",
+      "git_blob": "d960143d25d9c551ffb102e9020379780326eacc"
+    },
+    {
+      "path": "cc03/evidence.py",
+      "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+      "git_blob": "c7987f1c8e0ec183e87058f212cc28eeea1d9ecb"
+    },
+    {
+      "path": "lc01/qualify_supervised.py",
+      "sha256": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+      "git_blob": "3afbd7ba6e512831dca62c0bb19b9e2ed7650a5c"
+    },
+    {
+      "path": "lc01/trusted_acquisition_v02.py",
+      "sha256": "ce52fc7f9ecf6fc4da842d25b07cd23717fd35a1cdfb71ed2d2bfa13276be1d2",
+      "git_blob": "3f1ddd18818255e8a6127042687ff11de06e1f7a"
+    },
+    {
+      "path": "lc01/custodian.py",
+      "sha256": "cd168990a1988af3e50b681c0aee0aa302201d19534d004d77ecb04abb5b0260",
+      "git_blob": "45c8d6fbc79ffb8669367ae5ccedd3c9256d22c8"
+    },
+    {
+      "path": "cc03/reference.py",
+      "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+      "git_blob": "2389bea47ae9a05c0dc7405061cdf8a6463c55b8"
+    },
+    {
+      "path": "cc03/forward.py",
+      "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5"
+    },
+    {
+      "path": "lc01/tr01_acquisition.py",
+      "sha256": "75cbf1c3730ea28f072c3be3c7fbaed26ca5697734d6ec95dffe30e76ed3812c",
+      "git_blob": "52776a083526e7a987aea3de852c9ea98caf1e1b"
+    },
+    {
+      "path": "docs/ICC_F4_TR01_OWNER_CUSTODY_AND_ACQUISITION_APPROVAL_V01.md",
+      "sha256": "f7f6addcb50a05045dca2fc221e66982e8e77c831cfb911e6e6965904b95bea6",
+      "git_blob": "cf1acca56436e4b4f79a6d0f06d89a8df3065f92"
+    }
+  ],
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "parents": [
+    {
+      "arm": "A",
+      "parameter_sha256": "faecb1fb883cb3ef2476846f9b5a6163ee4c577b73ff43d02a5f6bc575dfd732",
+      "seal_sha256": "ffcacef887e0095ae38e744f740fa9812b856471cf064a494f159be63b7fd403",
+      "seed": 113,
+      "update": 0
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "a0a67a4a3eda269d6a286e538442da782cbf3f7e8cf3827c7811eb33eb849d20",
+      "seal_sha256": "b5ff3fb803dada75db66525d57ea1f183177697301b6d85a39ef99a39c18635a",
+      "seed": 113,
+      "update": 1000
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "9f90ce3afe265911becd8ded1e6fe0e37289a2b9086ad1243bfea30d98dde756",
+      "seal_sha256": "ab3acacdc6fbbc5593bdea049b97bb56d09c5ee0028e2d8ac7556ff3e834f198",
+      "seed": 113,
+      "update": 0
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+      "seal_sha256": "9d911b74ce5e7513092ca418a74b95a074b3ddae382c0e604e71e07f2655112b",
+      "seed": 113,
+      "update": 1000
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "506430bba49f2e4302ef5c2436b4360f61f5a28f2cbc85222ba710bb9ce82feb",
+      "seal_sha256": "f1cf7fae393b863cf3d2bf2723b01fb3f893e5d1e5cf418ae5c678c1e329bdb0",
+      "seed": 227,
+      "update": 0
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "2a3f706f5737f0e7826d2fc024c3535e833532cdc0f49e863eaf83892ccf350d",
+      "seal_sha256": "3aac028902848c085408c47091c4e34b02f3956e6d2452fc6f67ca0f0fa899a2",
+      "seed": 227,
+      "update": 1000
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "fb9d3029b67b08c3fb28b70d4d7a5df05446094cf4f310e3267e76cd78ea5ed8",
+      "seal_sha256": "fc1def7e475793e77265795a3cee2d6e3da9e0f0b6423dc2fff34a95b9075d35",
+      "seed": 227,
+      "update": 0
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+      "seal_sha256": "7e53d27f9e0b530ed7ee41326957995876afa862869406181a66b5593f202f94",
+      "seed": 227,
+      "update": 1000
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "f9e485006ac2e89548451e391a50f434563c8af9ed8cfbb209b586a5a0cc547b",
+      "seal_sha256": "f773775e9db1d9f59cee07ae7aa15d86c5bfe71ce8026b4ed4514138e8847718",
+      "seed": 349,
+      "update": 0
+    },
+    {
+      "arm": "A",
+      "parameter_sha256": "81768f4b08a8ff41b639c458899e9661d099b3997cb27cc9c8fe9a6aa1456c20",
+      "seal_sha256": "dde81a3451cb5619d421660ecbf7cc5f3d6f00de63bfcc864ff708856d836573",
+      "seed": 349,
+      "update": 1000
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "11d1923d6ec1cae0f5003c77f4c9bf3336853cb85fff0fc9e17dff9318645df3",
+      "seal_sha256": "e4c2eacb781a3a7617371ae89cb056f05867eaa9158a774c0a29d600b541f546",
+      "seed": 349,
+      "update": 0
+    },
+    {
+      "arm": "B",
+      "parameter_sha256": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856",
+      "seal_sha256": "d28773cd00d508befa2e1df2da5541b4229a39715e8b72deaecff9ee1bfc11b9",
+      "seed": 349,
+      "update": 1000
+    }
+  ],
+  "source_closure_sha256": "98d5ded83fd97a6b3017b85558766ee2cf73667ba28888f4d9730b1d6d58b283",
+  "source_terminal_sha256": "ea0b40a377c3119af4bbbc80095b04db6cfc52a660bc8aad26011f1033a3fcb5",
+  "source_draw_sha256": "3551574d8c99cde5a54075538f22f3873d13593cd4e7adee5602f041fcefb44c",
+  "science": {
+    "arms": [
+      "A",
+      "B"
+    ],
+    "seeds": [
+      113,
+      227,
+      349
+    ],
+    "conditions": [
+      "T",
+      "S"
+    ],
+    "runs": 12,
+    "updates_per_run": 200,
+    "updates": 2400,
+    "train_rows": 256,
+    "test_rows": 512,
+    "train_logical_rows": 614400,
+    "score_rows": 0,
+    "snapshots": [
+      0,
+      25,
+      50,
+      100,
+      200
+    ],
+    "snapshot_count": 60,
+    "draws": 1,
+    "optimizer": "Adam",
+    "lr": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-8,
+    "precision": "FP64",
+    "new_parameters": 0,
+    "retries": 0,
+    "wall_seconds": 180,
+    "terminal_reserve_seconds": 15,
+    "sampled_worker_threads": 4,
+    "blas_threads": 1,
+    "rss_bytes": 2147483648,
+    "artifact_cap_bytes": 67108864,
+    "test_released": false
+  },
+  "custody_contract": {
+    "entropy": "one os.urandom(128), selection stream 64 bytes, target nonce 32 bytes, release nonce 32 bytes",
+    "private_opening": "custody/opening.json",
+    "target_commitment": "salted canonical opening SHA-256",
+    "roster": "private",
+    "train_release": "audited 256 X/y; salted release digest",
+    "test_release": false
+  },
+  "evidence_contract": {
+    "identity": [
+      "arm",
+      "seed",
+      "condition",
+      "target_update"
+    ],
+    "journal": "4800 canonical attempt/commit records; SHA-256 linked, parent and release binding",
+    "snapshot": "60 sealed parameter/checkpoint pairs",
+    "score_rows": 0
+  },
+  "allocation": "diagnostics/ICC_F4_TR01_ACQUISITION_V01",
+  "assurance": "Existing trusted scientific worker supervision, sampled resource observations, separate custody/audit/learner/closeout; no adversarial OS isolation."
+}
