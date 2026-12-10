@@ -16,7 +16,7 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 ## Current scientific status — 2026-12-10
 
-F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 CLOSED PASS SCOPED WITH LIMITATIONS**; **F4 OPEN — TS01/TR01 CLOSED SCOPED; OWNER EXIT DECISION PENDING**; F5–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
+F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 CLOSED PASS SCOPED WITH LIMITATIONS**; **F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS**; F5–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
 
 F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candidate](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): frozen-cell composition, hard versus soft continuation. No implementation or execution granted by the opening. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
 
@@ -49,3 +49,7 @@ Owner explicitly opened F4. [TS01 design candidate](docs/ICC_F4_TEMPORAL_AND_TRA
 ### TR01 canonical scientific settlement — 2026-12-10
 
 TR01 CLOSED_SCOPED_MIXED_FINDINGS — [canonical settlement and F4 exit proposal](docs/ICC_F4_TR01_CANONICAL_SCIENTIFIC_SETTLEMENT_AND_F4_EXIT_ADJUDICATION_PROPOSAL_V01_VI.md). Independent terminal6476 PASS_SCOPED; 46080 raw rows, 60 panels, 69120 contrasts, 3840 routes. Target full competence T5/6 vs S1/6; transfer routing30/30 panels exact. Consistent material positive transfer A/B NOT_SUPPORTED; B349 valid negative gain and routing-insufficiency counterexample. 11 knowledge entries appended, prior22 preserved (33 total). F4 OPEN — Owner exit adjudication pending; proposed scoped closure with limitations, no F5 opening, TR02, TS02 or new execution authority. Source/manifest consolidation pending phase closeout. Supersedes prior TR01 DESIGN_ONLY status.
+
+### F4 Owner scientific closeout — 2026-12-10
+
+F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS — [Owner scientific closeout](docs/ICC_F4_OWNER_SCIENTIFIC_CLOSEOUT_V01_VI.md). Temporal and scoped transfer competence accepted; consistent positive transfer A/B NOT_SUPPORTED, B349 negative-transfer counterexample preserved; source-task retention and causal mechanism unresolved. All 33 lineage entries preserved. Exact TR01 accepted source and frozen manifests consolidated; no new scientific execution. F5–F7 UNOPENED; no TR02 or TS02. Supersedes earlier F4 OPEN status.
