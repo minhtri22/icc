@@ -200,7 +200,7 @@ def free(arm,w,prompts):
         idx=np.array([i for i,p in enumerate(prompts) if t<len(p)],dtype=np.int64)
         tok=np.array([prompts[i][t] for i in idx],dtype=np.int64)
         h[idx]=advance(w,h[idx],tok); transitions+=len(idx)
-    active=np.arange(n); result=[[] for _ in prompts]
+    active=np.arange(n); result=[[] for _ in prompts]; emitted=[[] for _ in prompts]
     for step in range(4):
         if len(active)==0:
             break
@@ -210,14 +210,14 @@ def free(arm,w,prompts):
             m=v.max()
             tok=ANSWER[int(np.argmax(v))]
             # Emit deterministic argmax on ties but retain tie for independent scoring.
-            result[i].append(v.tolist())
+            result[i].append(v.tolist());emitted[i].append(tok)
             if tok!=18 and step<3:
                 keep.append(i); next_tokens.append(tok)
         active=np.asarray(keep,dtype=np.int64)
         if len(active):
             h[active]=advance(w,h[active],np.asarray(next_tokens,dtype=np.int64))
             transitions+=len(active)
-    return result,{"transitions":transitions,"head_rows":heads}
+    return result,emitted,{"transitions":transitions,"head_rows":heads}
 
 def adam(arm,w,m,v,g,step):
     if not 1<=step<=608:
