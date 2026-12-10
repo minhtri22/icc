@@ -16,7 +16,7 @@ Research program, independent of Reflection E2/E3 and MPR. Owner-authorized cano
 
 ## Current scientific status — 2026-12-10
 
-F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 CLOSED PASS SCOPED WITH LIMITATIONS**; **F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS**; F5–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
+F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITATIONS**; **F3 CLOSED PASS SCOPED WITH LIMITATIONS**; **F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS**; **F5 OPEN — MI01 SCIENTIFIC_QUESTION_PROPOSED**; F6–F7 UNOPENED. LC01 V02 independent scientific acceptance and Owner-directed closeout are complete. B sufficiency PASS_SCOPED, comparative NOT_SUPPORTED (k=0); both A and B acquire full-cell competence in the finite LC01 domain. [Closeout](docs/ICC_F2_LC01_V02_OWNER_SCIENTIFIC_CLOSEOUT.md) · [Scientific lineage](lineage.md) · [Canonical settlement](docs/ICC_F2_CANONICAL_SCIENTIFIC_SETTLEMENT.md) · [Roadmap](roadmap.md).
 
 F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candidate](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): frozen-cell composition, hard versus soft continuation. No implementation or execution granted by the opening. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
 
@@ -53,3 +53,7 @@ TR01 CLOSED_SCOPED_MIXED_FINDINGS — [canonical settlement and F4 exit proposal
 ### F4 Owner scientific closeout — 2026-12-10
 
 F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS — [Owner scientific closeout](docs/ICC_F4_OWNER_SCIENTIFIC_CLOSEOUT_V01_VI.md). Temporal and scoped transfer competence accepted; consistent positive transfer A/B NOT_SUPPORTED, B349 negative-transfer counterexample preserved; source-task retention and causal mechanism unresolved. All 33 lineage entries preserved. Exact TR01 accepted source and frozen manifests consolidated; no new scientific execution. F5–F7 UNOPENED; no TR02 or TS02. Supersedes earlier F4 OPEN status.
+
+### F5 Owner opening — 2026-12-10
+
+F5 OPEN — [Owner opening and proposed MI01 scientific question](docs/ICC_F5_OWNER_PHASE_OPENING_AND_SCIENTIFIC_QUESTION_V01_VI.md). First question: native causal token-to-computation integration using one shared trainable sequence model and next-token objective, held-out free-running generation and independent logic/continuation checks. No externally supplied semantic operands, oracle schedule or gold intermediate values in native inference. Exact architecture, baseline, split, thresholds and budget not yet locked; no implementation, scientific data draw, TRAIN or TEST authority. F0–F4 closed, 33 lineage entries preserved, F6–F7 unopened. Next sole action ICC_F5_MI01_NATIVE_CAUSAL_TOKEN_COMPUTATION_SCIENTIFIC_DESIGN.

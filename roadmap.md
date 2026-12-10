@@ -23,7 +23,7 @@ F0 là nền tảng đã đóng. F1–F7 là bảy bước kế tiếp. Mỗi b�
 | F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | CLOSED — PASS SCOPED WITH LIMITATIONS (LC01 V02) |
 | F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | CLOSED — PASS SCOPED WITH LIMITATIONS (CP01) |
 | F4 — Temporal & Transfer | State chỉ khi cần; historical access/reset, delayed context, retention và source→target transfer, unseen roles/relations. | F3 closeout, câu hỏi temporal/transfer và đối chứng được duyệt. | Temporal/transfer competence có đối chứng, cost và failure boundaries. | CLOSED_SCOPED_WITH_MIXED_FINDINGS |
-| F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | UNOPENED |
+| F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | OPEN — MI01 SCIENTIFIC_QUESTION_PROPOSED |
 | F6 — Scaling | Nhỏ → M-scale → B-scale khi đủ căn cứ; quality/compute curves, runtime/traffic, stability và distributed feasibility. | F5 closeout, nấc scale, baseline, feasibility và budget được duyệt. | Evidence hỗ trợ nấc tiếp; không ngoại suy thành công B-scale, không tăng capacity bằng mọi giá. | UNOPENED |
 | F7 — Extensions | Chỉ bổ sung cơ chế có câu hỏi falsifiable và lợi ích chức năng/học/robustness/chi phí. | F6 closeout, nhu cầu và trade-off có căn cứ, Owner duyệt. | Lợi ích/Pareto được nghiệm thu, regression/custody đóng. | UNOPENED |
 
@@ -154,6 +154,10 @@ TR01 CLOSED_SCOPED_MIXED_FINDINGS — [canonical settlement and F4 exit proposal
 ## 4j. F4 — Owner scientific closeout 10/12/2026
 
 F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS — [Owner scientific closeout](docs/ICC_F4_OWNER_SCIENTIFIC_CLOSEOUT_V01_VI.md). Temporal and scoped transfer competence accepted; consistent positive transfer A/B NOT_SUPPORTED, B349 negative-transfer counterexample preserved; source-task retention and causal mechanism unresolved. All 33 lineage entries preserved. Exact TR01 accepted source and frozen manifests consolidated; no new scientific execution. F5–F7 UNOPENED; no TR02 or TS02. Supersedes earlier F4 OPEN status.
+
+## 4k. F5 — Owner opening 10/12/2026
+
+F5 OPEN — [Owner opening and proposed MI01 scientific question](docs/ICC_F5_OWNER_PHASE_OPENING_AND_SCIENTIFIC_QUESTION_V01_VI.md). First question: native causal token-to-computation integration using one shared trainable sequence model and next-token objective, held-out free-running generation and independent logic/continuation checks. No externally supplied semantic operands, oracle schedule or gold intermediate values in native inference. Exact architecture, baseline, split, thresholds and budget not yet locked; no implementation, scientific data draw, TRAIN or TEST authority. F0–F4 closed, 33 lineage entries preserved, F6–F7 unopened. Next sole action ICC_F5_MI01_NATIVE_CAUSAL_TOKEN_COMPUTATION_SCIENTIFIC_DESIGN.
 
 ## 5. Kỷ luật chống phát sinh
 
