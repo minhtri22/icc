@@ -103,3 +103,17 @@ Evidence: [design](docs/ICC_F5_DL01_DECOMPOSITION_AND_LOCALIZATION_SCIENTIFIC_DE
 | DL01-D0-K06 | UNRESOLVED — Internal failure mechanism among information interface, computational head, representation and optimization. | D0 output diagnostics cannot establish causal mechanism; no architecture selection. |
 
 D0 CLOSED_SCOPED_WITH_NEGATIVE_FINDINGS; all 42 prior entries preserved. F5 OPEN; D1 minimal design only; no new scientific execution authorized. D2–D4 locked.
+
+## 2026-12-11 — ICC F5 DL01 D1 V01
+
+Evidence: [exact design](https://github.com/minhtri22/icc/blob/153d063a9d3d0574ec0363800b6484e4dd020afd/docs/ICC_F5_DL01_D1_MINIMAL_SCIENTIFIC_DESIGN_V01_VI.md), [actual receipt](https://github.com/minhtri22/icc/blob/006e4cc3c0c1faccfa41c45941dd07a36cb9981b/docs/ICC_F5_DL01_D1_ACTUAL_RECEIPT_V01.json), [canonical acceptance receipt](docs/ICC_F5_DL01_D1_DISTINCT_TERMINAL_ACCEPTANCE_RECEIPT_V01_VI.md). ACCEPTED_SCOPED_WITH_DISCLOSED_LIMITATIONS; terminal 6512, result SHA-256 5da607814d38b3272b7365202889817bfb0772a93c3fe3fd6c738db23c3d6aa7; 18 raw panels, 18,432 records, six frozen MI01 A/B and six LC01 controls. Retrospective Local diagnostic; no fresh held-out TEST; historical ordinal replay limitation disclosed.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D1-K01 | PASS_SCOPED — Native cell and downstream decomposition with unchanged native representations preserves logits: N/N1/N2 27,648/27,648 stored parity comparisons, zero numeric/rank disagreements. | Frozen MI01 Local first-step only; N historical reference stored in panels, no full original-ledger ordinal replay; not a general equivalence theorem. |
+| DL01-D1-K02 | FAIL_SCOPED — H-T canonical typed sufficiency: Boolean x and one-hot operator/roles through frozen routed cell reach neither locked historical split criterion in any of six models (0/12). | Canonical substitution; not absence of learned computation in native coordinates or unique router/head cause. |
+| DL01-D1-K03 | FAIL_SCOPED — H-E canonical downstream sufficiency: exact effective operands with canonical context and frozen downstream reach neither criterion in any of six models (0/12). | Routing bypass at canonical boundary; not a test of native latent compatibility; Arm A retains direct role context pathway. |
+| DL01-D1-K04 | PASS_SCOPED — D1 assay positive-reference validity: LC01 frozen controls exact 4,608/4,608 typed outputs and 384/384 routing cases on own historical contract. | Assay-specific control, not a new LC01 acquisition result (LC01-K01–K04 preserved); shared operator mapping 576/768, XOR absent from LC01 draw. |
+| DL01-D1-K05 | UNRESOLVED — After both canonical substitutions fail with valid no-op/positive controls, whether the frozen head uses a coadapted native representation remains unresolved. | Narrows DL01-D0-K06 to the untested native-interface alternative; no unique localization, absence-of-computation inference, or architecture selection. |
+
+D1 CLOSED_SCOPED_WITH_NEGATIVE_FINDINGS; all 48 prior entries preserved. F5 OPEN; G2 design locked, implementation/execution not authorized; D2–D4 locked.
