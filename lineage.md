@@ -88,3 +88,18 @@ Evidence: [exact scientific design](docs/ICC_F5_MI01_NATIVE_CAUSAL_TOKEN_COMPUTA
 | MI01-K09 | UNRESOLVED — Architecture superiority, necessity of dedicated controller and generalization beyond MI01. | Neither superiority nor necessity established; no successor architecture or additional experiment selected. |
 
 MI01 CLOSED_NEGATIVE_SCOPED with distinct terminal acceptance; all 33 prior entries preserved. F5 remains OPEN; F0–F4 CLOSED preserved, F6/F7 UNOPENED. No new scientific execution or architecture selection authorized.
+
+## 2026-12-11 — ICC F5 DL01 D0 V01 scientific design / V03 analysis
+
+Evidence: [design](docs/ICC_F5_DL01_DECOMPOSITION_AND_LOCALIZATION_SCIENTIFIC_DESIGN_V01_VI.md), [actual receipt V03](docs/ICC_F5_DL01_D0_ACTUAL_RECEIPT_V03.json), [distinct terminal acceptance](docs/ICC_F5_DL01_D0_DISTINCT_TERMINAL_ACCEPTANCE_RECEIPT_V01_VI.md). ACCEPTED_SCOPED, native terminal 6506, result SHA-256 d139085dc4d83c7727c6e9dd7f5eeba511d8143ec487024e380e04c3e70a098d. Retrospective 36 paired panels, 179,712 sequence rows; zero new model invocations. Trusted Scientific Execution PA1–PA6; no full independent raw-logit replay or hard OS isolation claim.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D0-K01 | FAIL_SCOPED — H0 Local first-bit binary discrimination >=95% fails all 18 final model/split combinations; B1084/1536 TRAIN,2179/3072 TEST; A1074/1536,2186/3072; R1069/1536,2131/3072. | Observed ranking excluding EOS, not a masked generation experiment; finite MI01 contract, no inference of universal incapacity. |
+| DL01-D0-K02 | FAIL_SCOPED — U universal EOS-only proposition fails all final seeds/splits; 19,356/19,375 TEST first failures are bit ranking, 5 EOS competition, 14 termination. | First failure category, not first token position or uniquely localized internal cause; later EOS errors not excluded. |
+| DL01-D0-K03 | PASS_SCOPED — Matched-context ranking consistency across 349,758 observed positions, zero ranking discrepancies, maximum absolute logit deviation 8.88e-16. | Separate 142,653 divergent and 23,685 missing positions; no extrapolation to different contexts. |
+| DL01-D0-K04 | PASS_SCOPED — Gold-prefix final-bit binary witness correctness remains low: C B63 A70 R115/288; J B15 A32 R102/1920. Supplying gold prefix does not establish full dependency competence. | Observed diagnostic finding, no new preregistered witness threshold or causal teacher-forcing effect; context and scoring differ from strict completion. |
+| DL01-D0-K05 | PASS_SCOPED — A227 J update304->608 whole correctness 784->533/2048, 554 lost and 303 gained; first-bit correctness 1280->1276, 508 lost and 504 gained, 1012/2048 changed. | Sample-level behavioral change across observed checkpoints; no forgetting, gradient interference or continuous learning mechanism established. |
+| DL01-D0-K06 | UNRESOLVED — Internal failure mechanism among information interface, computational head, representation and optimization. | D0 output diagnostics cannot establish causal mechanism; no architecture selection. |
+
+D0 CLOSED_SCOPED_WITH_NEGATIVE_FINDINGS; all 42 prior entries preserved. F5 OPEN; D1 minimal design only; no new scientific execution authorized. D2–D4 locked.
