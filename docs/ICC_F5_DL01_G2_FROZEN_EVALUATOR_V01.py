@@ -286,6 +286,9 @@ def run_plan(np,MI,LC,assets,plan):
                         target=vf(r["target_f"],r["target_c"])
                         v["hybrid_distance"]=float(np.linalg.norm(vf(r["f"],r["c"])-target))
                         v["native_distance"]=float(np.linalg.norm(vf(r["recipient_f"],r["recipient_c"])-target))
+                    # Raw interventions keep exact hybrid coordinates and all logits; source rows are pinned by key.
+                    for field in ("recipient_f","recipient_c","target_f","target_c"):
+                        v.pop(field,None)
                     ROWS.append(v)
                 req(not failure,"reference parity or LC correctness "+name+"/"+cond)
                 observe()
