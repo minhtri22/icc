@@ -1,0 +1,105 @@
+{
+  "operation": "ICC_F5_DL01_D0_READONLY_ANALYSIS_ONCE",
+  "parent_checkpoint": 61,
+  "design": "7c1b308fe54d0f2b78bde792daeb31e129c6dd8f",
+  "design_blob": "aaf53d280e244996073c6737be140322663a1442",
+  "owner": "55fa55a6e92aec60f44870f8924adc4e7ee8b0b6",
+  "source_commit": "25e6a0f2613dc47e107343d0faeb8f25936a3e57",
+  "source_blob": "ac8eba9c52d58736654729dc423ece58a1ee1cab",
+  "source_sha256": "0fdcfe4d27b0dcad272772491f1a7cf7adf066ae3364e7b47f09ddd432ecac55",
+  "native_terminal": {
+    "acked_event_id": 0,
+    "exit_code": 2,
+    "job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+    "node_job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+    "proxy_job_id": "rjob_29bf5bf0ff4cde7ee426ee7b03debf20",
+    "result": {
+      "exit_code": 2,
+      "finished_at_ms": 1796915134730,
+      "job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+      "protocol_version": 1,
+      "state": "FAILED"
+    },
+    "state": "FAILED",
+    "terminal": true,
+    "terminal_event_id": 6496,
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stdout": {
+    "cursor": 0,
+    "data": "D0_RESULT {\"L\":{},\"bytes\":407,\"counts\":{},\"elapsed\":0.0470000000204891,\"error\":\"sampled resource violation\",\"family\":{},\"read_bytes\":0,\"resources\":{\"rss\":22650880,\"samples\":1,\"threads\":4},\"sha256\":\"8efc0ac3aac6534ceeb46d5e22d9bd3f6a53423d72672ce46ca87a89ae749158\",\"status\":\"INVALID\",\"verdicts\":null}\r\n",
+    "eof": true,
+    "job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+    "next_cursor": 301,
+    "node_job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+    "proxy_job_id": "rjob_29bf5bf0ff4cde7ee426ee7b03debf20",
+    "stream": "stdout",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "stderr": {
+    "cursor": 0,
+    "data": "",
+    "eof": true,
+    "job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+    "next_cursor": 0,
+    "node_job_id": "job_be1fe94bb4cc2a91f459ff7b3ee888a4",
+    "proxy_job_id": "rjob_29bf5bf0ff4cde7ee426ee7b03debf20",
+    "stream": "stderr",
+    "readback_state": "READ_OK",
+    "observation_refresh": "SUCCEEDED",
+    "routing": {
+      "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+      "device_name": "machine-1",
+      "hostname": "DESKTOP-4PSD0G2",
+      "device_state": "ONLINE",
+      "project_id": "prj_e41d10043c0e87d137ff9dcb",
+      "task_id": "tsk_8b4e3f8327f55faded5adb2b",
+      "binding_generation": 1
+    }
+  },
+  "result_sha256": "8efc0ac3aac6534ceeb46d5e22d9bd3f6a53423d72672ce46ca87a89ae749158",
+  "result": {
+    "counts": {},
+    "design": "7c1b308fe54d0f2b78bde792daeb31e129c6dd8f",
+    "elapsed": 0.030999999959021807,
+    "error": "sampled resource violation",
+    "historical_read_bytes": 0,
+    "historical_reads": {},
+    "model_invocations": 0,
+    "new_roster_rows": 0,
+    "optimizer_updates": 0,
+    "owner": "55fa55a6e92aec60f44870f8924adc4e7ee8b0b6",
+    "panels": {},
+    "resources": {
+      "rss": 22650880,
+      "samples": 1,
+      "threads": 4
+    },
+    "status": "INVALID",
+    "train_test_invocations": 0
+  },
+  "disposition": "HOLD_TECHNICAL_BEFORE_HISTORICAL_EVIDENCE_READ",
+  "scientific_hypotheses": "NOT_ASSESSED",
+  "analysis_grant_consumed": true,
+  "automatic_retry": false,
+  "lineage_mutated": false,
+  "observation": "Monitor first sample RSS 22650880 and threads 4 both within approved maxima. The exact observe() combined condition also checks no child process; by elimination the child-presence predicate was reported unsatisfied, assuming sampled values and source binding are correct. Actual child identity and whether observation was accurate are not recorded. No unsupported attribution to Native Core or bypass of the monitor. No scientific input bytes read, no new scientific claim. Stop; new invocation requires separate explicit Owner authority. Minimal next disposition: review recorded monitor predicate and evidence only, no new qualification or execution authorized."
+}
