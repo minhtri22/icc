@@ -1,0 +1,89 @@
+{
+  "schema": "icc/f5/dl01/d4/manifest/1",
+  "authority": "IMPLEMENTATION_ONLY_EXTERNAL_OWNER_ADMISSION_REQUIRED",
+  "design": "bf2f243a39bb2e96fe6f1297e67493a5dad60489",
+  "design_blob": "2c8f3b292bf658b7d2788e871131ff5aee767f78",
+  "source_commit": "cfcd5dd70cfe90219de8d676ec1d35c626d53d13",
+  "source_blob": "d1a3a50f50d8023deed509ab159220fd87a17bc8",
+  "parent_cp": 78,
+  "seeds": [
+    113,
+    227,
+    349
+  ],
+  "regimes": [
+    "L",
+    "M"
+  ],
+  "allocation": "diagnostics/ICC_F5_DL01_D4_V01",
+  "source": {
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/evidence.py": "7c7ed8d900b5cd9c92e0f1900f2818d0b268c1e23e4888c018d6da6891a862f8",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "mi01/model.py": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23",
+    "docs/ICC_F5_DL01_D0_ANALYSIS_V03.py": "bafa3cb456b73d377352787fcb28606375c517eb2d5961cb88d2aa242820552a",
+    "mi01/runner.py": "996b5b1b3ee09340ac0b8196204631aae7934eb32d23a83111626d199a0e01ce",
+    "mi01/custody.py": "984b9dc48e95f2249467894f2ddc9cf6a23e179f344269d785d8b89ed5321626",
+    "mi01/verifier.py": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259"
+  },
+  "historical": {
+    "private_roster.json": "b5c4d06a13aeaed73bcafa4cd1cd20f6873b447dee699e9c3d8d554000152f2f",
+    "train.json": "5543cd2094fb7ef0d2a13923cd8548c30647d8b6d8a092e8f96d65fbc668801a"
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "acquisition": {
+    "updates": 3648,
+    "presentations": 129024,
+    "targets": 362496,
+    "transitions": 3735552,
+    "head_rows": 417792,
+    "eval_rows": 9216
+  },
+  "test": {
+    "updates": 0,
+    "presentations": 0,
+    "targets": 0,
+    "transitions": 270336,
+    "head_rows": 36864,
+    "eval_rows": 6144
+  },
+  "resource": {
+    "acquisition_wall_s": 1200,
+    "acquisition_reserve_s": 60,
+    "test_wall_s": 180,
+    "test_reserve_s": 15,
+    "output_bytes": 33554432,
+    "historical_input_bytes": 16777216,
+    "rss": 2147483648,
+    "sampled_threads": 4,
+    "blas_threads": 1,
+    "retries": 0
+  },
+  "test_authorized": false,
+  "acquisition_authorized": false
+}
