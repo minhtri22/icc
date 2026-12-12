@@ -117,3 +117,17 @@ Evidence: [exact design](https://github.com/minhtri22/icc/blob/153d063a9d3d0574e
 | DL01-D1-K05 | UNRESOLVED — After both canonical substitutions fail with valid no-op/positive controls, whether the frozen head uses a coadapted native representation remains unresolved. | Narrows DL01-D0-K06 to the untested native-interface alternative; no unique localization, absence-of-computation inference, or architecture selection. |
 
 D1 CLOSED_SCOPED_WITH_NEGATIVE_FINDINGS; all 48 prior entries preserved. F5 OPEN; G2 design locked, implementation/execution not authorized; D2–D4 locked.
+
+## 2026-12-12 — ICC F5 DL01 G2 V01
+
+Evidence: [exact design](https://github.com/minhtri22/icc/blob/a318759cd6caf1ce0b0dd0aed5d8bdd6aa9b043c/docs/ICC_F5_DL01_G2_PROGRESSIVE_NATIVE_INTERVENTION_DESIGN_V01_VI.md), [actual receipt](https://github.com/minhtri22/icc/blob/8a1114e313894dc245840bab6cce0897eb53f390/docs/ICC_F5_DL01_G2_ACTUAL_SCIENTIFIC_RECEIPT_V01.md), [independent acceptance](docs/ICC_F5_DL01_G2_DISTINCT_TERMINAL_ACCEPTANCE_RECEIPT_V01_VI.md). ACCEPTED_SCIENTIFIC_RESULT_SCOPED; terminal6528, raw result SHA-256 ba68eec78a46e0184f875491661ab45e8ec885e025d98403bc228af04e2d51c9. Six frozen MI01 A/B models, historical Local roster, 192 strata, 3936 logical evaluations; no fresh holdout. Owner-attested reviewer provenance, disclosed limitations in receipt.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-G2-K01 | FAIL_SCOPED — Native single routed-coordinate substitution does not meet counterfactual competence: 0/12 primary groups, 4/384 bidirectional pairs; ranking unchanged 764/768, 2 rescues/2 losses, zero net gain. Includes proposed G2-K02; both criteria fail in all groups. | Exact I1 donor-recipient contract; not a proof that u/v encode no information or downstream head lacks all computation. |
+| DL01-G2-K03 | UNRESOLVED — Fixed donor-output copying exclusion criterion not met: shared scalar and opposite target oracles 192/192 valid families, 8/192 both correct, 0/156 strict AC successes, AC ranking unchanged 192/192. | Cannot infer copying; contextual shortcuts not excluded even by positive results. |
+| DL01-G2-K04 | PASS_SCOPED — INV preserves non-tied recipient ranking 288/288, oracle accuracy 284/288. | Selected oracle-invariant cases in exact roster; preservation alone is not correctness, disentanglement or causal competence. |
+| DL01-G2-K05 | UNRESOLVED — Irrelevant-feature sensitivity: IRR preserves 190/192 rankings; two losses at B113 TEST and B227 TEST, 15/16 each, other ten groups 16/16. | Overall 10 FAIL_SCOPED/2 UNRESOLVED; does not invalidate assay or establish arm-wide inferiority. |
+| DL01-G2-K06 | UNRESOLVED — Following negative canonical substitutions (D1), native scalar substitution also fails; both-operand replacement brings little improvement, additional native context improves descriptive scores (A I2 171/384 to I3 201/384; B I2 180/384 to full reference I3 206/384). Native computation versus representation incompatibility remains unseparated. | Refines D1-K05 with new native intervention evidence; q independent operator semantics, unique causal mechanism, absence of computation and architecture selection not established. Full reference parity is not computational proof. |
+
+G2 CLOSED_SCOPED_WITH_NEGATIVE_AND_UNRESOLVED_FINDINGS; preserve 53 prior entries. F5 OPEN, new scientific execution, TRAIN/TEST, D2–D4, architecture and F6/F7 locked.
