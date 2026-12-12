@@ -12,6 +12,7 @@ import types
 from collections import Counter, defaultdict
 from pathlib import Path
 
+START=time.monotonic()
 ROOT=Path("diagnostics/ICC_F5_DL01_D4_V01")
 HIST=Path("diagnostics/ICC_F5_MI01_ACQUISITION_V01")
 DESIGN=Path("docs/ICC_F5_DL01_D4_NATIVE_LOCAL_COMPETENCE_ACQUISITION_SCIENTIFIC_DESIGN_V01_VI.md")
@@ -228,7 +229,7 @@ def local_metrics(records,ledger,partition):
     from mi01 import verifier as V
     n=512 if partition=="TRAIN" else 1024
     req(len(records)==len(ledger)==n,"local panel count")
-    stats=defaultdict(lambda:{"n":0,"strict":0,"binary":0,"majority_correct":0,"ce":0.0,"margin_sum":0.0,"eos_failure":0})
+    stats=defaultdict(lambda:{"n":0,"strict":0,"binary":0,"majority_correct":0,"ce":0.0,"margin_sum":0.0,"binary_correct_strict_failure":0,"initial_eos":0,"termination_failure":0})
     groups=defaultdict(list);truth={};correct={};binary={}
     for rec,(tf,fr,em) in zip(records,ledger):
         k,p,y=V.parse(rec["prompt"]);req(p==partition and k==V.freeze(rec["key"]) and y==rec["answer"] and k[0]=="L","Local binding")
@@ -244,7 +245,9 @@ def local_metrics(records,ledger,partition):
             s=stats[label];s["n"]+=1;s["strict"]+=int(ok);s["binary"]+=int(b)
             s["majority_correct"]+=int((0,0,1,1)[q]==y[0]-9)
             s["margin_sum"]+=fr[0][y[0]-9]-fr[0][1-(y[0]-9)]
-            s["eos_failure"]+=int(b and not ok)
+            s["binary_correct_strict_failure"]+=int(b and not ok)
+            s["initial_eos"]+=int(pred[0]==18)
+            s["termination_failure"]+=int(pred[0]==y[0] and fr[0].count(max(fr[0]))==1 and not ok)
             for z,t in zip(tf,y):
                 a=max(z);s["ce"]+=math.log(sum(math.exp(v-a) for v in z))+a-z[(9,10,18).index(t)]
     gc={str(q):{"n":0,"strict":0,"binary":0} for q in range(4)};detail={}
@@ -297,10 +300,27 @@ def audit_role(m,o):
                 and j["local_ids"]==l and j["local_digest"]==sha(enc(l))
                 and j["batch_digest"]==sha(enc(ids)) and j["nonlocal_count"]==len(ids)-len(l)
                 and math.isfinite(j["loss"]) and math.isfinite(j["gradient_norm"]),"journal binding")
+        # Independently reconcile every recorded training delta and saved panel accounting.
+        panel_counts={};ledgers={}
+        for s in rec["seals"]:
+            step=s["step"];name=f"{prefix}-{step}"
+            led=panel(name+".pred.jl",s["predictions"])
+            req(len(led)==512,"snapshot row count");ledgers[step]=led
+            panel_counts[step]={"transitions":sum(len(p)+len(y)-1+len(p)+len(z[1])-1 for (p,y),z in zip(train[:512],led)),
+                                "head_rows":sum(len(z[0])+len(z[1]) for z in led),"eval_rows":512}
+        observed=zero();cap=run_cap(r);merge(observed,panel_counts[0],cap)
+        for j,(epoch,l,n) in zip(log,expected):
+            ids=l if r=="L" else l+n;batch=[train[i] for i in ids]
+            t=sum(len(y) for p,y in batch)
+            merge(observed,{"updates":1,"presentations":len(ids),"targets":t,
+                            "transitions":sum(len(p)+len(y)-1 for p,y in batch),"head_rows":t},cap)
+            req(j["counts"]==observed,"journal accounting")
+            if j["step"] in (304,608):merge(observed,panel_counts[j["step"]],cap)
+        req(observed==rec["counts"],"receipt accounting")
         scores={}
         for s in rec["seals"]:
             step=s["step"];name=f"{prefix}-{step}"
-            read(ROOT/(name+".bin"),s["weights"]);led=panel(name+".pred.jl",s["predictions"])
+            read(ROOT/(name+".bin"),s["weights"]);led=ledgers[step]
             scores[str(step)]=local_metrics(local,led,"TRAIN")
         mid=scores["304"]["group_keys"];final=scores["608"]["group_keys"]
         retained=sum(mid[k]["strict"] and final[k]["strict"] for k in mid)
@@ -344,14 +364,18 @@ def test_role(m,o,digest):
 def final_role(m,o,digest):
     a=js(ROOT/"acquisition.json",digest);e=js(ROOT/"test_evaluation.json")
     rows,_,_=historical(m);local=[z for z in rows if z["partition"]=="TEST" and z["key"][0]=="L"]
-    scores={}
+    scores={};actual=zero()
     for s,r in RUNS:
         o();name=f"{r}-{s}"
-        test=local_metrics(local,panel(name+".test.pred.jl",e["seals"][name]),"TEST")
+        led=panel(name+".test.pred.jl",e["seals"][name])
+        test=local_metrics(local,led,"TEST")
+        merge(actual,{"transitions":sum(2*len(rec["prompt"])+len(rec["answer"])-1+len(z[1])-1 for rec,z in zip(local,led)),
+                     "head_rows":sum(len(z[0])+len(z[1]) for z in led),"eval_rows":len(led)},TEST)
         tr=a["runs"][name]["scores"]
         comp=tr["608"]["pass"] and test["pass"]
         acq="PASS_SCOPED" if tr["608"]["pass"] and not tr["0"]["pass"] else ("UNRESOLVED" if tr["608"]["pass"] else "NOT_ESTABLISHED")
         scores[name]={"competence":"PASS_SCOPED" if comp else "FAIL_SCOPED","acquisition":acq,"test":test}
+    req(actual==e["counts"],"TEST accounting")
     def Lpass(x):return x["competence"]=="PASS_SCOPED" and x["acquisition"]=="PASS_SCOPED"
     ls=[scores[f"L-{s}"] for s in SEEDS]
     hl="FAIL_SCOPED" if any(x["competence"]=="FAIL_SCOPED" for x in ls) else ("PASS_SCOPED" if all(map(Lpass,ls)) else "UNRESOLVED")
@@ -369,7 +393,7 @@ def main():
     role,sd,md=sys.argv[1:4];m=bind(sd,md)
     if role in ("acquire","test"):
         req(len(sys.argv)==(4 if role=="acquire" else 5),"parent args")
-        start=time.monotonic();wall=1200 if role=="acquire" else 180
+        start=START;wall=1200 if role=="acquire" else 180
         deadline=start+wall-(60 if role=="acquire" else 15)
         if role=="acquire":ROOT.mkdir(parents=True,exist_ok=False)
         else:req(ROOT.is_dir() and not (ROOT/"test_release.json").exists() and not (ROOT/"result.json").exists(),"one-shot TEST")
