@@ -1,0 +1,55 @@
+{
+  "status": "PASS_SCOPED",
+  "parent": "CP90",
+  "qualified_commit": "b5a736bccf31a32a386ff2fe750d837c71541cdc",
+  "launcher_sha256": "df08060430d12c1d895483a3906e769bce0b619f4b5b946b747760381128c250",
+  "terminal_event": 6820,
+  "proxy_job_id": "rjob_9eca9028b761b9c94a403522b040cb54",
+  "node_job_id": "job_242443a9a34ea23ef5f7f75d449cdd97",
+  "exit_code": 0,
+  "stderr_empty_eof": true,
+  "stdout_eof": true,
+  "stdout_records": [
+    {
+      "qualification": "A01",
+      "status": "PASS"
+    },
+    {
+      "qualification": "A02",
+      "status": "PASS"
+    },
+    {
+      "qualification": "A03",
+      "status": "PASS"
+    },
+    {
+      "qualification": "A04",
+      "status": "PASS"
+    },
+    {
+      "status": "QUALIFICATION_PASS",
+      "A01_A04": 4,
+      "source_pins": {
+        "docs/ICC_F5_DL01_D6_ROLE_ORDER_BOUNDARY_TRACE_V01.py": "54f785f70e9b3b23ab0a38e0164df82838527d5441693b0aa1ca439b310619aa",
+        "docs/test_ICC_F5_DL01_D6_ROLE_ORDER_BOUNDARY_TRACE_V01.py": "0670547ded7a2077556779d47ce9bdcd5ed2f4ec138f4bf901766fddf81be549",
+        "mi01/model.py": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23",
+        "mi01/verifier.py": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259"
+      },
+      "members": 6,
+      "rows": 512,
+      "pairs": 256,
+      "changing": 64,
+      "invariant": 192,
+      "scientific_forwards": 0,
+      "scientific_backwards": 0,
+      "optimizer_updates": 0,
+      "weights_restore": "PASS",
+      "historical_panels": "PASS",
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "elapsed_s": 1.2190000000409782
+    }
+  ],
+  "scope": "ARITHMETIC_FIXTURE_AND_READ_ONLY_CUSTODY_ONLY",
+  "scientific_execution": "NOT_ADMITTED",
+  "lineage": 66
+}
