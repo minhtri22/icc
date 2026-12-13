@@ -168,3 +168,16 @@ Evidence: [analytical and historical native trace localization](docs/ICC_F5_DL01
 | DL01-D6-K01 | PASS_SCOPED — In three historical MI01-B final models, 0/192 oracle-changing role swaps have projected role vectors closer to the swapped than unchanged representation, 0/192 have canonical role argmax correct at both endpoints, and 0/192 reverse binary margin sign; 96/192 show positive signed separation. Routed slot swap-closer 20/192. | Native D1 historical TRAIN panels, not D4/D5 weights. Descriptive geometry of explicit role slots, not absence of decodable role information in recurrent state, nor necessary canonical coordinates for all coadapted computations. Downstream utilization and unique D4 failure mechanism remain unresolved (D5-K05 preserved). |
 
 D6 analytical localization complete scoped; 65 prior entries preserved. F5 remains open.
+
+
+## 2026-12-14 — ICC F5 DL01 D6 Boundary Trace V01
+
+Evidence: [scientific result acceptance](docs/ICC_F5_DL01_D6_BOUNDARY_TRACE_SCIENTIFIC_ACCEPTANCE_V01_VI.md). Six exact D4 update608 B1155 models, 3072 historical Local TRAIN prompts, 384 oracle-changing and 1152 invariant role-order pairs. Terminal SHA-256 b552c8332799ac56ab1a79ad4e9c26b252b3dd8bcf28d1d959285784bf688405. All six raw traces read to EOF; author independently recomputed all 1536 finite decompositions. No new model calls during adjudication.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D6-K02 | PASS_SCOPED — No exact or tolerance-near recurrent h or cell f collisions across the 384 changed pairs. Explicit role geometry swap-closer 2/384, canonical roles correct at both endpoints 0/384, routed swap-closer 36/384. | Native geometry of six final D4 models and historical Local TRAIN; no proof of arbitrary decodability or of unique causal bottleneck. |
+| DL01-D6-K03 | PASS_SCOPED — Realized mean absolute role contribution is smallest among role/value/operator in 6/6 models; projected operator q contribution largest in 5/6 despite fixed true operator. Common-slot contribution exceeds antisymmetric-slot contribution in 6/6 (ratio of mean absolute terms 8.095–2421.346). | Exact finite endpoint decomposition; aggregate descriptive statistics, not universal per-pair ordering, causal mediation, or a global derivative. |
+| DL01-D6-K04 | PASS_SCOPED — Wrong/zero direction 191/384 and positive but insufficient magnitude 193/384; 0/384 both correct and all 384 preserve binary prediction despite changed oracle. Invariant controls preserve prediction 1081/1152, both correct 848/1152. | Distinguishes realized direction and magnitude failures on role-order TRAIN subset; not evidence of competence or new TEST result. |
+
+D6 bounded trace accepted and closed; underlying mechanism D5-K05 remains UNRESOLVED. 66 prior entries preserved. F5 OPEN.
