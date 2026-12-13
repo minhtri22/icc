@@ -157,3 +157,14 @@ Evidence: [exact design/evaluator](https://github.com/minhtri22/icc/commit/0ad6b
 | DL01-D5-K05 | UNRESOLVED — Internal mechanism preventing functional acquisition remains unseparated among native representations, parameter sensitivity, pointwise objective and optimizer/multi-step dynamics. | Small routing norms are parameterization-dependent; no causal intervention or architecture selection. |
 
 D5 bounded diagnostic scientific evidence adjudicated; 60 prior entries preserved. F5 remains open.
+
+
+## 2026-12-13 — ICC F5 DL01 D6 V01
+
+Evidence: [analytical and historical native trace localization](docs/ICC_F5_DL01_D6_ROLE_ORDER_FUNCTIONAL_SENSITIVITY_LOCALIZATION_V01_VI.md). Read-only retrospective analysis of 1,536 complete historical MI01-B Local TRAIN activation records from three D1 panels, 192 oracle-changing role-order pairs and 576 oracle-invariant pairs. No model calls.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D6-K01 | PASS_SCOPED — In three historical MI01-B final models, 0/192 oracle-changing role swaps have projected role vectors closer to the swapped than unchanged representation, 0/192 have canonical role argmax correct at both endpoints, and 0/192 reverse binary margin sign; 96/192 show positive signed separation. Routed slot swap-closer 20/192. | Native D1 historical TRAIN panels, not D4/D5 weights. Descriptive geometry of explicit role slots, not absence of decodable role information in recurrent state, nor necessary canonical coordinates for all coadapted computations. Downstream utilization and unique D4 failure mechanism remain unresolved (D5-K05 preserved). |
+
+D6 analytical localization complete scoped; 65 prior entries preserved. F5 remains open.
