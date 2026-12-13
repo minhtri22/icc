@@ -142,3 +142,18 @@ Evidence from the [locked design](https://github.com/minhtri22/icc/commit/bf2f24
 | DL01-D4-K02 | FAIL_SCOPED — H-J. Local-only did not rescue Local competence at this budget. L−M strict full-group gains were −3, −3 and 0/128, each below +7/128. All six seeds/regimes failed final Local competence. | Joint bundles tasks, batch size and target normalization. D4 evaluates Local outputs under the locked finite contract. |
 
 D4 scientific adjudication complete. The 58 existing entries are preserved. F5 remains open.
+
+
+## 2026-12-13 — ICC F5 DL01 D5 V01
+
+Evidence: [exact design/evaluator](https://github.com/minhtri22/icc/commit/0ad6b345889ae13ff8c48184755eabc8b064353c), [qualification](https://github.com/minhtri22/icc/commit/9574fdb35785cf0865f491908da7245863bd87bb), [scientific terminal evidence acceptance](docs/ICC_F5_DL01_D5_OPERATOR_LOCAL_TERMINAL_EVIDENCE_ACCEPTANCE_V01_VI.md). ACCEPTED_SCOPED_WITH_DISCLOSED_LIMITATIONS; terminal SHA-256 3fe6e9a960ec761687abb05a86293536a1bbc36b99b9ab2e51008d6dec47abe9. Frozen historical B1155, 15 unique checkpoints, 18 weight/panel members, 512 Local TRAIN rows per checkpoint. Raw-vector arithmetic independently recomputed by Author; no new TEST, optimizer updates, or independent reviewer attestation.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D5-K01 | PASS_SCOPED — Functional gradient signal exists. Joint operand and centered-operator global cosine >0.1 in 12/12 comparisons at update304/608 across all three seeds; Local-only midpoint 1/9 >0.1, 8/9 < -0.1 across all three objectives. | Same Local TRAIN objective at each frozen state, Euclidean gradient; not historical mixed-task gradient, actual Adam direction, or causal effect of training regime. |
+| DL01-D5-K02 | PASS_SCOPED — Final operand functional sensitivity differs substantially: Local norm 0.00805839–0.015934; Joint 0.628555–0.784711 (min M/max L about 39.45); positive dot magnitude min M/max positive L about 1091. | Exact checkpoints and parameterization; no causal attribution to a specific information-transfer block. |
+| DL01-D5-K03 | PASS_SCOPED — Global gradient conflict not exclusively EOS: binary contribution to role-order dot negative in all three Local midpoint states; zero of 45 global comparisons show positive binary contribution reversed into negative total by EOS components. | Finite checkpoint/full-roster diagnostic; does not exclude EOS effects at other steps, batches, blocks or through optimizer dynamics. |
+| DL01-D5-K04 | PASS_SCOPED — Role-order paired binary correctness final 0/192 per regime, operand L10/960 vs M116/960; all three final L role-order cosines >0.1 despite zero paired correctness. Joint final operand/operator alignment coexists with D4 competence failure. | Local TRAIN role-order swap subset, not full D4 L_role TEST; local alignment is insufficient to establish acquisition, not evidence of universal inability. |
+| DL01-D5-K05 | UNRESOLVED — Internal mechanism preventing functional acquisition remains unseparated among native representations, parameter sensitivity, pointwise objective and optimizer/multi-step dynamics. | Small routing norms are parameterization-dependent; no causal intervention or architecture selection. |
+
+D5 bounded diagnostic scientific evidence adjudicated; 60 prior entries preserved. F5 remains open.
