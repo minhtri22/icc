@@ -131,3 +131,14 @@ Evidence: [exact design](https://github.com/minhtri22/icc/blob/a318759cd6caf1ce0
 | DL01-G2-K06 | UNRESOLVED — Following negative canonical substitutions (D1), native scalar substitution also fails; both-operand replacement brings little improvement, additional native context improves descriptive scores (A I2 171/384 to I3 201/384; B I2 180/384 to full reference I3 206/384). Native computation versus representation incompatibility remains unseparated. | Refines D1-K05 with new native intervention evidence; q independent operator semantics, unique causal mechanism, absence of computation and architecture selection not established. Full reference parity is not computational proof. |
 
 G2 CLOSED_SCOPED_WITH_NEGATIVE_AND_UNRESOLVED_FINDINGS; preserve 53 prior entries. F5 OPEN, new scientific execution, TRAIN/TEST, D2–D4, architecture and F6/F7 locked.
+
+## 2026-12-13 — ICC F5 DL01 D4 V01
+
+Evidence from the [locked design](https://github.com/minhtri22/icc/commit/bf2f243a39bb2e96fe6f1297e67493a5dad60489), [acquisition receipt](https://github.com/minhtri22/icc/commit/abfe62c0d318d582585e296664b8c646fb5983d8) and [actual TEST scientific receipt](docs/ICC_F5_DL01_D4_ACTUAL_TEST_SCIENTIFIC_RECEIPT_V01.md). Ordinary Native Core terminal 6709, sealed result SHA-256 `d3946e89d4f7a5a6699ad13d7b0aa6e6d0611e4b479dafea15dc665d1ec08096`. Author QA verified 6,144 historical Local TEST rows from six frozen update-608 models, all truth-table coverage, and all three witness denominators.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D4-K01 | FAIL_SCOPED — H-L. All three Local-only seeds failed the locked Local acquisition and competence contract. Final TRAIN strict 352/512 each. TEST strict 706, 706 and 704/1,024, with 0/128 full strict groups per seed and every witness class below its locked floor. | B1155, seeds 113/227/349, 608 updates, fixed historical MI01 Local domain. The mechanism of the shortfall remains unresolved. |
+| DL01-D4-K02 | FAIL_SCOPED — H-J. Local-only did not rescue Local competence at this budget. L−M strict full-group gains were −3, −3 and 0/128, each below +7/128. All six seeds/regimes failed final Local competence. | Joint bundles tasks, batch size and target normalization. D4 evaluates Local outputs under the locked finite contract. |
+
+D4 scientific adjudication complete. The 58 existing entries are preserved. F5 remains open.
