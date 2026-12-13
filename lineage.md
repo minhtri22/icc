@@ -181,3 +181,16 @@ Evidence: [scientific result acceptance](docs/ICC_F5_DL01_D6_BOUNDARY_TRACE_SCIE
 | DL01-D6-K04 | PASS_SCOPED — Wrong/zero direction 191/384 and positive but insufficient magnitude 193/384; 0/384 both correct and all 384 preserve binary prediction despite changed oracle. Invariant controls preserve prediction 1081/1152, both correct 848/1152. | Distinguishes realized direction and magnitude failures on role-order TRAIN subset; not evidence of competence or new TEST result. |
 
 D6 bounded trace accepted and closed; underlying mechanism D5-K05 remains UNRESOLVED. 66 prior entries preserved. F5 OPEN.
+
+
+## 2026-12-14 — ICC F5 DL01 D6 Native Routing Capacity V01
+
+Evidence: [native role routing capacity adjudication](docs/ICC_F5_DL01_D6_NATIVE_ROLE_ROUTING_CAPACITY_ADJUDICATION_V01_VI.md). Six exact D4 final trace artifacts, 3072 native endpoints and 1536 pairs. All routing bounds and stored common/antisymmetric products verified by read-only algebra. No new model calls.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D6-K05 | PASS_SCOPED — Exact stochastic routing contrast capacity delta(S) is positive in all six; Joint .198415–.476946 exceeds Local .084952–.128647. All 3072 endpoints satisfy the chain abs(u-v)<=osc(rho)TV(l,r)<=osc(rho)<=delta(S)osc(x). | Exact cube contrast maximum, not reachable-encoder or task sufficiency guarantee. |
+| DL01-D6-K06 | PASS_SCOPED — Distinct realized utilization limitations: M113/M227 mean role TV .023746/.119530 and mean gap/rho-range .017059/.095058 despite larger routing capacity than Local. M349 mean routing utilization .925151 and TV-conditioned alignment .939577 yet 0/64 routed swap-closer and 0/64 correct. | Static slot contrast and high conditional utilization do not establish ordered functional competence. Native historical Local TRAIN endpoints; no causal intervention. |
+| DL01-D6-K07 | PASS_SCOPED — Absolute antisymmetric secant coefficient exceeds common coefficient in 192/192 Local changing pairs, 0/192 Joint. All Local models show small realized antisymmetric change despite larger coefficient; M113/M227 exhibit small mean absolute antisymmetric coefficient relative to common. | Realized finite secants, not global Jacobians or causal attribution. Underlying acquisition mechanism remains UNRESOLVED. |
+
+69 prior records preserved; F5 OPEN. No new experiment authorized.
