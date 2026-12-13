@@ -1,0 +1,75 @@
+{
+  "scope": "D6_OWNER_LOCAL_ONE_SHOT",
+  "parent": "CP90",
+  "design_commit": "62626b853be4f9aa639958afc24457aef45df873",
+  "qualified_commit": "b5a736bccf31a32a386ff2fe750d837c71541cdc",
+  "qualification_terminal": 6820,
+  "order": [
+    "L-113",
+    "L-227",
+    "L-349",
+    "M-113",
+    "M-227",
+    "M-349"
+  ],
+  "counts": {
+    "forward_rows": 3072,
+    "recurrent_transitions": 61440,
+    "head_rows": 3072,
+    "batches": 48,
+    "advance_batch_calls": 960,
+    "head_batch_calls": 48,
+    "pairs": 1536,
+    "changing": 384,
+    "invariant": 1152,
+    "backward": 0,
+    "optimizer": 0,
+    "test_rows": 0,
+    "retries": 0
+  },
+  "wall_s": 180,
+  "inner_s": 150,
+  "sampled_thread_cap": 4,
+  "rss_cap": 2147483648,
+  "evidence_cap": 16777216,
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "pins": {
+    "docs/ICC_F5_DL01_D6_ROLE_ORDER_BOUNDARY_TRACE_V01.py": "54f785f70e9b3b23ab0a38e0164df82838527d5441693b0aa1ca439b310619aa",
+    "docs/test_ICC_F5_DL01_D6_ROLE_ORDER_BOUNDARY_TRACE_V01.py": "0670547ded7a2077556779d47ce9bdcd5ed2f4ec138f4bf901766fddf81be549",
+    "docs/ICC_F5_DL01_D6_BOUNDARY_TRACE_QUALIFY_V01.py": "df08060430d12c1d895483a3906e769bce0b619f4b5b946b747760381128c250",
+    "docs/ICC_F5_DL01_D6_BOUNDARY_TRACE_QUALIFICATION_RECEIPT_V01.json": "36e8c65ea23a9a3514b13dc00313128f81bc0d3257bcdf381ed79b8c8ca03de4",
+    "docs/ICC_F5_DL01_D6_BOUNDARY_TRACE_SCIENTIFIC_OPERATOR_V01.py": "3171a30a56d3bf54d4034141a0c39891f31a309c7bfc2cd4741d625d389f9d3a",
+    "docs/ICC_F5_DL01_D6_BOUNDARY_TRACE_RUN_ONCE_V01.ps1": "8b4d7d9e3473b2a85ebb86c1bb94ff04535d906a3abd7333211753deb5372e4d",
+    "mi01/model.py": "bc2b8f7002b7965c42b679a2a7432dfb20b670d1fb28ca3a27c0c3a83fb6ac23",
+    "mi01/verifier.py": "cc810b7e0c45b5cc67ee1ec357fb642f57ba839f2876ab000d64dfe654601259",
+    "docs/ICC_F5_DL01_D4_EXECUTION_MANIFEST_V01.json": "7eb157b7b961a3b14a156a2e284b5cb943b7f45956e3866c207722f43cdd3367",
+    "diagnostics/ICC_F5_DL01_D4_V01/acquisition.json": "542c64b6fa21dfcc7b3e4dec7060934c3e7884af1631a377ddb06e8255316d0a",
+    "diagnostics/ICC_F5_DL01_D4_V01/L.train.json": "e6bf3d2608a7fa28e0baf9b1fdaac62baf522220a06a6d5e4f04d497850ef20b"
+  },
+  "scientific_execution": "NOT_ADMITTED_UNTIL_OWNER_CONFIRMATION",
+  "runtime_assurance": "SAMPLED_NOT_HARD_OS_ENFORCEMENT"
+}
