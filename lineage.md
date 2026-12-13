@@ -194,3 +194,15 @@ Evidence: [native role routing capacity adjudication](docs/ICC_F5_DL01_D6_NATIVE
 | DL01-D6-K07 | PASS_SCOPED — Absolute antisymmetric secant coefficient exceeds common coefficient in 192/192 Local changing pairs, 0/192 Joint. All Local models show small realized antisymmetric change despite larger coefficient; M113/M227 exhibit small mean absolute antisymmetric coefficient relative to common. | Realized finite secants, not global Jacobians or causal attribution. Underlying acquisition mechanism remains UNRESOLVED. |
 
 69 prior records preserved; F5 OPEN. No new experiment authorized.
+
+## 2026-12-14 — ICC F5 DL01 D6 Role-Order Sign Consistency V01
+
+Evidence: [role-order sign consistency adjudication](docs/ICC_F5_DL01_D6_ROLE_ORDER_SIGN_CONSISTENCY_ADJUDICATION_V01_VI.md). Six exact D4 update-608 native traces and the pinned Local TRAIN roster. Complete readback and recomputed SHA-256 verified for 3,072 endpoints and 1,536 role swaps. Operator-only matches use the same stored endpoints.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| DL01-D6-K08 | FAIL_SCOPED — Direct sign of u−v fails to recover ordered Boolean operand contrast as a consistent code. On 1,536 unequal endpoints it matches 767 times (123–132/256 per model). 45/768 unequal role swaps reverse sign, with 22/768 correctly oriented at both ends. On the 384 oracle-changing pairs, 20 have both signs correct and 0 have both output bits correct. | Exact observed sign on six update-608 D4 B1155 checkpoints, frozen historical Local TRAIN; Other representational codes remain unresolved. |
+| DL01-D6-K09 | PASS_SCOPED — L-349, M-113 and M-349 each have a fixed sign of u−v on all 512 native endpoints (negative, positive and negative, respectively), including all 256 equal-truth endpoints per model. L-113, L-227 and M-227 show variable sign and 20, 9 and 16 unequal role-swap sign reversals out of 128 per model. | Descriptive endpoint sign preference; Magnitude, nonlinear decodability and the causal origin of this preference remain unresolved. |
+| DL01-D6-K10 | PASS_SCOPED — Across exact operator-only matches with unequal truth operands, 1.869/2,304 preserve sign and 933/2,304 preserve the correct sign at both ends. Each fixed-sign model preserves sign on 384/384 but is correct at both endpoints on 192/384. Across four operators and both role directions, 0/192 unequal contexts have all eight signs correct. | Exact token-matched comparisons among recorded TRAIN traces; operator-specific task output, interventions and causal invariance remain outside this claim. |
+
+72 prior records preserved. F5 OPEN. No new experiment authorized.
