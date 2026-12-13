@@ -167,4 +167,4 @@ if (Test-Path -LiteralPath $TerminalFile) {
     Get-FileHash -LiteralPath $TerminalFile -Algorithm SHA256 | Format-List
 }
 if ($null -ne $Failure) { throw "NOT_ACCEPTED: $Failure. Preserve evidence. NO RETRY." }
-Write-Host "D6 COMPUTATION COMPLETE — pending scientific evidence adjudication" -ForegroundColor Green
+Write-Host "D6 COMPUTATION COMPLETE - pending scientific evidence adjudication" -ForegroundColor Green
