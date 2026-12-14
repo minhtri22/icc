@@ -1,0 +1,40 @@
+# ICC F5 NSI01 — Đối chiếu toán hạng liên tục và mã thay thế
+Operation ICC_F5_NSI01_CONTINUOUS_OPERAND_REFERENCE_ALIGNMENT_AND_ALTERNATE_CODE_ADJUDICATION; parent CP135; design V01 and scientific V02 remain frozen/closed. Author self-QA, retrospective read-only diagnostics, not new confirmatory assay. Aggregate ledger [JSON](ICC_F5_NSI01_CONTINUOUS_OPERAND_ALIGNMENT_LEDGER_V01.json), commit 17de4f90070cbec80193f31500d4b15c57037263, blob 01421eadd2a4aa0c91cd4e2b3bbdbae970be9bfc.
+## 1. Exact evidence and method
+Ordinary Native Core job rjob_ef994017cd07fcdc9492976294413267, terminal6976 SUCCEEDED exit0, stdout/stderr EOF, stderr empty. Read 12 native Arm I panels (3 seeds x initial/final x TRAIN/TEST), 6912 saved native rows; 1728 typed reference rows (576/seed), 32256 inherited witness joins; 43 distinct accessed member files verified raw SHA256/size against respective seal indexes. Typed input rows and labels independently derived from keys; typed reference stored logits 1728/1728 correct. Native stored output correctness matches sealed metrics in all 12 panels. Reference routes matched by (q,i,j,x) within same seed, each reference reused for two serializations, not new independent observations. Reference u,v are actual LC01 B306 routes, not raw Boolean bits: x@S.T followed by ordered role selection. Arm I uses same learned B306; comparison with R/J different core not part of this operation. No imports of model, no forwards, no optimizer updates, no roster draw or training, no source/architecture/loss changes.
+Define row error (|u-u*|+|v-v*|)/2; gap u-v; sign uses zero tolerance 1e-12 (explicit descriptive numerical convention, not preregistered capability threshold). Fixed transforms identity, swap, simultaneous complement, swap+complement evaluated separately on every row; no fitting, no per-context or per-seed selection, no claim of exhaustive alternate code search. Reference routes exactly operator independent and swap equivariant in all three saved references. Reference serialization invariance follows shared typed input. No full journal re-audit, no replay of model computation. Source read and ledger computations only.
+## 2. Alignment and ordered contrast
+| Split | Update | Rows | Coordinate MAE | Mean native abs gap | Mean typed abs gap | Gap MAE | Sign matches on unequal true bits |
+|---|---:|---:|---:|---:|---:|---:|---:|
+|TRAIN|0|1152|0.427466|0.026470|0.409331|0.420789|288/576|
+|TRAIN|608|1152|0.394970|0.081187|0.409331|0.446445|269/576|
+|TEST|0|2304|0.427464|0.026374|0.407570|0.419269|578/1152|
+|TEST|608|2304|0.409676|0.076938|0.407570|0.443431|559/1152|
+0/6912 native pairs exactly or within 1e-12 of typed pair. At final TEST mean abs gap is 18.88% of typed mean; TRAIN19.83%. Learning increases native gap magnitude while gap error increases and sign agreement does not improve. Gap compression is a mean property, not an upper bound on all rows or proof of causal insufficiency. Individual final TEST seeds: 113 179/384, 227 198/384, 349 182/384 ordered sign matches; mean native gaps .066683/.062048/.102084 vs reference .405704/.410525/.406482. All unequal-bit references have nonzero gap at tolerance.
+## 3. Fixed alternative code tests
+| Fixed map | TRAIN final MAE | TRAIN sign /576 | TEST final MAE | TEST sign /1152 |
+|---|---:|---:|---:|---:|
+|(u,v)|.394970|269|.409676|559|
+|(v,u)|.389405|307|.409587|593|
+|(1-u,1-v)|.465986|307|.451984|593|
+|(1-v,1-u)|.471485|269|.451993|559|
+No one of four maps restores universal ordered sign agreement, or close mean coordinate alignment. No model output is computed under these maps; they are purely comparison of stored coordinates. Not a proof that nonlinear/context-dependent or joint (u,v,q) codes cannot exist. On unequal-bit role-swap pairs: final TRAIN sign reversal75/288, both ends match reference28/288; final TEST reversal171/576, both ends77/576. Final TEST mean swap-equivariance error per coordinate .202817 vs .037282 initial. Near-exact TRAIN behavior can coexist with noncanonical ordered operand geometry.
+## 4. Witness-local changes
+Each value is mean L1 change in the ordered pair across stored witness endpoints. Equal denominator for selected and irrelevant within each split. Reference irrelevant-bit effect is NONZERO due to soft B306 routing; do not assert it vanishes.
+| Family | TRAIN pairs | Native | Typed | TEST pairs | Native | Typed |
+|---|---:|---:|---:|---:|---:|---:|
+|Selected bit|1152|.404300|.904511|2304|.294670|.907018|
+|Irrelevant bit|1152|.167892|.095489|2304|.298086|.092982|
+|Operator only|1152|.456361|0|2304|.425765|0|
+|Serialization only|576|.142049|0|1152|.188795|0|
+|Swap roles|576|.234365|.818663|1152|.373888|.815141|
+|One role replacement|0|NA|NA|2304|.216689|.409331|
+Selected/irrelevant change ratio TRAIN native2.408 vs typed9.472; TEST native0.989 vs typed9.755. On TEST the two mean effects are nearly equal with irrelevant slightly larger; no claim that every selected effect is less than every irrelevant effect. Component-direction matching on selected TEST changes2616/4608, swap1003/2016 nonzero reference components, one-role1034/2016. For operator-only, all 6912 final native route components change beyond 1e-12 while corresponding typed components remain exactly invariant (2304 TRAIN +4608 TEST); serialization likewise 3456/3456 (1152+2304). One-role TEST2592/2592 reference-zero components change in native ledger. This latter set includes unchanged role coordinate and reference degeneracies; not solely a count of unchanged-role effects. These are observed entanglement and selectivity failures, not causal attribution.
+## 5. Scientific disposition
+NSI01-K11 PASS_SCOPED: observed compressed/misaligned routed operands under fixed B306. Final TEST native mean absolute gap .076938 vs typed .407570; ordered sign559/1152 unequal-bit endpoints; initial578/1152. Final gap error .443431 vs initial .419269. Training amplifies contrast but does not restore reference ordering on this corpus.
+NSI01-K12 PASS_SCOPED: no universal ordered-sign recovery under four fixed simple maps; final TEST559 or593/1152. Role-swap both-reference-sign77/576 and generic reversal171/576. Descriptive tests, not exhaustive alternate-code impossibility or functional intervention.
+NSI01-K13 PASS_SCOPED: operand dependence on operator and serialization despite exact typed route invariance; all 6912 final operator-only and3456 serialization-only native coordinate changes nonzero at 1e-12. Operand and operator/representation pathways not cleanly separated in the observed native state. Causal role unresolved.
+NSI01-K14 PASS_SCOPED: typed selected/irrelevant route change contrast9.755 on TEST; native0.989, with mean L1 .294670 vs .298086. Relative selectivity seen on TRAIN2.408 not preserved on TEST. Fixed witness corpus, not a statistical causal estimate.
+NSI01-K15 UNRESOLVED: existence of transferable alternate joint code (u,v,q) and causal sufficiency of operand misalignment versus operator channel misalignment. Coordinate and fixed-transform tests reject simple reference equivalence but cannot decide every noncanonical representation or prove which error causes output failure.
+## 6. Next single scientific question
+ICC_F5_NSI01_OPERAND_OPERATOR_CAUSAL_SUFFICIENCY_MINIMAL_DESIGN. Form a minimal prospective causal contrast at frozen B306 readout input (u,v,q): native vs typed routed operand pair crossed with native vs typed operator channel. Reuse sealed matched inputs/checkpoints and native/native + typed/typed observations where exact. Design a bounded matched hybrid readout test only, not execute it or create additional data in this operation. Compare restoration by operands alone, operator alone, both, and residual interaction. Explicitly distinguish causal sufficiency of substitutions from original learning mechanism; no new decoder fitting, training, supervision, loss or architecture change. New model/readout work requires separately defined bounded design and Owner admission. F5 OPEN.
