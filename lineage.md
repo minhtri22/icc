@@ -236,3 +236,18 @@ Evidence: [localization report](docs/ICC_F5_NSI01_SEMANTIC_INTERFACE_RELATIONAL_
 | NSI01-K10 | UNRESOLVED — Whether a transferable alternate continuous operand code exists, and which noncanonical field or operand formation defects causally explain generalization failure. | Requires further fixed comparison of stored routes with matched typed references; no new model execution authorized. |
 
 80 prior records preserved; 85 total (47 PASS, 21 FAIL, 17 UNRESOLVED). F5 OPEN. Scientific V02 remains closed and consumed.
+
+
+## 2026-12-14 — ICC F5 NSI01 Continuous Operand Reference Alignment and Alternate Code Adjudication V01
+
+Evidence: [alignment report](docs/ICC_F5_NSI01_CONTINUOUS_OPERAND_REFERENCE_ALIGNMENT_AND_ALTERNATE_CODE_ADJUDICATION_V01_VI.md), [ledger](docs/ICC_F5_NSI01_CONTINUOUS_OPERAND_ALIGNMENT_LEDGER_V01.json). Read-only terminal6976; 12 Arm I panels, 6912 native rows, 1728 typed reference rows, 32256 witness joins; 43 accessed member hashes/lengths verified; zero new model work.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K11 | PASS_SCOPED — Routed operand contrast compressed/misaligned: final TEST mean abs gap .076938 vs typed .407570, sign559/1152 unequal-bit endpoints; initial578/1152. Gap MAE .443431 vs initial .419269. | Observed fixed B306 reference, mean properties, no causal sufficiency claim. |
+| NSI01-K12 | PASS_SCOPED — Four fixed maps identity/swap/complement/swap+complement give final TEST ordered sign559/593/593/559 of1152. Unequal-bit role-swap reversal171/576, both endpoints reference-sign correct77/576. | No fitting or transformed model execution; not exhaustive alternate-code impossibility. |
+| NSI01-K13 | PASS_SCOPED — All6912 final operator-only and3456 serialization-only native route coordinate changes exceed 1e-12 despite exact typed route invariance. | Observed dependence, not causal attribution; tolerance descriptive. |
+| NSI01-K14 | PASS_SCOPED — Final TEST selected/irrelevant mean route L1 change ratio native .989 vs typed9.755; TRAIN native2.408 vs typed9.472. | Fixed witness corpus, aggregate selectivity not every individual pair. |
+| NSI01-K15 | UNRESOLVED — Transferable alternate joint (u,v,q) code and relative causal sufficiency of operand vs operator channel defects. | Fixed coordinate comparisons cannot establish causal restoration; minimal prospective substitution design needed. |
+
+85 prior records preserved; 90 total (51 PASS, 21 FAIL, 18 UNRESOLVED). F5 OPEN. Scientific V02 remains closed and consumed; no new execution authorized.
