@@ -146,12 +146,15 @@ def main():
             for cond in ("C10","C01"):
                 f=hybrid(native,typed,cond);validate_hybrid(f,native,typed,cond)
                 binding={"seed":seed,"condition":cond,"rows":768,"core":m["seeds"][str(seed)]["core"],"native":m["seeds"][str(seed)]["native"],"reference":m["seeds"][str(seed)]["ref_output"],"keys":m["custody_members"]["keys.json"]}
+                inp=s.put(f"input-{seed}-{cond.lower()}","custodian",binding,{"input.bin":f.astype("<f8",copy=False).tobytes()})
+                mem=s.get(inp,"custodian",binding);f=arr(mem["input.bin"],768,6);validate_hybrid(f,native,typed,cond)
                 need(count+768<=4608 and batches<6,"readout budget");sample("before-"+cond)
-                j.add("WORK_RESERVED",seed=seed,condition=cond,rows=768)
+                j.add("WORK_RESERVED",seed=seed,condition=cond,rows=768,input_seal=inp["seal"])
                 z=readout(raw,f);count+=768;batches+=1;sample("after-"+cond)
-                rec=s.put(f"hybrid-{seed}-{cond.lower()}","evaluator",binding,{"input.bin":f.astype("<f8",copy=False).tobytes(),"logits.bin":z.astype("<f8",copy=False).tobytes()})
-                mem=s.get(rec,"evaluator",binding);validate_hybrid(arr(mem["input.bin"],768,6),native,typed,cond)
-                zs[cond]=arr(mem["logits.bin"],768,2);refs.append(rec);j.add("WORK_COMPLETED",seed=seed,condition=cond,rows=768,seal=rec["seal"])
+                ob={**binding,"input_seal":inp["seal"]}
+                rec=s.put(f"hybrid-{seed}-{cond.lower()}","evaluator",ob,{"logits.bin":z.astype("<f8",copy=False).tobytes()})
+                mem=s.get(rec,"evaluator",ob);validate_hybrid(arr(s.get(inp,"custodian",binding)["input.bin"],768,6),native,typed,cond)
+                zs[cond]=arr(mem["logits.bin"],768,2);refs.append({"input":inp,"output":rec});j.add("WORK_COMPLETED",seed=seed,condition=cond,rows=768,seal=rec["seal"])
             scored=[score(zs[c],keys,labels,groups,pairs) for c in CONDITIONS]
             base=scored[0][0];expected=m["baseline"][str(seed)]
             need(base["binary_correct"]==expected["binary_correct"] and base["groups_exact"]==expected["groups_exact"] and base["witnesses"]==expected["witnesses"] and base["per_operator"]==expected["per_operator"] and scored[3][0]["exact"],"baseline")
