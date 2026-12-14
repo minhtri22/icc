@@ -251,3 +251,20 @@ Evidence: [alignment report](docs/ICC_F5_NSI01_CONTINUOUS_OPERAND_REFERENCE_ALIG
 | NSI01-K15 | UNRESOLVED — Transferable alternate joint (u,v,q) code and relative causal sufficiency of operand vs operator channel defects. | Fixed coordinate comparisons cannot establish causal restoration; minimal prospective substitution design needed. |
 
 85 prior records preserved; 90 total (51 PASS, 21 FAIL, 18 UNRESOLVED). F5 OPEN. Scientific V02 remains closed and consumed; no new execution authorized.
+
+
+## 2026-12-14 — ICC F5 NSI01 Operand/Operator Causal Sufficiency V01
+
+Evidence: [exact one-shot execution and scientific settlement](docs/ICC_F5_NSI01_CAUSAL_EXACT_ONE_SHOT_EXECUTION_AND_SCIENTIFIC_SETTLEMENT_V01_VI.md), Owner terminal 368836042b77a08e87b152af6c6c1deb3816af973ba30b6df6a48b64d8069530; raw self-QA terminal7016. 4608 new readout rows, 9216 scored condition rows, 46080 witness joins; 24 seals/66 members and all hybrid input bytes verified. No new full-model calls or training.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K16 | FAIL_SCOPED — H-O: operand restoration alone does not restore exact function: C10 614/594/638 of768, groups34/46/39 of96. | Same-seed frozen B306, historical matched TEST, native operator retained. |
+| NSI01-K17 | FAIL_SCOPED — H-Q: operator restoration alone does not restore exact function: C01 554/553/529 of768, groups1/0/4 of96. | Native routed operands retained; not a universal impossibility claim. |
+| NSI01-K18 | PASS_SCOPED — Joint reference substitution C11 restores 2304/2304 matched rows and288/288 groups, while neither single does. Pattern0001 occurs on109/792 native-failed rows and168/281 native-inexact groups. | C11 inherited typed positive reference (1152 distinct TEST contexts); both substitutions needed only within tested alternatives for those patterns. |
+| NSI01-K19 | PASS_SCOPED — Locked partial-advantage rule favors C10: more correct rows AND exact groups than C01 on all three seeds. Total1846 vs1636 correct;119 vs5 exact groups. | Partial functional restoration, not H-O PASS or exclusive causal origin. |
+| NSI01-K20 | PASS_SCOPED — Positive aggregate factorial interaction per seed in correctness, exact groups and margin. Pooled row interaction334/2304, group171/288; row signs479 positive/178 negative/1647 zero. | Nonadditivity of fixed substitutions; not uniform or proof of original learning mechanism. |
+| NSI01-K21 | PASS_SCOPED — Single substitutions produce rescue and damage: C10 582/792 native failures rescued,248/1512 native successes lost; C01 279 rescued,155 lost. | Isolated canonical replacement not monotone; observed compatibility depends on counterpart. |
+| NSI01-K22 | UNRESOLVED — Upstream value/ordered-role/operator formation mechanism and existence of transferable noncanonical joint code. | K15 relative sufficiency adjudicated within fixed boundary by K16–K21; learning origin and alternate representations remain open. |
+
+90 prior records preserved; 97 total (55 PASS, 23 FAIL, 19 UNRESOLVED). Causal V01 one-shot consumed; no retry or further execution authorized. F5 OPEN.
