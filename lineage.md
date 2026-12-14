@@ -221,3 +221,18 @@ Evidence: [scientific V02 self-QA and settlement](docs/ICC_F5_NSI01_SCIENTIFIC_V
 | NSI01-K05 | UNRESOLVED — H-I/J conditional test NOT_ADJUDICATED because H-A FAIL; descriptive exact TEST group gains I-J -1/0/+1. | Joint scratch comparison not matched trainable parameter count; no architecture-superiority conclusion. |
 
 75 prior records preserved; 80 total (43 PASS, 21 FAIL, 16 UNRESOLVED). F5 OPEN. Scientific V02 one-shot consumed. No new execution authorized.
+
+
+## 2026-12-14 — ICC F5 NSI01 Semantic Interface Relational Generalization Failure Localization V01
+
+Evidence: [localization report](docs/ICC_F5_NSI01_SEMANTIC_INTERFACE_RELATIONAL_GENERALIZATION_FAILURE_LOCALIZATION_V01_VI.md) and [aggregate ledger](docs/ICC_F5_NSI01_RELATIONAL_GENERALIZATION_LOCALIZATION_LEDGER_V01.json). Read-only job terminal6970: 36 native panels, 20,736 stored rows, 96,768 witness joins and 18 final hard panels; accessed member hashes checked, derived metrics match sealed verifier. No new model work.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K06 | PASS_SCOPED — Arm I final canonical all-four value exact103/1152 TRAIN and189/2304 TEST; operator544/1152 and1062/2304; both ordered roles47/1152 and91/2304. Near-exact native TRAIN does not imply canonical field recovery. | Fixed threshold/argmax decoding; alternate continuous code not excluded. |
+| NSI01-K07 | PASS_SCOPED — Same-slot role argmax656/1152 TRAIN and1257/2304 TEST, equal to aggregate hard-invalid counts;1413/2637 native-correct rows have invalid hard projection. | Soft role distributions may differ; overlap causality or benefit of masking unresolved. |
+| NSI01-K08 | PASS_SCOPED — Invariant-oracle output flips on serialization23/576 TRAIN vs216/1152 TEST and irrelevant-bit changes38/1152 vs700/2304. | Descriptive fixed witness corpus, not independent statistical samples or causal localization. |
+| NSI01-K09 | PASS_SCOPED — Oracle-changing both-correct selected-bit pairs540/576 TRAIN vs247/1152 TEST; operator545/576 vs517/1152; swap171/192 vs108/384; one-role replacement99/576 TEST. | Partial relational response, no exact generalization or H-I re-adjudication. |
+| NSI01-K10 | UNRESOLVED — Whether a transferable alternate continuous operand code exists, and which noncanonical field or operand formation defects causally explain generalization failure. | Requires further fixed comparison of stored routes with matched typed references; no new model execution authorized. |
+
+80 prior records preserved; 85 total (47 PASS, 21 FAIL, 17 UNRESOLVED). F5 OPEN. Scientific V02 remains closed and consumed.
