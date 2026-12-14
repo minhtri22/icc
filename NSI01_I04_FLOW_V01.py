@@ -74,6 +74,7 @@ class Store:
     def get(self,rec,role,binding):
         b={**self.base,**binding}
         need(rec["role"]==role and rec["binding"]==b,"binding or role mismatch")
+        need(rec["name"].isascii() and rec["name"].replace("-","").isalnum(),"artifact name")
         path=self.root/rec["name"]
         seal=(path/"seal.json").read_bytes();need(sha(seal)==rec["seal"],"seal digest")
         index=json.loads(seal);need(index["role"]==role and index["principal"]=="procedural-"+role and index["binding"]==h(b),"seal provenance")
@@ -273,7 +274,7 @@ def execute(m,root,manifest_sha,rt):
     released=s.get(tr,"custodian",{"partition":"TRAIN","custody":private["TRAIN"]["seal"]})
     need(set(released)=={"tokens.bin","labels.bin","release.json"},"learner release scope")
     release=json.loads(released["release.json"]);release_digest=h(release)
-    expect_denial("tampered_train",lambda:n.train_arrays(bytes([0])+released["tokens.bin"][1:],released["labels.bin"],release),checks)
+    expect_denial("tampered_train",lambda:n.train_arrays(bytes([(released["tokens.bin"][0]+1)%20])+released["tokens.bin"][1:],released["labels.bin"],release),checks)
     expected_runs=[(seed,arm) for seed in p["seeds"] for arm in ARMS]
     snapshots={};terminals={};sources={}
     def release_test():
@@ -409,9 +410,9 @@ def execute(m,root,manifest_sha,rt):
     b=Budget(Work(updates=1,artifact_bytes=2<<20,active_ns=10),Work(artifact_bytes=1<<20,active_ns=1),2<<30,4)
     need(not b.reserve("overflow",Work(updates=2,active_ns=1),2<<30,4),"budget denial");checks["budget_breach"]="denied"
     expect_denial("scientific_entry_locked",deny_science,checks)
-    expect_denial("tampered_journal",lambda:j.audit(j.path.read_bytes().replace(b'"seq":1,',b'"seq":9,',1)),checks)
+    expect_denial("tampered_journal",lambda:j.audit(j.path.read_bytes().replace(b'"seq":1}',b'"seq":9}',1)),checks)
     expect_denial("incomplete_scientific_decision",lambda:adjudicate_scientific({},{}),checks)
-    need(len(checks)==9,"negative control count")
+    need(len(checks)==10,"negative control count")
     # Decision unit witnesses use fabricated aggregate dictionaries, never scientific roster/model instances.
     def fabricated():
         agg={}
