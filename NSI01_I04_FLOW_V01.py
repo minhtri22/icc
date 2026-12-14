@@ -132,15 +132,18 @@ class Guard:
         increment={kind:rows,("updates" if train else "score_passes"):1}
         need(all(self.count[k]+v<=self.c[k] for k,v in increment.items()),"phase budget")
         self.sample("before-"+kind)
-        # Logical counters are reserved before a model call; wall is separately sampled.
+        # Conservative per-unit reservation plus actual sampled total wall deadline.
+        unit_ns=2_000_000_000 if self.p["mode"]=="SYNTHETIC" or not train else 200_000_000
         bound=Work(updates=int(train),train_rows=rows if train else 0,score_rows=0 if train else rows,
-                   forward_batches=int(train),backward_batches=int(train),score_passes=int(not train),active_ns=1)
+                   forward_batches=int(train),backward_batches=int(train),score_passes=int(not train),active_ns=unit_ns)
         need(self.b.reserve(kind,bound,2<<30,4),"budget reservation")
         self.j.add("WORK_RESERVED",kind=kind,rows=rows,identity=identity)
+        started=time.monotonic_ns()
         result=fn()
+        elapsed=time.monotonic_ns()-started
         r,t,size=self.sample("after-"+kind)
         need(self.b.observe(Work(updates=int(train),train_rows=rows if train else 0,score_rows=0 if train else rows,
-            forward_batches=int(train),backward_batches=int(train),score_passes=int(not train),active_ns=0),True,r,t,size,0),"budget observation")
+            forward_batches=int(train),backward_batches=int(train),score_passes=int(not train),active_ns=elapsed),True,r,t,size,0),"budget observation")
         for k,v in increment.items():self.count[k]+=v
         self.j.add("WORK_COMPLETED",kind=kind,rows=rows,identity=identity)
         return result
@@ -178,7 +181,17 @@ def ref_inputs(p,seed):
 def source_core(p,seed,arm):
     if p["mode"]=="SCIENTIFIC":
         deny_science()
-        raise PermissionError("scientific source binding must be separately admitted")
+        pins={
+            (113,0):"9f90ce3afe265911becd8ded1e6fe0e37289a2b9086ad1243bfea30d98dde756",
+            (113,1000):"ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+            (227,0):"fb9d3029b67b08c3fb28b70d4d7a5df05446094cf4f310e3267e76cd78ea5ed8",
+            (227,1000):"605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+            (349,0):"11d1923d6ec1cae0f5003c77f4c9bf3336853cb85fff0fc9e17dff9318645df3",
+            (349,1000):"bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856"}
+        u=1000 if arm=="I" else 0
+        path=Path("diagnostics/LC01_TRUSTED_ACQUISITION_V02")/f"checkpoint-B-{seed}-{u}"/"parameters.bin"
+        raw=path.read_bytes();need(len(raw)==2448 and sha(raw)==pins[seed,u],"historical B306 binding")
+        return raw
     need(seed in SYN["seeds"],"non-fixture seed")
     c=lc.initialize("B",seed+100 if arm=="I" else seed)
     return lc.checkpoint_bytes("B",c)
@@ -243,11 +256,12 @@ def expect_denial(name,fn,checks):
     else:raise RuntimeError("negative control accepted: "+name)
 
 def execute(m,root,manifest_sha,rt):
-    p=m["profile"];need(p==SYN,"implementation-only fixture required")
+    p=m["profile"];need(p in (SYN,SCI),"exact profile required")
+    if p==SCI:deny_science()
     s=Store(root,p,{"manifest":manifest_sha,"runtime":h(rt),"profile":h(p),"source":h(m["source"])})
     j=Journal(s);g=Guard(s,j);checks={}
     g.sample("start")
-    rows=synthetic_rows(p)
+    rows=synthetic_rows(p) if p==SYN else scientific_rows()
     need(set(rows["TRAIN"][0]).isdisjoint(rows["TEST"][0]),"split overlap")
     private={}
     for part,(keys,tokens,labels) in rows.items():
@@ -316,7 +330,7 @@ def execute(m,root,manifest_sha,rt):
     # Evaluator sees token-only inputs after closure; verifier reads private labels separately.
     inputs={"TRAIN":released["tokens.bin"],"TEST":test_tokens}
     ids=np.frombuffer(inputs["TRAIN"]+inputs["TEST"],dtype=np.uint8).reshape(-1,20)
-    native={};hard={};reference={};metrics={};ref_metrics={}
+    native={};hard={};reference={};metrics={};ref_metrics={};verified={};reference_inputs={}
     def panel_binding(seed,arm,u,part):
         return {"run":[seed,arm,u],"partition":part,"checkpoint":snapshots[seed,arm,u]["seal"],
                 "closure":closure["seal"],"release":(tr if part=="TRAIN" else test_release)["seal"],"inputs":sha(inputs[part])}
@@ -353,12 +367,13 @@ def execute(m,root,manifest_sha,rt):
         ref_c=s.put(f"reference-input-{seed}","custodian",{"seed":seed},{"typed.bin":raw,"keys.json":canonical(keys),"labels.bin":y})
         # Typed input only is given to original native B306 reference forward.
         z,route=g.run("reference_rows",len(x),lambda:lc.forward("B",lc.decode_checkpoint("B",core),np.frombuffer(raw,dtype="<f8").reshape(-1,16)),[seed])
-        b={"seed":seed,"core":sha(core),"custody":ref_c["seal"],"input":sha(raw)}
+        b={"seed":seed,"core":sha(core),"custody":ref_c["seal"],"input":sha(raw),"closure":closure["seal"]}
         rec=s.put(f"reference-output-{seed}","evaluator",b,{"logits.bin":z.astype("<f8").tobytes(),"routes.bin":route.astype("<f8").tobytes()})
-        add_unique(reference,seed,rec)
+        add_unique(reference,seed,rec);reference_inputs[seed]=ref_c
         a=s.get(ref_c,"custodian",{"seed":seed});v=s.get(rec,"evaluator",b)
         zz=np.frombuffer(v["logits.bin"],dtype="<f8").reshape(-1,2)
-        need(len(zz)==len(a["labels.bin"])==p["ref"],"reference evidence count")
+        need(len(zz)==len(a["labels.bin"])==p["ref"] and len(v["routes.bin"])==16*p["ref"],"reference evidence count")
+        need(a["typed.bin"]==raw and json.loads(a["keys.json"])==json.loads(canonical(keys)),"reference input binding")
         ref_metrics[seed]=int((strict_bits(zz)==np.frombuffer(a["labels.bin"],dtype=np.uint8)).sum())
     complete(expected_native,list(native));complete(expected_hard,list(hard));complete(p["seeds"],list(reference))
     expect_denial("missing_panel",lambda:complete(expected_native,list(native)[:-1]),checks)
@@ -373,9 +388,19 @@ def execute(m,root,manifest_sha,rt):
         latent=np.frombuffer(mem["observed.bin"],dtype="<f8").reshape(-1,20)[:,4:]
         bits=None
         if k in hard:bits=verify_hard(latent,s.get(hard[k],"evaluator",{**panel_binding(*k),"native":native[k]["seal"]}))
-        metrics[k]=synthetic_score(keys,a["tokens.bin"],a["labels.bin"],mem["observed.bin"],bits)
-        s.put(f"verified-{seed}-{arm}-{u}-{part.lower()}","verifier",{"native":native[k]["seal"],"hard":hard[k]["seal"] if k in hard else None,"custody":private[part]["seal"]},
+        if p==SYN:
+            start=0 if part=="TRAIN" else p["train"]
+            expected_keys=list(range(start,start+(p["train"] if part=="TRAIN" else p["test"])))
+            need(keys==expected_keys and a["labels.bin"]==bytes(i%2 for i in expected_keys),"independent fixture labels")
+            metrics[k]=synthetic_score(keys,a["tokens.bin"],a["labels.bin"],mem["observed.bin"],bits)
+        else:
+            keys=[tuple(k0) for k0 in keys]
+            need(a["labels.bin"]==bytes(e.oracle(k0) for k0 in keys),"custodian oracle agreement")
+            metrics[k]=e.score_panel(part,keys,a["tokens.bin"],mem["observed.bin"],None if bits is None else bits.tolist())
+        rec=s.put(f"verified-{seed}-{arm}-{u}-{part.lower()}","verifier",{"native":native[k]["seal"],"hard":hard[k]["seal"] if k in hard else None,"custody":private[part]["seal"]},
               {"metrics.json":canonical(metrics[k])})
+        add_unique(verified,k,rec)
+    complete(expected_native,list(verified))
     # Fail-closed controls do not invoke model forwards or optimizer updates.
     fake=np.full((1,16),.25,dtype=np.float64);fake[:,:4]=.5
     projection,ok=n.hard(fake);need(not ok.any(),"invalid projection accepted")
@@ -387,10 +412,40 @@ def execute(m,root,manifest_sha,rt):
     expect_denial("tampered_journal",lambda:j.audit(j.path.read_bytes().replace(b'"seq":1,',b'"seq":9,',1)),checks)
     expect_denial("incomplete_scientific_decision",lambda:adjudicate_scientific({},{}),checks)
     need(len(checks)==9,"negative control count")
+    # Decision unit witnesses use fabricated aggregate dictionaries, never scientific roster/model instances.
+    def fabricated():
+        agg={}
+        for seed in SCI["seeds"]:
+            for arm in ARMS:
+                for u in (0,608):
+                    for part in PARTS:
+                        N=e.COUNT[part];good=arm=="I" and u==608
+                        agg[seed,arm,u,part]={"binary_correct":N if good else N-1,
+                            "semantics_exact":N if good else N-1,"hard_correct":N if good else N-1,
+                            "groups_exact":N//8 if good else N//8-7,
+                            "per_operator":{q:N//3 for q in e.TABLE},
+                            "witnesses":{name:[a,b,a,b] for name,a,b in zip(e.NAMES,e.EXPECTED[part],e.CHANGED[part])}}
+        return agg
+    refs={seed:True for seed in SCI["seeds"]};agg=fabricated()
+    d=adjudicate_scientific(agg,refs)
+    need(all(d[k]=="PASS_SCOPED" for k in ("H-A","H-S","H-I/R","H-I/J")),"decision positive")
+    agg[113,"I",608,"TEST"]["hard_correct"]=0
+    need(adjudicate_scientific(agg,refs)["H-S"]=="FAIL_SCOPED" and adjudicate_scientific(agg,refs)["H-A"]=="PASS_SCOPED","semantic separation")
+    agg=fabricated();agg[227,"R",608,"TEST"]["groups_exact"]=90
+    need(adjudicate_scientific(agg,refs)["H-I/R"]=="NOT_SUPPORTED_SCOPED" and adjudicate_scientific(agg,refs)["H-I/J"]=="PASS_SCOPED","paired threshold")
+    agg=fabricated()
+    for part in PARTS:agg[113,"I",0,part]=dict(agg[113,"I",608,part])
+    need(adjudicate_scientific(agg,refs)["H-A"]=="UNRESOLVED_FIXED_COMPETENCE","initial competence")
+    refs[349]=False;need(adjudicate_scientific(fabricated(),refs)["H-A"]=="INVALID_REFERENCE","reference validity")
+    decisions=None if p==SYN else adjudicate_scientific(metrics,{seed:ref_metrics[seed]==p["ref"] for seed in p["seeds"]})
+    outcome=s.put("verification-outcome","verifier",{"closure":closure["seal"],"test_release":test_release["seal"]},
+        {"outcome.json":canonical({"mode":p["mode"],"panels":[verified[k] for k in expected_native],
+          "references":[{"seed":seed,"input":reference_inputs[seed]["seal"],"output":reference[seed]["seal"],"correct":ref_metrics[seed]} for seed in p["seeds"]],
+          "decisions":decisions,"fabricated_decision_checks":5})})
     need(g.count["updates"]==g.c["updates"] and g.count["train_rows"]==g.c["train_rows"] and
          g.count["native_rows"]==g.c["native_rows"] and g.count["reference_rows"]==g.c["reference_rows"] and
          g.count["score_passes"]==g.c["score_passes"] and g.count["hard_rows"]<=g.c["hard_rows"],"work totals")
-    j.add("VERIFICATION_CLOSED",panels=len(metrics),negative_controls=checks,counts=g.count)
+    j.add("VERIFICATION_CLOSED",panels=len(metrics),outcome=outcome["seal"],negative_controls=checks,counts=g.count)
     events=j.audit()
     need(sum(r["event"]=="WORK_RESERVED" for r in events)==sum(r["event"]=="WORK_COMPLETED" for r in events)==g.c["updates"]+g.c["score_passes"],"work journal")
     g.sample("terminal",terminal=True)
@@ -400,7 +455,7 @@ def execute(m,root,manifest_sha,rt):
         "snapshots":len(snapshots),"acquisition_terminals":len(terminals),"native_panels":len(native),
         "hard_panels":len(hard),"reference_panels":len(reference),"verified_panels":len(metrics),
         "negative_controls":checks,"journal_sha256":digest(j.path),"journal_tail":j.tail,"journal_events":len(events),
-        "closure_seal":closure["seal"],"test_release_seal":test_release["seal"],"resource_samples":g.samples,
+        "closure_seal":closure["seal"],"test_release_seal":test_release["seal"],"verification_outcome_seal":outcome["seal"],"fabricated_decision_checks":5,"resource_samples":g.samples,
         "peak_rss_bytes":g.peak_rss,"peak_threads":g.peak_threads,"synthetic_reference_correct":ref_metrics,
         "scientific_roster":False,"scientific_forwards":0,"scientific_updates":0,"scientific_verdicts":None,
         "artifact_bytes_before_terminal":disk(root),"runtime":rt}
