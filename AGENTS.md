@@ -36,3 +36,12 @@ Các quy tắc trên không bỏ nguyên tắc nhân quả, chống leakage, ng�
 - Không ghi governance hoặc infrastructure vào lineage.md. Không merge mã nghiên cứu chưa nghiệm thu vào main. Không mở F3 tự động.
 
 **Scientific Knowledge First.**
+
+## Bổ sung Owner — 2026-12-14: Author tự QA (CANONICAL)
+
+Owner quyết định: “không mở nhiều nghiệm thu độc lập nữa, phải tự QA vì đây là nghiên cứu cá nhân”. Áp dụng ngay cho ICC. Điều khoản mới ưu tiên hơn mọi yêu cầu mở phiên Reviewer B / distinct acceptance mặc định trong quy trình cũ; bảo toàn nguyên trạng các nghiệm thu lịch sử và thiết kế khoa học đã khóa.
+
+- Author chịu trách nhiệm trọn vòng câu hỏi → thiết kế → triển khai → thực thi được cấp quyền → tự QA → phân xử → ghi tri thức. Không tạo phiên reviewer tách biệt hoặc gate nghiệm thu độc lập mặc định. Chỉ thực hiện review bên ngoài khi Owner yêu cầu cụ thể.
+- Tự QA dựa vào raw evidence, kiểm tra mã/nguồn, tính lại kết quả bằng verifier hoặc phương pháp kiểm tra riêng, đối soát negative controls, leakage, split, budget, provenance và terminal theo claim. Phân biệt verifier độc lập về logic/data flow với một phiên reviewer độc lập về tổ chức. Không gọi tự QA là distinct independent acceptance.
+- Dùng lại bằng chứng đã đủ, không chạy lại hoặc tạo checkpoint/gate chỉ vì cần đổi nhãn nghiệm thu. Báo đúng giới hạn, sai lệch và uncertainty. Giữ tiêu chí PASS/FAIL/UNRESOLVED/INVALID theo prereg; không tự tăng budget, sửa threshold, bỏ đối chứng hoặc thay scientific admission bằng policy.
+- Quyền thực thi, custody, lease và các khóa roster/TRAIN/TEST hiện hành vẫn có hiệu lực đến khi được cấp quyền đúng hợp đồng. Không bypass. Không thêm lỗi hạ tầng hoặc governance vào lineage.md.
