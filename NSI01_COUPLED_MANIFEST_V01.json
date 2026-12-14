@@ -1,0 +1,71 @@
+{
+  "schema": "icc-nsi01-coupled-proposal/1",
+  "operation": "ICC_F5_NSI01_COUPLED_SEMANTIC_FORMATION",
+  "parent_cp": 152,
+  "design_commit": "75163f5bf5dd3f4d1924eff24bd0bdb870e063a0",
+  "scientific_execution_authorized": false,
+  "source": {
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_SCIENTIFIC_FLOW_V02.py": "95f3d78c6d4910df159754d31be63d90205bef54eef6fe1f95bccb16a8c3dae3",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18",
+    "NSI01_CAUSAL_READOUT_V01.py": "070965c0de7f591ac1a7bcf8a8187e034794e51b4f4fd8e1fefafd82cf0b629a",
+    "NSI01_CAUSAL_RUNNER_V01.py": "48d950e6468acd52abe1c9aac4a5320f6f1897608a06e884699d72e74716083d",
+    "NSI01_COUPLED_ROUTING_V01.py": "ea3e034982c46e69356fa5a832a307efe37dbd53e6ec61efd007ad511b9cdf16",
+    "NSI01_COUPLED_RUNNER_V01.py": "5672aea8d1ae19702d1513e41c30d15f1da005b67cac9ffca6db4b836b55bccd",
+    "NSI01_COUPLED_OPERATOR_V01.ps1": "926c5ccc380d5c19a307e0b933aa83e018df68dc0201b3b8748adb5aa5d6ba02"
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "threadpoolctl_version": "3.6.0",
+    "threadpoolctl_sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "profile": {
+    "mode": "COUPLED_READOUT_ONLY",
+    "wall": 120,
+    "reserve": 15,
+    "artifact": 8388608,
+    "terminal_bytes": 1048576
+  },
+  "limits": {
+    "readout_rows": 9216,
+    "batches": 12,
+    "mixed_route_rows": 4608,
+    "audit_route_rows": 4608,
+    "rho_rows": 4608,
+    "updates": 0,
+    "full_model_calls": 0,
+    "invocations": 1,
+    "retry": 0
+  },
+  "causal_manifest": "5a61e383a36499845b0c8d6729f9ea4e77d2ed8712f9ced04fc4aca27fc033f4",
+  "causal_terminal": "368836042b77a08e87b152af6c6c1deb3816af973ba30b6df6a48b64d8069530",
+  "causal_outcome": "e3ac7fc848637bf312a192fe5976f234f5a24ed9e82e10ead11c4f922fb7551a",
+  "causal_outcome_member": "cb8d721d84fcd989f8dbb5ed8ec0cf4d914431d98e2425f760a94122b3a0a19d",
+  "causal_journal": "445f316e48f9d0127d8e2c29993fef91c228d6b5ac3830047999b6e9c8491781",
+  "output_root": "diagnostics/ICC_F5_NSI01_COUPLED_V01",
+  "grant_path": "NSI01_COUPLED_GRANT_V01.json",
+  "operator_path": "NSI01_COUPLED_OPERATOR_V01.ps1"
+}
