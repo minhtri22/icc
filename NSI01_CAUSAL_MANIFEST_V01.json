@@ -1,0 +1,249 @@
+{
+  "schema": "icc-nsi01-causal-proposal/1",
+  "operation": "ICC_F5_NSI01_OPERAND_OPERATOR_CAUSAL_SUFFICIENCY",
+  "parent_cp": 138,
+  "design_commit": "eba6fecdc88579004391f0268d01b612dcbba50a",
+  "scientific_execution_authorized": false,
+  "source": {
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_SCIENTIFIC_FLOW_V02.py": "95f3d78c6d4910df159754d31be63d90205bef54eef6fe1f95bccb16a8c3dae3",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18",
+    "NSI01_CAUSAL_READOUT_V01.py": "070965c0de7f591ac1a7bcf8a8187e034794e51b4f4fd8e1fefafd82cf0b629a",
+    "NSI01_CAUSAL_RUNNER_V01.py": "58a9ce2b4fb983a5032bdc7b847647cf839609f02062c4aa2983a1f28424d4df"
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "threadpoolctl_version": "3.6.0",
+    "threadpoolctl_sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "profile": {
+    "mode": "CAUSAL_READOUT_ONLY",
+    "wall": 120,
+    "reserve": 15,
+    "artifact": 8388608,
+    "terminal_bytes": 1048576
+  },
+  "limits": {
+    "readout_rows": 4608,
+    "batches": 6,
+    "updates": 0,
+    "full_model_calls": 0,
+    "invocations": 1,
+    "retry": 0
+  },
+  "parent_root": "diagnostics/ICC_F5_NSI01_SCIENTIFIC_V02",
+  "parent_terminal": "c9f0eb586b6ee310cef49662ba1f7e40d48c71fafe64d090560344508e838411",
+  "parent_manifest": "270d2e93c3bca0e79e611ece4b731d36adc7ccefeb7d340ac848058d32c276b5",
+  "parent_grant": "aeeaa6bad2fc7b9d112e918a620d07fba65d4b7ccc37e2635f958f0960c05c06",
+  "parent_seals": {
+    "acquisition-closure": "d203f2288ad35708630986cc024911ce167f4d091f14b1258115323628ba1f5b",
+    "test-release": "d388024b0c15fcc1156f8e97ce111f9c201fb5b478aafdebcf2e8d08ce8f71c4",
+    "verification-outcome": "917d86f91b3659c11db7155db063cb4f7f0660fd13736a7ada7edce3c3aed865"
+  },
+  "custody": "a5c65f2f13bd570f86504d49213cfb6da66f93be8e10d770110f7c985843a8d2",
+  "custody_members": {
+    "keys.json": "7ba732bf364ef8544b7f9ea1c4b9d696100d55df34923285df6ab54081140e6c",
+    "labels.bin": "1bc652712fe1bea8bea3fcb9a41a2acab6a090cc0fba234e4f24201060eb5e35",
+    "tokens.bin": "26616db50cb0043520676398521d37cc2cb6a38fe6cb96b9bffa2fef06bcafd8"
+  },
+  "historical_root": "diagnostics/LC01_TRUSTED_ACQUISITION_V02",
+  "seeds": {
+    "113": {
+      "native": "38b9ccd5de22953afaccb9b3b530bbd1193149a8eb8306a1a5660154e8f7d063",
+      "observed": "2bb8cbf78145a853f3a7a45a56bc6ce6475268a2672acbe521e5e9d3c95da29a",
+      "snapshot": "a1ba0a5f5b6d817bec3f67b66edecf71ff7213ad1025c2ad5d13b3ba58bf8162",
+      "parameters": "189e2a8c0592cca5c764d34aab240758765c1c3c654a09206c130b5d628d6011",
+      "ref_input": "d3859e09bac1e072a8a4f62d69e0d77663d8b65379e5dc08c8c3106609ffe2ba",
+      "ref_output": "7d16c2f5b70df119b75830bb30d349f4baa45b8bfe69136ae808d7b4b89cf39a",
+      "core": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331"
+    },
+    "227": {
+      "native": "c6c0460d3e31c5d132a74c5fc523e6698fcb19668785988c784a0dd1411be3e7",
+      "observed": "ead604395d1fc9cef7d982ea1e5edfc03604db8fe9339cb809bb122e603064b7",
+      "snapshot": "2c4d73c11bbcb887b84a041564518fbec42c97501d6529c051ff057e0ebab6b4",
+      "parameters": "f06926296dd48bfe0252e1c94e0157c3ac0a024f1a36fb12ed156597797e3383",
+      "ref_input": "cf8ce9b6fe87e1ed970bcf3e22c7eeca0f28340bf11f049033b747c129d0f72a",
+      "ref_output": "c5e1a9a04f094ea4605caab90f66e3db7d17514d08cb3c3b2cbfb8eed699bdb8",
+      "core": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93"
+    },
+    "349": {
+      "native": "559cc392bb783cdfab880b688c53ccec70ec4ab2b3a296ee204b6856e8fc4368",
+      "observed": "f179777dd1849837f6f3104f541d755bd7a07cd6cc3851c7e74c2bb8caa9792d",
+      "snapshot": "361d7c49b43fbe7bf8ecb64eb52beeeac688357e2a2afe8274ab29fe67a0828e",
+      "parameters": "0d67e8421a5088a95b57b3650021c47ed733feeb29a81c9ba4870f96dd25df84",
+      "ref_input": "d753a894dd8ee811755ebf7b43dea484030ca2e6ca7f82247e4aa318998b771c",
+      "ref_output": "739af8e59b698ae338896532033978737dcf7a244430fba052ea591ccf137a98",
+      "core": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856"
+    }
+  },
+  "baseline": {
+    "113": {
+      "binary_correct": 503,
+      "groups_exact": 3,
+      "per_operator": {
+        "0": 178,
+        "2": 160,
+        "3": 165
+      },
+      "witnesses": {
+        "irrelevant": [
+          768,
+          0,
+          397,
+          0
+        ],
+        "one_role": [
+          768,
+          192,
+          370,
+          31
+        ],
+        "operator": [
+          768,
+          384,
+          345,
+          170
+        ],
+        "selected": [
+          768,
+          384,
+          306,
+          72
+        ],
+        "serialization": [
+          384,
+          0,
+          213,
+          0
+        ],
+        "swap": [
+          384,
+          128,
+          161,
+          38
+        ]
+      }
+    },
+    "227": {
+      "binary_correct": 485,
+      "groups_exact": 0,
+      "per_operator": {
+        "0": 185,
+        "2": 140,
+        "3": 160
+      },
+      "witnesses": {
+        "irrelevant": [
+          768,
+          0,
+          366,
+          0
+        ],
+        "one_role": [
+          768,
+          192,
+          358,
+          26
+        ],
+        "operator": [
+          768,
+          384,
+          305,
+          150
+        ],
+        "selected": [
+          768,
+          384,
+          300,
+          76
+        ],
+        "serialization": [
+          384,
+          0,
+          206,
+          0
+        ],
+        "swap": [
+          384,
+          128,
+          156,
+          33
+        ]
+      }
+    },
+    "349": {
+      "binary_correct": 524,
+      "groups_exact": 4,
+      "per_operator": {
+        "0": 197,
+        "2": 158,
+        "3": 169
+      },
+      "witnesses": {
+        "irrelevant": [
+          768,
+          0,
+          399,
+          0
+        ],
+        "one_role": [
+          768,
+          192,
+          397,
+          42
+        ],
+        "operator": [
+          768,
+          384,
+          361,
+          197
+        ],
+        "selected": [
+          768,
+          384,
+          347,
+          99
+        ],
+        "serialization": [
+          384,
+          0,
+          229,
+          0
+        ],
+        "swap": [
+          384,
+          128,
+          190,
+          37
+        ]
+      }
+    }
+  },
+  "output_root": "diagnostics/ICC_F5_NSI01_CAUSAL_V01",
+  "grant_path": "NSI01_CAUSAL_GRANT_V01.json",
+  "operator_path": "NSI01_CAUSAL_OPERATOR_V01.ps1",
+  "note": "Immutable proposal only; Owner grant absent. No TRAIN or scientific readout authorized."
+}
