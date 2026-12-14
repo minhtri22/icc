@@ -1,0 +1,1428 @@
+{
+  "schema": "icc-nsi01-operand-alignment/1",
+  "parent_checkpoint": 135,
+  "source_terminal_sha256": "c9f0eb586b6ee310cef49662ba1f7e40d48c71fafe64d090560344508e838411",
+  "read_only_job": "rjob_ef994017cd07fcdc9492976294413267",
+  "terminal_event": 6976,
+  "status": "STORED_OPERAND_ALIGNMENT_COMPLETE",
+  "panels": 12,
+  "native_rows": 6912,
+  "reference_rows": 1728,
+  "witness_joins": 32256,
+  "members_checked": 43,
+  "sign_zero_tolerance": 1e-12,
+  "model_imports": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "references": [
+    {
+      "seed": 113,
+      "rows": 576,
+      "correct": 576,
+      "route_range": [
+        0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "seed": 227,
+      "rows": 576,
+      "correct": 576,
+      "route_range": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 349,
+      "rows": 576,
+      "correct": 576,
+      "route_range": [
+        0,
+        1.0000000000000002
+      ]
+    }
+  ],
+  "results": [
+    {
+      "seed": 113,
+      "part": "train",
+      "update": 0,
+      "N": 384,
+      "native_correct": 160,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.4245894586625199,
+        0.4207604491107355
+      ],
+      "gap_mae": 0.41398053932746376,
+      "native_abs_gap": 0.013410282355671823,
+      "ref_abs_gap": 0.4095928959347213,
+      "unequal": 192,
+      "unequal_ref_nonzero": 192,
+      "unequal_sign_match": 96,
+      "all_ref_nonzero": 336,
+      "all_sign_match": 168,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.4226749538866277,
+          "unequal_sign_match": 96
+        },
+        "swap": {
+          "mae": 0.42270096043202837,
+          "unequal_sign_match": 96
+        },
+        "complement": {
+          "mae": 0.43427583135517994,
+          "unequal_sign_match": 96
+        },
+        "swap_complement": {
+          "mae": 0.43424982480977925,
+          "unequal_sign_match": 96
+        }
+      },
+      "swap": {
+        "n": 192,
+        "unequal": 96,
+        "native_swap_mae": 0.014632604596651569,
+        "unequal_sign_reversal": 10,
+        "unequal_both_ref_sign": 5
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 192,
+          "route_delta_l1": 8.050339065097782,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 8.050339065097782,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 384,
+          "native_nonzero_on_ref_zero": 384,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 384,
+          "route_delta_l1": 8.917326255342097,
+          "ref_delta_l1": 345.8152099633574,
+          "delta_error_l1": 336.9257090943758,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 741,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        },
+        "irrelevant": {
+          "n": 384,
+          "route_delta_l1": 9.346524008572445,
+          "ref_delta_l1": 38.18479003664397,
+          "delta_error_l1": 28.838687148563324,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 766,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 192,
+          "route_delta_l1": 2.154848614249478,
+          "ref_delta_l1": 157.28367203893293,
+          "delta_error_l1": 157.74187043319236,
+          "ref_nonzero_components": 336,
+          "component_direction_match": 175,
+          "ref_zero_components": 48,
+          "native_nonzero_on_ref_zero": 48,
+          "oracle_changed": 64,
+          "both_correct_changed": 0
+        },
+        "operator": {
+          "n": 384,
+          "route_delta_l1": 5.269936768402623,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 5.269936768402623,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        }
+      }
+    },
+    {
+      "seed": 113,
+      "part": "train",
+      "update": 608,
+      "N": 384,
+      "native_correct": 384,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.3911071547572056,
+        0.39978481552088274
+      ],
+      "gap_mae": 0.44951979971451506,
+      "native_abs_gap": 0.07707600627621414,
+      "ref_abs_gap": 0.4095928959347213,
+      "unequal": 192,
+      "unequal_ref_nonzero": 192,
+      "unequal_sign_match": 80,
+      "all_ref_nonzero": 336,
+      "all_sign_match": 156,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.39544598513904416,
+          "unequal_sign_match": 80
+        },
+        "swap": {
+          "mae": 0.37478131157954947,
+          "unequal_sign_match": 112
+        },
+        "complement": {
+          "mae": 0.46643960036932225,
+          "unequal_sign_match": 112
+        },
+        "swap_complement": {
+          "mae": 0.48687109089115893,
+          "unequal_sign_match": 80
+        }
+      },
+      "swap": {
+        "n": 192,
+        "unequal": 96,
+        "native_swap_mae": 0.1889371972158724,
+        "unequal_sign_reversal": 46,
+        "unequal_both_ref_sign": 15
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 192,
+          "route_delta_l1": 43.33831484604886,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 43.33831484604886,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 384,
+          "native_nonzero_on_ref_zero": 384,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 384,
+          "route_delta_l1": 204.11668156741607,
+          "ref_delta_l1": 345.8152099633574,
+          "delta_error_l1": 402.36851569507235,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 464,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 192,
+          "both_correct_changed": 192
+        },
+        "irrelevant": {
+          "n": 384,
+          "route_delta_l1": 85.14785619291429,
+          "ref_delta_l1": 38.18479003664397,
+          "delta_error_l1": 87.7722904824055,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 429,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 192,
+          "route_delta_l1": 71.66058867537409,
+          "ref_delta_l1": 157.28367203893293,
+          "delta_error_l1": 179.61762024892576,
+          "ref_nonzero_components": 336,
+          "component_direction_match": 165,
+          "ref_zero_components": 48,
+          "native_nonzero_on_ref_zero": 48,
+          "oracle_changed": 64,
+          "both_correct_changed": 64
+        },
+        "operator": {
+          "n": 384,
+          "route_delta_l1": 229.14510507769805,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 229.14510507769805,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 192,
+          "both_correct_changed": 192
+        }
+      }
+    },
+    {
+      "seed": 113,
+      "part": "test",
+      "update": 0,
+      "N": 768,
+      "native_correct": 320,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.4247949559073292,
+        0.42061504690731516
+      ],
+      "gap_mae": 0.41097542258459424,
+      "native_abs_gap": 0.013789758203716557,
+      "ref_abs_gap": 0.4057039954622708,
+      "unequal": 384,
+      "unequal_ref_nonzero": 384,
+      "unequal_sign_match": 195,
+      "all_ref_nonzero": 672,
+      "all_sign_match": 335,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.4227050014073222,
+          "unequal_sign_match": 195
+        },
+        "swap": {
+          "mae": 0.42282340186285444,
+          "unequal_sign_match": 189
+        },
+        "complement": {
+          "mae": 0.4342457838344855,
+          "unequal_sign_match": 189
+        },
+        "swap_complement": {
+          "mae": 0.4341273833789532,
+          "unequal_sign_match": 195
+        }
+      },
+      "swap": {
+        "n": 384,
+        "unequal": 192,
+        "native_swap_mae": 0.028565159272948826,
+        "unequal_sign_reversal": 57,
+        "unequal_both_ref_sign": 30
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 384,
+          "route_delta_l1": 15.541005206461792,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 15.541005206461792,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 768,
+          "route_delta_l1": 17.67852659451804,
+          "ref_delta_l1": 696.3229931023527,
+          "delta_error_l1": 678.7782143939278,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 1463,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 384,
+          "both_correct_changed": 0
+        },
+        "irrelevant": {
+          "n": 768,
+          "route_delta_l1": 17.50029547374579,
+          "ref_delta_l1": 71.67700689764806,
+          "delta_error_l1": 54.3187822880082,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 1459,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "one_role": {
+          "n": 768,
+          "route_delta_l1": 9.123209094663082,
+          "ref_delta_l1": 314.5673440778667,
+          "delta_error_l1": 319.7018367189398,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 339,
+          "ref_zero_components": 864,
+          "native_nonzero_on_ref_zero": 864,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 384,
+          "route_delta_l1": 20.714846604445718,
+          "ref_delta_l1": 311.5806685150244,
+          "delta_error_l1": 320.1785103489429,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 336,
+          "ref_zero_components": 96,
+          "native_nonzero_on_ref_zero": 96,
+          "oracle_changed": 128,
+          "both_correct_changed": 0
+        },
+        "operator": {
+          "n": 768,
+          "route_delta_l1": 10.190590318498183,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 10.190590318498183,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 1536,
+          "native_nonzero_on_ref_zero": 1536,
+          "oracle_changed": 384,
+          "both_correct_changed": 0
+        }
+      }
+    },
+    {
+      "seed": 113,
+      "part": "test",
+      "update": 608,
+      "N": 768,
+      "native_correct": 503,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.4075186423640052,
+        0.41608612686100194
+      ],
+      "gap_mae": 0.4432579452821179,
+      "native_abs_gap": 0.0666828718703831,
+      "ref_abs_gap": 0.4057039954622708,
+      "unequal": 384,
+      "unequal_ref_nonzero": 384,
+      "unequal_sign_match": 179,
+      "all_ref_nonzero": 672,
+      "all_sign_match": 312,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.41180238461250357,
+          "unequal_sign_match": 179
+        },
+        "swap": {
+          "mae": 0.40457912551192243,
+          "unequal_sign_match": 205
+        },
+        "complement": {
+          "mae": 0.45217383487281365,
+          "unequal_sign_match": 205
+        },
+        "swap_complement": {
+          "mae": 0.4590460770246613,
+          "unequal_sign_match": 179
+        }
+      },
+      "swap": {
+        "n": 384,
+        "unequal": 192,
+        "native_swap_mae": 0.27202000245448116,
+        "unequal_sign_reversal": 75,
+        "unequal_both_ref_sign": 31
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 384,
+          "route_delta_l1": 110.13962203806919,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 110.13962203806919,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 768,
+          "route_delta_l1": 280.36904510312564,
+          "ref_delta_l1": 696.3229931023527,
+          "delta_error_l1": 768.2487944521235,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 883,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 384,
+          "both_correct_changed": 72
+        },
+        "irrelevant": {
+          "n": 768,
+          "route_delta_l1": 285.5327103547843,
+          "ref_delta_l1": 71.67700689764806,
+          "delta_error_l1": 283.05698016288096,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 918,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "one_role": {
+          "n": 768,
+          "route_delta_l1": 228.20347953722674,
+          "ref_delta_l1": 314.5673440778667,
+          "delta_error_l1": 485.4107771392494,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 332,
+          "ref_zero_components": 864,
+          "native_nonzero_on_ref_zero": 864,
+          "oracle_changed": 192,
+          "both_correct_changed": 31
+        },
+        "swap": {
+          "n": 384,
+          "route_delta_l1": 207.74535469742005,
+          "ref_delta_l1": 311.5806685150244,
+          "delta_error_l1": 417.318267784722,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 330,
+          "ref_zero_components": 96,
+          "native_nonzero_on_ref_zero": 96,
+          "oracle_changed": 128,
+          "both_correct_changed": 38
+        },
+        "operator": {
+          "n": 768,
+          "route_delta_l1": 394.7800116756765,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 394.7800116756765,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 1536,
+          "native_nonzero_on_ref_zero": 1536,
+          "oracle_changed": 384,
+          "both_correct_changed": 170
+        }
+      }
+    },
+    {
+      "seed": 227,
+      "part": "train",
+      "update": 0,
+      "N": 384,
+      "native_correct": 160,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.4320443568314949,
+        0.4320282730591046
+      ],
+      "gap_mae": 0.41697213526015703,
+      "native_abs_gap": 0.009703107347262542,
+      "ref_abs_gap": 0.413978924008402,
+      "unequal": 192,
+      "unequal_ref_nonzero": 192,
+      "unequal_sign_match": 96,
+      "all_ref_nonzero": 336,
+      "all_sign_match": 168,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.43203631494529976,
+          "unequal_sign_match": 96
+        },
+        "swap": {
+          "mae": 0.4320400740566299,
+          "unequal_sign_match": 96
+        },
+        "complement": {
+          "mae": 0.43193075000327324,
+          "unequal_sign_match": 96
+        },
+        "swap_complement": {
+          "mae": 0.43192699089194314,
+          "unequal_sign_match": 96
+        }
+      },
+      "swap": {
+        "n": 192,
+        "unequal": 96,
+        "native_swap_mae": 0.012987388746199842,
+        "unequal_sign_reversal": 0,
+        "unequal_both_ref_sign": 0
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 192,
+          "route_delta_l1": 1.3835079172906004,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 1.3835079172906004,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 384,
+          "native_nonzero_on_ref_zero": 384,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 384,
+          "route_delta_l1": 0.6919150648451589,
+          "ref_delta_l1": 347.7566526505801,
+          "delta_error_l1": 347.84061352355764,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 250,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        },
+        "irrelevant": {
+          "n": 384,
+          "route_delta_l1": 0.7200372812756346,
+          "ref_delta_l1": 36.243347349420645,
+          "delta_error_l1": 36.26600805662848,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 242,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 192,
+          "route_delta_l1": 3.3783234904664203,
+          "ref_delta_l1": 158.96790681922636,
+          "delta_error_l1": 159.83694411331766,
+          "ref_nonzero_components": 336,
+          "component_direction_match": 170,
+          "ref_zero_components": 48,
+          "native_nonzero_on_ref_zero": 48,
+          "oracle_changed": 64,
+          "both_correct_changed": 0
+        },
+        "operator": {
+          "n": 384,
+          "route_delta_l1": 5.154103077959238,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 5.154103077959238,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        }
+      }
+    },
+    {
+      "seed": 227,
+      "part": "train",
+      "update": 608,
+      "N": 384,
+      "native_correct": 361,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.3952952643900505,
+        0.4037313163345482
+      ],
+      "gap_mae": 0.4308656308545105,
+      "native_abs_gap": 0.060955690670299066,
+      "ref_abs_gap": 0.413978924008402,
+      "unequal": 192,
+      "unequal_ref_nonzero": 192,
+      "unequal_sign_match": 96,
+      "all_ref_nonzero": 336,
+      "all_sign_match": 168,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.3995132903622994,
+          "unequal_sign_match": 96
+        },
+        "swap": {
+          "mae": 0.3998343777376581,
+          "unequal_sign_match": 96
+        },
+        "complement": {
+          "mae": 0.4644537745862736,
+          "unequal_sign_match": 96
+        },
+        "swap_complement": {
+          "mae": 0.4641326872109149,
+          "unequal_sign_match": 96
+        }
+      },
+      "swap": {
+        "n": 192,
+        "unequal": 96,
+        "native_swap_mae": 0.07942634398692007,
+        "unequal_sign_reversal": 0,
+        "unequal_both_ref_sign": 0
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 192,
+          "route_delta_l1": 17.76983641309735,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 17.76983641309735,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 384,
+          "native_nonzero_on_ref_zero": 384,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 384,
+          "route_delta_l1": 109.89208366042502,
+          "ref_delta_l1": 347.7566526505801,
+          "delta_error_l1": 360.904645788936,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 442,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 192,
+          "both_correct_changed": 162
+        },
+        "irrelevant": {
+          "n": 384,
+          "route_delta_l1": 47.23943618990215,
+          "ref_delta_l1": 36.243347349420645,
+          "delta_error_l1": 56.37215497533029,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 389,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 192,
+          "route_delta_l1": 19.569375663808458,
+          "ref_delta_l1": 158.96790681922636,
+          "delta_error_l1": 164.5625817893095,
+          "ref_nonzero_components": 336,
+          "component_direction_match": 167,
+          "ref_zero_components": 48,
+          "native_nonzero_on_ref_zero": 48,
+          "oracle_changed": 64,
+          "both_correct_changed": 47
+        },
+        "operator": {
+          "n": 384,
+          "route_delta_l1": 130.05101032650032,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 130.05101032650032,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 192,
+          "both_correct_changed": 166
+        }
+      }
+    },
+    {
+      "seed": 227,
+      "part": "test",
+      "update": 0,
+      "N": 768,
+      "native_correct": 320,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.4320816709434489,
+        0.4318640396677636
+      ],
+      "gap_mae": 0.41365533574238933,
+      "native_abs_gap": 0.009452320731489274,
+      "ref_abs_gap": 0.4105250606387217,
+      "unequal": 384,
+      "unequal_ref_nonzero": 384,
+      "unequal_sign_match": 191,
+      "all_ref_nonzero": 672,
+      "all_sign_match": 336,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.4319728553056063,
+          "unequal_sign_match": 191
+        },
+        "swap": {
+          "mae": 0.43195364478934434,
+          "unequal_sign_match": 193
+        },
+        "complement": {
+          "mae": 0.4319942096429668,
+          "unequal_sign_match": 193
+        },
+        "swap_complement": {
+          "mae": 0.4320134201592287,
+          "unequal_sign_match": 191
+        }
+      },
+      "swap": {
+        "n": 384,
+        "unequal": 192,
+        "native_swap_mae": 0.02740058009297751,
+        "unequal_sign_reversal": 39,
+        "unequal_both_ref_sign": 19
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 384,
+          "route_delta_l1": 3.0156007209151383,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 3.0156007209151383,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 768,
+          "route_delta_l1": 1.4798008064097803,
+          "ref_delta_l1": 699.7700532299241,
+          "delta_error_l1": 699.7077456147606,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 545,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 384,
+          "both_correct_changed": 0
+        },
+        "irrelevant": {
+          "n": 768,
+          "route_delta_l1": 1.4950819742075563,
+          "ref_delta_l1": 68.22994677007549,
+          "delta_error_l1": 68.21460373591715,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 539,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "one_role": {
+          "n": 768,
+          "route_delta_l1": 11.742886066710607,
+          "ref_delta_l1": 317.93581363845334,
+          "delta_error_l1": 324.5755874325234,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 338,
+          "ref_zero_components": 864,
+          "native_nonzero_on_ref_zero": 864,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 384,
+          "route_delta_l1": 20.663001479539925,
+          "ref_delta_l1": 315.2832465705383,
+          "delta_error_l1": 323.9936049083128,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 336,
+          "ref_zero_components": 96,
+          "native_nonzero_on_ref_zero": 96,
+          "oracle_changed": 128,
+          "both_correct_changed": 0
+        },
+        "operator": {
+          "n": 768,
+          "route_delta_l1": 9.780401075350111,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 9.780401075350111,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 1536,
+          "native_nonzero_on_ref_zero": 1536,
+          "oracle_changed": 384,
+          "both_correct_changed": 0
+        }
+      }
+    },
+    {
+      "seed": 227,
+      "part": "test",
+      "update": 608,
+      "N": 768,
+      "native_correct": 485,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.38795208014296656,
+        0.4212358882370697
+      ],
+      "gap_mae": 0.4333336846261026,
+      "native_abs_gap": 0.06204754296071835,
+      "ref_abs_gap": 0.4105250606387217,
+      "unequal": 384,
+      "unequal_ref_nonzero": 384,
+      "unequal_sign_match": 198,
+      "all_ref_nonzero": 672,
+      "all_sign_match": 330,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.40459398419001813,
+          "unequal_sign_match": 198
+        },
+        "swap": {
+          "mae": 0.411241013594486,
+          "unequal_sign_match": 186
+        },
+        "complement": {
+          "mae": 0.45939714109711044,
+          "unequal_sign_match": 186
+        },
+        "swap_complement": {
+          "mae": 0.45273433461295304,
+          "unequal_sign_match": 198
+        }
+      },
+      "swap": {
+        "n": 384,
+        "unequal": 192,
+        "native_swap_mae": 0.1697014097838759,
+        "unequal_sign_reversal": 62,
+        "unequal_both_ref_sign": 34
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 384,
+          "route_delta_l1": 48.8013128479665,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 48.8013128479665,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 768,
+          "route_delta_l1": 174.45283274579512,
+          "ref_delta_l1": 699.7700532299241,
+          "delta_error_l1": 708.171020704006,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 942,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 384,
+          "both_correct_changed": 76
+        },
+        "irrelevant": {
+          "n": 768,
+          "route_delta_l1": 167.45257606899224,
+          "ref_delta_l1": 68.22994677007549,
+          "delta_error_l1": 166.61361755490967,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 913,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "one_role": {
+          "n": 768,
+          "route_delta_l1": 120.59794307437453,
+          "ref_delta_l1": 317.93581363845334,
+          "delta_error_l1": 398.51435811048185,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 338,
+          "ref_zero_components": 864,
+          "native_nonzero_on_ref_zero": 864,
+          "oracle_changed": 192,
+          "both_correct_changed": 26
+        },
+        "swap": {
+          "n": 384,
+          "route_delta_l1": 126.17779385887486,
+          "ref_delta_l1": 315.2832465705383,
+          "delta_error_l1": 370.0583534313328,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 342,
+          "ref_zero_components": 96,
+          "native_nonzero_on_ref_zero": 96,
+          "oracle_changed": 128,
+          "both_correct_changed": 33
+        },
+        "operator": {
+          "n": 768,
+          "route_delta_l1": 248.52731311163654,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 248.52731311163654,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 1536,
+          "native_nonzero_on_ref_zero": 1536,
+          "oracle_changed": 384,
+          "both_correct_changed": 150
+        }
+      }
+    },
+    {
+      "seed": 349,
+      "part": "train",
+      "update": 0,
+      "N": 384,
+      "native_correct": 224,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.42715521244963445,
+        0.42821861765908414
+      ],
+      "gap_mae": 0.4314146985815426,
+      "native_abs_gap": 0.056295370945042826,
+      "ref_abs_gap": 0.40442221206038376,
+      "unequal": 192,
+      "unequal_ref_nonzero": 192,
+      "unequal_sign_match": 96,
+      "all_ref_nonzero": 336,
+      "all_sign_match": 168,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.42768691505435924,
+          "unequal_sign_match": 96
+        },
+        "swap": {
+          "mae": 0.42768080146749693,
+          "unequal_sign_match": 96
+        },
+        "complement": {
+          "mae": 0.4292160318203198,
+          "unequal_sign_match": 96
+        },
+        "swap_complement": {
+          "mae": 0.4292221454071821,
+          "unequal_sign_match": 96
+        }
+      },
+      "swap": {
+        "n": 192,
+        "unequal": 96,
+        "native_swap_mae": 0.056295370945042826,
+        "unequal_sign_reversal": 0,
+        "unequal_both_ref_sign": 0
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 192,
+          "route_delta_l1": 0.9377601450842636,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 0.9377601450842636,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 384,
+          "native_nonzero_on_ref_zero": 384,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 384,
+          "route_delta_l1": 1.4022958249750075,
+          "ref_delta_l1": 348.4248428855647,
+          "delta_error_l1": 347.24578597459566,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 635,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        },
+        "irrelevant": {
+          "n": 384,
+          "route_delta_l1": 1.3474684067689702,
+          "ref_delta_l1": 35.57515711443644,
+          "delta_error_l1": 34.477632187054866,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 632,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 192,
+          "route_delta_l1": 7.525911299653127,
+          "ref_delta_l1": 155.29812943118733,
+          "delta_error_l1": 158.59898988430456,
+          "ref_nonzero_components": 336,
+          "component_direction_match": 168,
+          "ref_zero_components": 48,
+          "native_nonzero_on_ref_zero": 48,
+          "oracle_changed": 64,
+          "both_correct_changed": 0
+        },
+        "operator": {
+          "n": 384,
+          "route_delta_l1": 1.4119745920704823,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 1.4119745920704823,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        }
+      }
+    },
+    {
+      "seed": 349,
+      "part": "train",
+      "update": 608,
+      "N": 384,
+      "native_correct": 380,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.37513936999617187,
+        0.4047615837702711
+      ],
+      "gap_mae": 0.45895012045547845,
+      "native_abs_gap": 0.10552860371890888,
+      "ref_abs_gap": 0.40442221206038376,
+      "unequal": 192,
+      "unequal_ref_nonzero": 192,
+      "unequal_sign_match": 93,
+      "all_ref_nonzero": 336,
+      "all_sign_match": 162,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.38995047688322154,
+          "unequal_sign_match": 93
+        },
+        "swap": {
+          "mae": 0.3935986879930637,
+          "unequal_sign_match": 99
+        },
+        "complement": {
+          "mae": 0.4670647977779228,
+          "unequal_sign_match": 99
+        },
+        "swap_complement": {
+          "mae": 0.4634526993393422,
+          "unequal_sign_match": 93
+        }
+      },
+      "swap": {
+        "n": 192,
+        "unequal": 96,
+        "native_swap_mae": 0.16616004857353409,
+        "unequal_sign_reversal": 29,
+        "unequal_both_ref_sign": 13
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 192,
+          "route_delta_l1": 20.712080979222822,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 20.712080979222822,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 384,
+          "native_nonzero_on_ref_zero": 384,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 384,
+          "route_delta_l1": 151.74482351092757,
+          "ref_delta_l1": 348.4248428855647,
+          "delta_error_l1": 374.02854816250874,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 435,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 192,
+          "both_correct_changed": 186
+        },
+        "irrelevant": {
+          "n": 384,
+          "route_delta_l1": 61.02453972183939,
+          "ref_delta_l1": 35.57515711443644,
+          "delta_error_l1": 68.93861725417224,
+          "ref_nonzero_components": 768,
+          "component_direction_match": 387,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 192,
+          "route_delta_l1": 43.76408456943569,
+          "ref_delta_l1": 155.29812943118733,
+          "delta_error_l1": 167.32546704413468,
+          "ref_nonzero_components": 336,
+          "component_direction_match": 173,
+          "ref_zero_components": 48,
+          "native_nonzero_on_ref_zero": 48,
+          "oracle_changed": 64,
+          "both_correct_changed": 60
+        },
+        "operator": {
+          "n": 384,
+          "route_delta_l1": 166.53224681006816,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 166.53224681006816,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 192,
+          "both_correct_changed": 187
+        }
+      }
+    },
+    {
+      "seed": 349,
+      "part": "test",
+      "update": 0,
+      "N": 768,
+      "native_correct": 448,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.42722418364314785,
+        0.4282069758026697
+      ],
+      "gap_mae": 0.4331774057738707,
+      "native_abs_gap": 0.05588136541007178,
+      "ref_abs_gap": 0.40648214142576994,
+      "unequal": 384,
+      "unequal_ref_nonzero": 384,
+      "unequal_sign_match": 192,
+      "all_ref_nonzero": 672,
+      "all_sign_match": 336,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.4277155797229088,
+          "unequal_sign_match": 192
+        },
+        "swap": {
+          "mae": 0.4277162466903952,
+          "unequal_sign_match": 192
+        },
+        "complement": {
+          "mae": 0.4291873671517703,
+          "unequal_sign_match": 192
+        },
+        "swap_complement": {
+          "mae": 0.4291867001842839,
+          "unequal_sign_match": 192
+        }
+      },
+      "swap": {
+        "n": 384,
+        "unequal": 192,
+        "native_swap_mae": 0.05588136541007178,
+        "unequal_sign_reversal": 0,
+        "unequal_both_ref_sign": 0
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 384,
+          "route_delta_l1": 1.830324159256905,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 1.830324159256905,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 768,
+          "route_delta_l1": 2.533964325218176,
+          "ref_delta_l1": 693.6766203141899,
+          "delta_error_l1": 691.416979285518,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 1302,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 384,
+          "both_correct_changed": 0
+        },
+        "irrelevant": {
+          "n": 768,
+          "route_delta_l1": 2.7530768483278854,
+          "ref_delta_l1": 74.32337968580975,
+          "delta_error_l1": 71.8774840427325,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 1309,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "one_role": {
+          "n": 768,
+          "route_delta_l1": 21.7884968190901,
+          "ref_delta_l1": 310.5962588623741,
+          "delta_error_l1": 326.1770514273395,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 338,
+          "ref_zero_components": 864,
+          "native_nonzero_on_ref_zero": 864,
+          "oracle_changed": 192,
+          "both_correct_changed": 0
+        },
+        "swap": {
+          "n": 384,
+          "route_delta_l1": 9.338940143634165,
+          "ref_delta_l1": 312.1782846149915,
+          "delta_error_l1": 315.9908074973283,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 332,
+          "ref_zero_components": 96,
+          "native_nonzero_on_ref_zero": 96,
+          "oracle_changed": 128,
+          "both_correct_changed": 0
+        },
+        "operator": {
+          "n": 768,
+          "route_delta_l1": 2.4384108979014156,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 2.4384108979014156,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 1536,
+          "native_nonzero_on_ref_zero": 1536,
+          "oracle_changed": 384,
+          "both_correct_changed": 0
+        }
+      }
+    },
+    {
+      "seed": 349,
+      "part": "test",
+      "update": 608,
+      "N": 768,
+      "native_correct": 524,
+      "exact_pair": 0,
+      "near_pair_1e12": 0,
+      "route_mae": [
+        0.39310069906747835,
+        0.43216041201305894
+      ],
+      "gap_mae": 0.45370173798220487,
+      "native_abs_gap": 0.1020842639014039,
+      "ref_abs_gap": 0.40648214142576994,
+      "unequal": 384,
+      "unequal_ref_nonzero": 384,
+      "unequal_sign_match": 182,
+      "all_ref_nonzero": 672,
+      "all_sign_match": 324,
+      "native_near_zero_gap": 0,
+      "fixed_transforms": {
+        "identity": {
+          "mae": 0.4126305555402687,
+          "unequal_sign_match": 182
+        },
+        "swap": {
+          "mae": 0.41294155599934806,
+          "unequal_sign_match": 202
+        },
+        "complement": {
+          "mae": 0.4443804492403092,
+          "unequal_sign_match": 202
+        },
+        "swap_complement": {
+          "mae": 0.44419985257538147,
+          "unequal_sign_match": 182
+        }
+      },
+      "swap": {
+        "n": 384,
+        "unequal": 192,
+        "native_swap_mae": 0.16673105618234865,
+        "unequal_sign_reversal": 34,
+        "unequal_both_ref_sign": 12
+      },
+      "witnesses": {
+        "serialization": {
+          "n": 384,
+          "route_delta_l1": 58.55056518473397,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 58.55056518473397,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 768,
+          "native_nonzero_on_ref_zero": 768,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "selected": {
+          "n": 768,
+          "route_delta_l1": 224.0983014535671,
+          "ref_delta_l1": 693.6766203141899,
+          "delta_error_l1": 747.1905477713229,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 791,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 384,
+          "both_correct_changed": 99
+        },
+        "irrelevant": {
+          "n": 768,
+          "route_delta_l1": 233.80497976659768,
+          "ref_delta_l1": 74.32337968580975,
+          "delta_error_l1": 244.99022551333923,
+          "ref_nonzero_components": 1536,
+          "component_direction_match": 760,
+          "ref_zero_components": 0,
+          "native_nonzero_on_ref_zero": 0,
+          "oracle_changed": 0,
+          "both_correct_changed": 0
+        },
+        "one_role": {
+          "n": 768,
+          "route_delta_l1": 150.45053250052277,
+          "ref_delta_l1": 310.5962588623741,
+          "delta_error_l1": 413.59082865515984,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 364,
+          "ref_zero_components": 864,
+          "native_nonzero_on_ref_zero": 864,
+          "oracle_changed": 192,
+          "both_correct_changed": 42
+        },
+        "swap": {
+          "n": 384,
+          "route_delta_l1": 96.79535025256787,
+          "ref_delta_l1": 312.1782846149915,
+          "delta_error_l1": 357.6716943196435,
+          "ref_nonzero_components": 672,
+          "component_direction_match": 331,
+          "ref_zero_components": 96,
+          "native_nonzero_on_ref_zero": 96,
+          "oracle_changed": 128,
+          "both_correct_changed": 37
+        },
+        "operator": {
+          "n": 768,
+          "route_delta_l1": 337.65478263536295,
+          "ref_delta_l1": 0,
+          "delta_error_l1": 337.65478263536295,
+          "ref_nonzero_components": 0,
+          "component_direction_match": 0,
+          "ref_zero_components": 1536,
+          "native_nonzero_on_ref_zero": 1536,
+          "oracle_changed": 384,
+          "both_correct_changed": 197
+        }
+      }
+    }
+  ]
+}
