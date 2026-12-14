@@ -1,0 +1,18 @@
+# ICC F5 NSI01 — I04 E2E V01: phân xử terminal Owner-local
+Operation ICC_F5_NSI01_I04_E2E_V01_OPERATOR_LOCAL_TERMINAL_ADJUDICATION; parent CP113. Exact candidate 0f7f4664854893ecc0e4203355b5b522591607ce; package receipt 911792572d519304018aa4184a17919e10e355ae. Owner-local attempt consumed, HOLD_TECHNICAL_INITIAL_CHILD_PROCESS. No retry.
+## Evidence readback
+Ordinary Native Core task tsk_8b4e3f8327f55faded5adb2b, CP113 RECOVERABLE, epoch113, cleanup_pending=false. Read original five files to EOF; directory contained only these files. Four transcript hashes exact; journal empty. Manifest, flow and launcher pins match original package.
+| file under diagnostics/ICC_F5_NSI01_I04_E2E_V01 | bytes | SHA256 |
+|---|---:|---|
+| one-shot.lock |353|4f8b3b6809c722d3350921390245b08eaffd047a9490e3c6390739e6098eaa37|
+| stdout.log |330|ee217f19f2625a35d13a873bd98032cb390855bbb6fca2d8df01b6bc8dcb5e8b|
+| stderr.log |730|9ab5267ee0bedeb5c71e3c23645a7979e720607c877d3c5d48854ddcf1c8ce25|
+| operator-terminal.json |840|1818fc46644596b3589a9421e036079b9c2dbf990ba6fa7bd6dd40e419f0bf85|
+| journal.jsonl |0|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855|
+## Exact failure
+Operator terminal process_terminal=true, streams_complete=true, timed_out=false, exit_code=1, elapsed_seconds=0.36819969999999996, worker_terminal_seal=null, worker=null; reason PROCESS_TERMINAL_INCOMPLETE_OR_NONZERO. Actual exit code captured this attempt; prior V02 terminal remains null and unchanged.
+First resource sample stage=start: RSS 35196928 bytes, worker threads 4, child snapshot exe conhost.exe PID15308 PPID30896 threads3, failed=[CHILDREN], elapsed_ns16000000. stdout records ValueError('resource CHILDREN'). Traceback flow line264 g.sample("start"), line128 need(not fail...), before line265 synthetic_rows(p). Runtime check returned before execute; no affirmative runtime receipt sealed. No synthetic data generated, no custody, no acquisition or scoring, no model initialization/forward/update, no scientific roster/TRAIN/TEST. Empty journal, no worker seal. Synthetic budget not debited by model work but one-shot consumed. I04 integration NOT_RUN; do not classify unexecuted C1-C3 as PASS or FAIL. No scientific hypothesis adjudicated.
+## Minimal correction disposition
+Prior successful V02 fixture launcher used Start-Process -NoNewWindow; I04 retained .NET handle launcher sets UseShellExecute=false, RedirectStandardOutput/Error=true and CreateNoWindow=true (line58). Observed child name is consistent with Windows console-host creation, but causal attribution to CreateNoWindow and image identity not independently proven. Candidate correction: retain working process handle/exit-code capture, inherit existing operator console (CreateNoWindow=false) under explicit console prerequisite, retain exact no-child predicate and same resource limits; no allowlist/ignore conhost, no kill by name, no monitor weakening. Fresh successor output directory, exact hash-pinned launcher/manifest, minimal output-root binding change only if required. Reconcile source and one-shot custody before separate Owner admission. No rerun V01, no automatic retry, no extra scientific calls, no new infrastructure branch. Future qualification only under fresh explicit one-shot authorization. This document is not authorization.
+## Settlement
+I01/I02/I03/I05 prior scoped acceptance retained; historical V02 outer terminal HOLD retained. I04 E2E V01 HOLD_TECHNICAL; candidate static PASS preserved. No changes to model, scientific design, roster, budgets, or lineage. 75 scientific IDs and all 5472 scientific updates / 2134080 core rows preserved. Next only ICC_F5_NSI01_I04_CONSOLE_INHERITANCE_MINIMAL_OPERATOR_CORRECTION_AND_SUCCESSOR_ADMISSION.
