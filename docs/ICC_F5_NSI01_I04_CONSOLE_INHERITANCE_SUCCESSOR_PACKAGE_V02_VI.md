@@ -1,0 +1,15 @@
+# ICC F5 NSI01 — I04 console inheritance successor V02
+Operation ICC_F5_NSI01_I04_CONSOLE_INHERITANCE_MINIMAL_OPERATOR_CORRECTION_AND_SUCCESSOR_ADMISSION. Parent CP114. Exact package commit 14da44a3fb73968a6342203018097a102e721ca3. V01 HOLD and consumed one-shot retained; V02 qualification NOT_RUN, one-shot unconsumed, Owner-local explicit invocation pending. This successor does not authorize scientific execution.
+## Minimal correction
+V01 observed conhost.exe child at first resource sample, before synthetic data or model work. Causation by CreateNoWindow=true remains unproven. V02 uses CreateNoWindow=false to inherit existing interactive console, retains .NET process handle and exit-code/stream/sealed terminal checks. Console attachment checked by GetConsoleCP in syntax-only preflight before lock allocation; if unavailable stop without consuming one-shot. No child allowlist, no resource relaxation. Parent manifest, flow, operator and original terminal hash checked before fresh allocation. New evidence root diagnostics/ICC_F5_NSI01_I04_E2E_V02. V02 flow differs from V01 only by exact output-root name. C1–C3, model, learner, verifier, fixture data, runtime pins and all budgets unchanged.
+## Exact package
+| path | SHA256 |
+|---|---|
+| NSI01_I04_FLOW_V02.py | a963776f62c943e147075b30e738cb8d5842738e04a8aca86a5d80e0eb63aa12 |
+| NSI01_I04_MANIFEST_V02.json | 90f462b808211a2dfbce24ec91f6206b188f57fe882f2deec5ba25825f83d1d1 |
+| NSI01_I04_OPERATOR_V02.ps1 | a846d3dce126476affd751c4b3a9aa06662aceda3c464d25e65d6937f98f6227 |
+3/3 exact GitHub/Machine-1 readback. Native static-only job rjob_49b29a72db948e429cd86c205b24191a, terminal 6922 SUCCEEDED exit0; stdout EOF, stderr empty. 12/12 source pins and Python AST, 5/5 V01 evidence raw SHA256 and directory membership, flow-only-root byte comparison, profile/limits/runtime equality, successor directory absent: PASS. No model imports, no fixture invocation, no scientific work. PowerShell execution and runtime console-child observation not yet verified.
+## Fixture envelope preserved
+9 updates, 3456 train rows, 7056 native rows, <=3528 hard rows, 12 reference rows, <=14052 core rows; 18 snapshots, 9 acquisition terminals, 36 native panels, 18 hard panels, 3 reference panels, 36 verified panels, 10 negative controls and 5 fabricated decision checks. 120 s including 15 s reserve, 16 MiB, RSS2GiB, 4 sampled OS worker threads, BLAS1; one successor invocation only, no retry. Scientific roster/TRAIN/TEST locked, 75 knowledge IDs and 5472 updates / 2134080 scientific core rows preserved. I04 E2E acceptance pending. No main merge or lineage mutation.
+## Owner execution
+Use interactive PowerShell on Machine-1 (not a background process), in D:\WORK\RESEARCH\ICC, verify V02 manifest and operator SHA256 then run powershell.exe -NoProfile -File .\NSI01_I04_OPERATOR_V02.ps1 -Root (Get-Location).Path -AdmitOneShot. If preflight fails, do not circumvent. If V02 HOLD after lock, preserve outputs and do not retry. Return terminal and SHA256 for adjudication.
