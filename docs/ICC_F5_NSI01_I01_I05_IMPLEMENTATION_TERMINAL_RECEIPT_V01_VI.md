@@ -1,0 +1,23 @@
+# ICC F5 — NSI01 V01 minimal implementation: terminal settlement
+2026-12-14 ICT. Parent CP102. Owner admission CP103, commit 33d0429c9aaeb0615a47ae49e99ebc638f348691. Exact scientific design 729d020176c172f35b00062b80c3fb2b0b3c0ebf unchanged. F01/F02 retained. F03 raw binary verification PASS_SCOPED. Overall qualification HOLD_TECHNICAL_RESOURCE_PRECHECK. No scientific execution.
+## I01 raw custody
+Ordinary Native Core Machine-1 tsk_8b4e3f8327f55faded5adb2b binding generation 1. Job rjob_274e46784b5aff063cb6da9743a48745 / job_8bfb4ea68eba2aa3dc87810786cdb2a0. Exact argv SHA256 af8809cb1658746e3c04216974f745b15508e701854ad86310d97de70ca604f5. Terminal 6862 SUCCEEDED exit0 stdout EOF stderr EOF empty. Native code read bytes on machine, independently computed SHA256 for closure/model.py and all six parameters, parsed 306 little-endian doubles finite, reused native decode_checkpoint shape checks and exact checkpoint_bytes roundtrip, rehashed unchanged file after check. No historical model forward/update.
+|seed|update|bytes|SHA256|finite and exact roundtrip|
+|---|---:|---:|---|---|
+|113|0|2448|9f90ce3afe265911becd8ded1e6fe0e37289a2b9086ad1243bfea30d98dde756|PASS|
+|113|1000|2448|ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331|PASS|
+|227|0|2448|fb9d3029b67b08c3fb28b70d4d7a5df05446094cf4f310e3267e76cd78ea5ed8|PASS|
+|227|1000|2448|605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93|PASS|
+|349|0|2448|11d1923d6ec1cae0f5003c77f4c9bf3336853cb85fff0fc9e17dff9318645df3|PASS|
+|349|1000|2448|bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856|PASS|
+## I02–I04 source candidate
+GitHub research/f5-nsi01-design-v01 implementation commit 7915216e7d971d2a9dd828f737beb818756e6b78. Three files created, GitHub and Machine-1 exact full text readback, new path CAS MISSING, native lc01/model.py unchanged (hash pinned).
+|path|SHA256 Machine-1|Git blob|
+|---|---|---|
+|NSI01_MODEL_V01.py|750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1|384aa8cd9acc38dad93a394aa15ad6a22fb022cc|
+|NSI01_EVIDENCE_V01.py|1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59|73ff1b49f06d8009646e629f3afc89a87d116148|
+|NSI01_QUALIFY_V01.py|9699e1cf2f572e945df2d6b35121c53ae623a1b75e476e4d6e269fba8cc1af62|8f6d587a14bec90a2edfe552239b995e54486aae|
+I02 continuous B306 forward/backward candidate. I03 604-parameter recurrent encoder, 910 total, initialization, Adam, frozen core membership and checkpoint serialization candidate. I04 adapted learner release bytes, pure step/evaluation/ledger/witness functions, reuse native decode/CC03 bias divisors, budget, seal and readback; no live acquisition/custodian/release runner, full provenance and decision integration and runtime verification pending. Live public entrypoints deny through LC01 control; scientific roster/TRAIN/TEST remain LOCKED. No assertion that source is technically qualified.
+## I05 one-shot synthetic qualification
+Job rjob_dfe523f2a37ddfab5aa6f0ead5e02cde / job_5d82b54e1ed819ce34d6a80f8d904d55. Exact argv SHA256 83bf81e7fc32c99178b0aaeb07250ba1c3aea658ecd27513ed1c1882a0496284. Terminal 6866 FAILED exit1, stdout empty EOF, stderr EOF. Wrapper hash-pinned 3 NSI01 files and lc01/model.py, asserted new allocation absent, reached qualifier main line24 sample() before fixture initialization line25. Exact final stderr RuntimeError: resource sample limit, at line21 req(r<=2<<30 and 0<t<=4 and not proc.children(),"resource sample limit"). Numeric RSS/thread count and child identities not printed. Cannot adjudicate which predicate failed or attribute failure to psutil, conhost, RSS or thread count. No synthetic model constructed, no fixture forward or update, no numerical parity, gradient check, freeze test, evidence publish or benchmark. diagnostics/ICC_F5_NSI01_QUALIFICATION_V01 absent on readback. Preserve failed source and terminal, no retry. Qualification failure is technical, no scientific FAIL or lineage entry. Minimal successor only if approved: retain scientific source, make initial resource observation explicit (RSS, threads, child identities, timestamp and failed predicate), apply existing trusted supervisor semantics without relaxing cap or bypassing monitor, then exact admission for one bounded synthetic qualification. No broader infrastructure branch.
+CP103 admission saved. Lease 104 observed RECOVERABLE, cleanup_pending=false after terminal; task closure checkpoint to be confirmed separately. 75 IDs unchanged. No scientific roster materialized, scientific calls=0, scientific updates=0, scientific budget preserved; no B1155 rerun, XOR, composition, history or transfer. No main merge, no lineage write.
