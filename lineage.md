@@ -268,3 +268,21 @@ Evidence: [exact one-shot execution and scientific settlement](docs/ICC_F5_NSI01
 | NSI01-K22 | UNRESOLVED — Upstream value/ordered-role/operator formation mechanism and existence of transferable noncanonical joint code. | K15 relative sufficiency adjudicated within fixed boundary by K16–K21; learning origin and alternate representations remain open. |
 
 90 prior records preserved; 97 total (55 PASS, 23 FAIL, 19 UNRESOLVED). Causal V01 one-shot consumed; no retry or further execution authorized. F5 OPEN.
+
+
+## 2026-12-15 — ICC F5 NSI01 Coupled Semantic Formation V01
+
+Evidence: [exact one-shot scientific settlement](docs/ICC_F5_NSI01_COUPLED_SEMANTIC_FORMATION_EXACT_ONE_SHOT_SCIENTIFIC_SETTLEMENT_V01_VI.md), operator terminal575b58e0bf28c500a467d5c603c2d3c0f5d09b9460c823a5547c0ac71a1b4f19, outcome member24e7cfc48c602aaf44221fcd7e82e34cb679189051ac629e1741713768a2c788. 9216 new readout rows,18432 logical rows,92160 witness joins. Self-QA scoped to 32 seal/65 member digests,31 journal event bindings,12 inherited metric matches and sealed binary-pattern arithmetic, not independent raw FP64 replay.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K23 | FAIL_SCOPED — H-X0: typed values alone with native roles/operator do not restore exact function: D100 512/456/526 of768; groups3/3/5 of96. | Fixed frozen B306 and matched historical TEST. |
+| NSI01-K24 | FAIL_SCOPED — H-L0: typed ordered roles alone with native values/operator do not restore exact function: D010 467/538/505 of768; groups0/1/4. | Same scope, not universal impossibility. |
+| NSI01-K25 | FAIL_SCOPED — H-X1: typed values with typed operator and native roles do not restore exact function: D101 525/511/537 of768; groups1/2/7. | Conditional substitution only. |
+| NSI01-K26 | FAIL_SCOPED — H-L1: typed ordered roles with typed operator and native values do not restore exact function: D011 498/558/494 of768; groups0/2/5. | Conditional substitution only. |
+| NSI01-K27 | PASS_SCOPED — 38/792 native-failed rows and153/281 native-inexact groups have eight-cell pattern00000001; only D111 restores them among tested endpoints. | Joint restoration sufficient on corpus; necessity relative to tested substitutions only. |
+| NSI01-K28 | PASS_SCOPED — Value/role interaction positive at both Q states across all seeds for rows/groups. Pooled row I_XL sums354/817; group110/276. Three-way interaction463/2304 rows,166/288 groups; sealed margin means positive each seed. | Aggregate functional nonadditivity, heterogeneous signs, no learning-history causation. |
+| NSI01-K29 | PASS_SCOPED — Single X/L restoration causes rescue and harm and net loss with native counterpart, at either Q state: -18/-2 (native Q), -63/-86 (typed Q); with typed counterpart net gains +336/+352 and +754/+731 respectively. | Fixed paired substitution contrasts; no inference that canonical fields must emerge naturally. |
+| NSI01-K30 | UNRESOLVED — No consistent value-versus-ordered-role priority under either Q state according to locked strict row/group and witness noninferiority rule. | MIXED_OR_UNRESOLVED at both Q states; K22 learning origin/alternate joint code remains open. |
+
+97 prior records preserved; 105 total (58 PASS,27 FAIL,20 UNRESOLVED). Coupled V01 one-shot consumed, no retry. All further scientific execution locked. F5 OPEN.
