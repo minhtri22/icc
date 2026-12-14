@@ -23,7 +23,7 @@ foreach ($p in $m.source.PSObject.Properties) {
 $Python = $m.runtime.python_exe
 if ((HashFile $Python) -ne $m.runtime.python_exe_sha256) { throw 'PYTHON_HASH_MISMATCH' }
 if ((HashFile (Join-Path $m.parent_root 'operator-terminal.json')) -ne $m.parent_terminal) { throw 'PARENT_TERMINAL_MISMATCH' }
-$RunRel = 'diagnostics\ICC_F5_NSI01_CAUSAL_V01'
+$RunRel = 'diagnostics/ICC_F5_NSI01_CAUSAL_V01'
 $Run = Join-Path $Root $RunRel
 if (Test-Path -LiteralPath $Run) { throw 'ONE_SHOT_ALREADY_RESERVED_OR_ARTIFACT_EXISTS; NO RETRY' }
 $utf8 = [System.Text.UTF8Encoding]::new($false)
