@@ -66,13 +66,13 @@ try {
     $processHandle = $proc.Handle
     $outCopy = $proc.StandardOutput.BaseStream.CopyToAsync($outFile)
     $errCopy = $proc.StandardError.BaseStream.CopyToAsync($errFile)
-    $processTerminal = $proc.WaitForExit([int]($m.profile.wall * 1000))
+    $processTerminal = $proc.WaitForExit([int](($m.profile.wall - 5) * 1000))
     if (-not $processTerminal) {
         $timedOut = $true
         try { $proc.Kill() } catch {}
         $processTerminal = $proc.WaitForExit(5000)
     }
-    if ($processTerminal) { $exitCode = [int]$proc.ExitCode }
+    if ($processTerminal) { $observedExit = $proc.ExitCode; if ($null -ne $observedExit) { $exitCode = [int]$observedExit } }
     $streamsComplete = $outCopy.Wait(5000) -and $errCopy.Wait(5000)
     $outFile.Flush($true); $errFile.Flush($true)
     $outFile.Dispose(); $outFile = $null
@@ -91,7 +91,10 @@ try {
         $f = Join-Path (Join-Path $Run 'worker-terminal') $member.name
         if ((HashFile $f) -ne $member.sha256 -or (Get-Item -LiteralPath $f).Length -ne $member.bytes) { throw 'WORKER_SEAL_MEMBER_MISMATCH' }
     }
+    $sealedTerminal = Get-Content -Raw -LiteralPath (Join-Path $Run 'worker-terminal\terminal.json') | ConvertFrom-Json
+    if ($sealedTerminal.status -ne $worker.status -or $sealedTerminal.journal_sha256 -ne $worker.journal_sha256 -or $sealedTerminal.verification_outcome_seal -ne $worker.verification_outcome_seal -or $sealedTerminal.closure_seal -ne $worker.closure_seal -or $sealedTerminal.test_release_seal -ne $worker.test_release_seal -or $sealedTerminal.counts.updates -ne $worker.counts.updates -or $sealedTerminal.counts.native_rows -ne $worker.counts.native_rows -or $sealedTerminal.counts.hard_rows -ne $worker.counts.hard_rows -or $sealedTerminal.scientific_updates -ne 0 -or $sealedTerminal.scientific_forwards -ne 0) { throw 'WORKER_STDOUT_SEALED_TERMINAL_MISMATCH' }
     if ((HashFile (Join-Path $Run 'journal.jsonl')) -ne $worker.journal_sha256) { throw 'JOURNAL_HASH_MISMATCH' }
+    if ($sw.Elapsed.TotalSeconds -ge $m.profile.wall) { throw 'OUTER_WALL_LIMIT' }
     foreach ($p in $m.source.PSObject.Properties) {
         if ((HashFile $p.Name) -ne $p.Value) { throw "SOURCE_CHANGED: $($p.Name)" }
     }
@@ -105,7 +108,7 @@ try {
         try {
             if (-not $proc.HasExited) { $proc.Kill(); $processTerminal = $proc.WaitForExit(5000) }
             else { $processTerminal = $true }
-            if ($processTerminal -and $null -eq $exitCode) { $exitCode = [int]$proc.ExitCode }
+            if ($processTerminal -and $null -eq $exitCode) { $observedExit = $proc.ExitCode; if ($null -ne $observedExit) { $exitCode = [int]$observedExit } }
         } catch {}
     }
 } finally {
