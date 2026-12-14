@@ -1,0 +1,115 @@
+{
+  "schema": "icc-nsi01-scientific-proposal/1",
+  "operation": "ICC_F5_NSI01_EXACT_SCIENTIFIC_EXECUTION",
+  "parent_cp": 120,
+  "design_commit": "729d020176c172f35b00062b80c3fb2b0b3c0ebf",
+  "self_qa_settlement": "46053d57195782bfc1c65e234c61dc3042421c98",
+  "source_commit": "8bec98a989edd4532d37a536f1b3b65c3b9c441d",
+  "scientific_execution_authorized": false,
+  "scientific_roster_locked": true,
+  "train_locked": true,
+  "test_locked": true,
+  "authorization": {
+    "required": "SEPARATE_EXPLICIT_OWNER_GRANT",
+    "grant_path": "NSI01_SCIENTIFIC_GRANT_V01.json",
+    "test_after_acquisition_closure": true,
+    "invocations": 1,
+    "retry": 0
+  },
+  "profile": {
+    "mode": "SCIENTIFIC",
+    "seeds": [
+      113,
+      227,
+      349
+    ],
+    "updates": 608,
+    "train": 384,
+    "test": 768,
+    "ref": 576,
+    "wall": 1800,
+    "reserve": 60,
+    "artifact": 67108864,
+    "terminal_bytes": 1048576
+  },
+  "limits": {
+    "acquisitions": 9,
+    "updates": 5472,
+    "train_rows": 2101248,
+    "native_rows": 20736,
+    "hard_rows_max": 10368,
+    "reference_rows": 1728,
+    "core_forward_rows_max": 2134080,
+    "encoder_rows": 2121984,
+    "recurrence_transitions": 42439680,
+    "bptt_transitions": 42024960,
+    "derived_witness_joins": 96768,
+    "score_passes": 30,
+    "snapshots": 18,
+    "native_panels": 36,
+    "hard_panels": 18,
+    "reference_panels": 3,
+    "os_worker_threads": 4,
+    "blas_threads": 1,
+    "rss_bytes": 2147483648,
+    "invocations": 1,
+    "retry": 0
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "threadpoolctl_version": "3.6.0",
+    "threadpoolctl_sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "source": {
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_SCIENTIFIC_FLOW_V01.py": "15a828055f3c1aeaa308938ac328466e7fa4381b7af63468d0f94f895414c954",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+  },
+  "historical": {
+    "root": "diagnostics/LC01_TRUSTED_ACQUISITION_V02",
+    "files": {
+      "acquisition_closure.json": "98d5ded83fd97a6b3017b85558766ee2cf73667ba28888f4d9730b1d6d58b283",
+      "manifest.json": "0cfa29be3d16a88725b0dc3a5e043250fb2c68a416d730dbed3295bedb418e38",
+      "checkpoint-B-113-0/seal.json": "ab3acacdc6fbbc5593bdea049b97bb56d09c5ee0028e2d8ac7556ff3e834f198",
+      "checkpoint-B-113-1000/seal.json": "9d911b74ce5e7513092ca418a74b95a074b3ddae382c0e604e71e07f2655112b",
+      "checkpoint-B-227-0/seal.json": "fc1def7e475793e77265795a3cee2d6e3da9e0f0b6423dc2fff34a95b9075d35",
+      "checkpoint-B-227-1000/seal.json": "7e53d27f9e0b530ed7ee41326957995876afa862869406181a66b5593f202f94",
+      "checkpoint-B-349-0/seal.json": "e4c2eacb781a3a7617371ae89cb056f05867eaa9158a774c0a29d600b541f546",
+      "checkpoint-B-349-1000/seal.json": "d28773cd00d508befa2e1df2da5541b4229a39715e8b72deaecff9ee1bfc11b9"
+    },
+    "parameters": {
+      "113-0": "9f90ce3afe265911becd8ded1e6fe0e37289a2b9086ad1243bfea30d98dde756",
+      "113-1000": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+      "227-0": "fb9d3029b67b08c3fb28b70d4d7a5df05446094cf4f310e3267e76cd78ea5ed8",
+      "227-1000": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+      "349-0": "11d1923d6ec1cae0f5003c77f4c9bf3336853cb85fff0fc9e17dff9318645df3",
+      "349-1000": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856"
+    }
+  },
+  "output_root": "diagnostics/ICC_F5_NSI01_SCIENTIFIC_V01",
+  "qa_policy": "AUTHOR_SELF_QA_CP120",
+  "note": "Locked proposal, not Owner grant. Only exact separate grant permits one Owner-local invocation. Historical domain, no new draw, no tuning."
+}
