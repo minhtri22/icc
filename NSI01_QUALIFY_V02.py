@@ -54,7 +54,8 @@ def main():
             record["error"]=repr(exc)
             print("NSI01_RESOURCE "+json.dumps(record,sort_keys=True),flush=True)
             raise
-        record.update(rss_bytes=r,threads=t,children=children)
+        elapsed=time.monotonic()-start
+        record.update(rss_bytes=r,threads=t,children=children,elapsed_s=elapsed)
         if not 0<=r<=2<<30: record["failed_predicates"].append("RSS_GT_2_GIB_OR_INVALID")
         if t is None or not 0<t<=4: record["failed_predicates"].append("THREAD_COUNT_OUTSIDE_1_TO_4")
         if children: record["failed_predicates"].append("DIRECT_CHILD_PRESENT")
