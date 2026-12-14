@@ -1,0 +1,95 @@
+{
+  "schema": "icc-nsi01-i04-fixture/1",
+  "operation": "ICC_F5_NSI01_I04_CONSOLE_INHERITANCE_MINIMAL_OPERATOR_CORRECTION_AND_SUCCESSOR_ADMISSION",
+  "parent_cp": 114,
+  "design_commit": "729d020176c172f35b00062b80c3fb2b0b3c0ebf",
+  "distinct_disposition": "790f857783d685894defb95611fed2eb1220fd84",
+  "source_commit": "47f6849ac27307eeeb6403ac11378530b4db05e6",
+  "scientific_execution_authorized": false,
+  "scientific_roster_locked": true,
+  "train_locked": true,
+  "test_locked": true,
+  "profile": {
+    "mode": "SYNTHETIC",
+    "seeds": [
+      907,
+      908,
+      909
+    ],
+    "updates": 1,
+    "train": 384,
+    "test": 8,
+    "ref": 4,
+    "wall": 120,
+    "reserve": 15,
+    "artifact": 16777216,
+    "terminal_bytes": 1048576
+  },
+  "limits": {
+    "acquisitions": 9,
+    "updates": 9,
+    "train_rows": 3456,
+    "native_rows": 7056,
+    "hard_rows_max": 3528,
+    "reference_rows": 12,
+    "core_forward_rows_max": 14052,
+    "score_passes": 30,
+    "snapshots": 18,
+    "native_panels": 36,
+    "hard_panels": 18,
+    "reference_panels": 3,
+    "negative_controls": 10,
+    "fabricated_decision_checks": 5,
+    "os_worker_threads": 4,
+    "blas_threads": 1,
+    "rss_bytes": 2147483648,
+    "fixture_invocations": 1,
+    "retry": 0
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ]
+  },
+  "source": {
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_I04_FLOW_V02.py": "a963776f62c943e147075b30e738cb8d5842738e04a8aca86a5d80e0eb63aa12",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18"
+  },
+  "admission": "OWNER_ADMITTED_SYNTHETIC_I04_ONE_SHOT",
+  "note": "No real roster or historical checkpoint reads in SYNTHETIC mode. Role separation procedural. Synthetic negative controls and fabricated aggregate decision checks only. Not scientific admission.",
+  "successor": {
+    "parent_adjudication": "8ab6e149eb14f7c008a1cd3fa6274a8907c0a98c",
+    "parent_manifest_sha256": "ea14a73437e1b705861d7057806c927728276d999612395651070bdb067780be",
+    "parent_flow_sha256": "c512759c8d8693268f8fdafedd18667d67e8589d7a61ba3a3dea236c60401777",
+    "parent_operator_sha256": "eac80aceadf9375f442f7121c07ea5d663c2c3e4f0b3a333253336cc92b2c816",
+    "parent_terminal_sha256": "1818fc46644596b3589a9421e036079b9c2dbf990ba6fa7bd6dd40e419f0bf85",
+    "parent_one_shot_consumed": true,
+    "output_root": "diagnostics/ICC_F5_NSI01_I04_E2E_V02",
+    "console_required": true,
+    "create_no_window": false,
+    "child_allowlist": [],
+    "retry_parent": false
+  }
+}
