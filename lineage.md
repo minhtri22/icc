@@ -206,3 +206,18 @@ Evidence: [role-order sign consistency adjudication](docs/ICC_F5_DL01_D6_ROLE_OR
 | DL01-D6-K10 | PASS_SCOPED — Across exact operator-only matches with unequal truth operands, 1.869/2,304 preserve sign and 933/2,304 preserve the correct sign at both ends. Each fixed-sign model preserves sign on 384/384 but is correct at both endpoints on 192/384. Across four operators and both role directions, 0/192 unequal contexts have all eight signs correct. | Exact token-matched comparisons among recorded TRAIN traces; operator-specific task output, interventions and causal invariance remain outside this claim. |
 
 72 prior records preserved. F5 OPEN. No new experiment authorized.
+
+
+## 2026-12-14 — ICC F5 NSI01 Semantic Interface Scientific V02
+
+Evidence: [scientific V02 self-QA and settlement](docs/ICC_F5_NSI01_SCIENTIFIC_V02_SELF_QA_AND_SCIENTIFIC_SETTLEMENT_V01_VI.md). Exact design V01, 3 paired seeds, 9 acquisitions x608 updates, inherited fixed roster, 36 verifier panels. Author readback of sealed metrics, closure/checkpoint digests and terminal; full independent raw re-score not completed (scope in evidence report). No additional model work.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K01 | PASS_SCOPED — Same-seed learned B306 achieves exact typed reference 576/576 per seed, 1728/1728 overall on shared operator domain. | Typed inputs only; not raw-token interface competence. |
+| NSI01-K02 | FAIL_SCOPED — H-A exact output-only interface acquisition/generalization prediction refuted: Arm I final TRAIN384/361/380 of384; TEST503/485/524 of768; exact TEST groups3/0/4 of96. | Fixed three seeds and 608-update design. Partial acquisition retained; no universal transfer impossibility claim. |
+| NSI01-K03 | FAIL_SCOPED — H-S canonical semantic acquisition and hard-functional prediction refuted: Arm I final joint semantic fields exact1/0/3 of1152 and hard output329/173/608 of1152. | Target canonical code only; alternate representations and causal mechanism unresolved. |
+| NSI01-K04 | UNRESOLVED — H-I/R conditional test NOT_ADJUDICATED because H-A FAIL; descriptive exact TEST group gains I-R +3/0/+4, below >=7 each. | No unconditional knowledge-inheritance verdict. |
+| NSI01-K05 | UNRESOLVED — H-I/J conditional test NOT_ADJUDICATED because H-A FAIL; descriptive exact TEST group gains I-J -1/0/+1. | Joint scratch comparison not matched trainable parameter count; no architecture-superiority conclusion. |
+
+75 prior records preserved; 80 total (43 PASS, 21 FAIL, 16 UNRESOLVED). F5 OPEN. Scientific V02 one-shot consumed. No new execution authorized.
