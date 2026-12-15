@@ -1,0 +1,161 @@
+{
+  "schema": "icc-nsi01-endpoint-credit-proposal/1",
+  "operation": "ICC_F5_NSI01_TRAIN_ENDPOINT_CREDIT_OBSERVABILITY",
+  "parent_cp": 163,
+  "design_commit": "1149c12d92828e8a96845adf6dc99533eeb94c2c",
+  "scientific_execution_authorized": false,
+  "source": {
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_SCIENTIFIC_FLOW_V02.py": "95f3d78c6d4910df159754d31be63d90205bef54eef6fe1f95bccb16a8c3dae3",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18",
+    "NSI01_CAUSAL_READOUT_V01.py": "070965c0de7f591ac1a7bcf8a8187e034794e51b4f4fd8e1fefafd82cf0b629a",
+    "NSI01_CAUSAL_RUNNER_V01.py": "48d950e6468acd52abe1c9aac4a5320f6f1897608a06e884699d72e74716083d",
+    "NSI01_ENDPOINT_CREDIT_V01.py": "71ac2052a7e8dc937b31091bd0a0fa5236007b9bd1798bb9a0c62296f7fa8102",
+    "NSI01_ENDPOINT_CREDIT_RUNNER_V01.py": "a1ebfdadb68fc53a8d220198e5717f4de6e073535bb528a9c919de2362e10272",
+    "NSI01_ENDPOINT_CREDIT_OPERATOR_V01.ps1": "c702afdb3936042942201408b55190d6c4317c8531205a283cc674d8900208f5"
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "threadpoolctl_version": "3.6.0",
+    "threadpoolctl_sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "profile": {
+    "mode": "ENDPOINT_CREDIT_ONLY",
+    "wall": 120,
+    "reserve": 15,
+    "artifact": 33554432,
+    "terminal_bytes": 1048576
+  },
+  "limits": {
+    "panels": 6,
+    "encoder_rows": 2304,
+    "core_forward_rows": 2304,
+    "local_diagnostic_rows": 2304,
+    "local_reference_rows": 2304,
+    "split_rows": 6912,
+    "reference_rows": 2304,
+    "recurrent_row_time": 184320,
+    "updates": 0,
+    "test_rows": 0,
+    "invocations": 1,
+    "retry": 0
+  },
+  "parent_root": "diagnostics/ICC_F5_NSI01_SCIENTIFIC_V02",
+  "parent_terminal": "c9f0eb586b6ee310cef49662ba1f7e40d48c71fafe64d090560344508e838411",
+  "parent_manifest": "270d2e93c3bca0e79e611ece4b731d36adc7ccefeb7d340ac848058d32c276b5",
+  "parent_grant": "aeeaa6bad2fc7b9d112e918a620d07fba65d4b7ccc37e2635f958f0960c05c06",
+  "parent_seals": {
+    "acquisition-closure": "d203f2288ad35708630986cc024911ce167f4d091f14b1258115323628ba1f5b",
+    "verification-outcome": "917d86f91b3659c11db7155db063cb4f7f0660fd13736a7ada7edce3c3aed865",
+    "train-release": "9f872840267c6dc0cbf26f775db055465d7af0d7beb2d21096ba03b5f4f0e802"
+  },
+  "closure_member": "c14ab7cf6f9152221f0d8cbb86a2620dd41f7f0e71c1aa82010180fac6148b39",
+  "outcome_member": "7f9567e20d2ad4c39c01b90c25ef534c294045eb5da9b437eb517ed4b72b2010",
+  "release_member": "14e899c7c0e659456a9604ebe51c8064ed0cd9709059e26033147917fb58aa7a",
+  "custody": "faa6ba312f39117fd44b9d22cee84cafe4167cfcfeff3c94fa5bfbab0d5fa259",
+  "custody_members": {
+    "keys.json": "a4df9ccbac262344b9dbd19ae5ddd2530bbb45c3ebf37c8afe15b5a29cdf2fd7",
+    "labels.bin": "dce8ddcf36c04ebb3ae2783a00811a00987b1345e998c696b89b536b1df95108",
+    "tokens.bin": "2cd72bbd1047d539e7da14e61ad018fed5636e0511c60825373ed9c809189dd9"
+  },
+  "historical_root": "diagnostics/LC01_TRUSTED_ACQUISITION_V02",
+  "cores": {
+    "113": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+    "227": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+    "349": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856"
+  },
+  "panels": {
+    "113-0": {
+      "snapshot": "09851a3b68412ce72b2610df82c5a75692b0de2350aac065d55bea9bf8f777b1",
+      "native": "b0ee85e23bd911a158f67b7b8960ed46e4dc40760f32310dfbf5ccd993345047",
+      "verified": "5bb80fd64083a0b6893648348a2b06c38b19e1c7b39c782f058f09fad7036bfd",
+      "parameters": "c12a295b8c059a0e02fdecb02d01e182a9563b64e8e2f85388943847a8e33ac5",
+      "observed": "ab366fd344c6d28b2bc207561a7ea98fcddb888030b407cd010f8038172378d9",
+      "baseline": [
+        160,
+        0
+      ]
+    },
+    "113-608": {
+      "snapshot": "a1ba0a5f5b6d817bec3f67b66edecf71ff7213ad1025c2ad5d13b3ba58bf8162",
+      "native": "619b7329666d65ea6a25b97beaa9b2331d4c1ab704044cb6f03c834abc7755ff",
+      "verified": "1ae1a5ff70f96f7bc4449ab368617f4f82a6df45d6cb377426483e12736c3fcf",
+      "parameters": "189e2a8c0592cca5c764d34aab240758765c1c3c654a09206c130b5d628d6011",
+      "observed": "a23d3cc1c5228682526fd295329ee5e8723d09ccf2b178c9b0397eca6a6901ef",
+      "baseline": [
+        384,
+        48
+      ]
+    },
+    "227-0": {
+      "snapshot": "0a16c295633843d467b5b51cb726ed0f9a8bbb684b3d31d8e039df39c4799d6d",
+      "native": "4a46216aa943f6f7d03b0abbd477bae1ca29931e9eb2b194479efb2c35df2f6d",
+      "verified": "5d302c31b8e70a02361c814d1830a3a56f9d2a778aa4c5792afc18c049ad3114",
+      "parameters": "9e5ba889b1b44e009043194bbea39b5ecbf1e6259154c8df8f6e38f3e7daafcc",
+      "observed": "6210f63f10a6bf76934f711a932c0a4fe48f9715fc1b0b64e039a8c5cec4d5a8",
+      "baseline": [
+        160,
+        0
+      ]
+    },
+    "227-608": {
+      "snapshot": "2c4d73c11bbcb887b84a041564518fbec42c97501d6529c051ff057e0ebab6b4",
+      "native": "1664809345baa473c9566b6aa3ec61d6dc61fa09a10315d55839f58be858eec3",
+      "verified": "ba13e9d049f4714168aaf84d1c3467bdd45dfdacdad29527fd4844192ceba682",
+      "parameters": "f06926296dd48bfe0252e1c94e0157c3ac0a024f1a36fb12ed156597797e3383",
+      "observed": "689ad812670a09046970ea66b001e6874910db0708035f0538336b6a8591ec5c",
+      "baseline": [
+        361,
+        30
+      ]
+    },
+    "349-0": {
+      "snapshot": "c6e6d27e3a62b57799d41aa7fd3af35b126e01541e2fe836292f91864364d846",
+      "native": "76743565fe5735fce3586797157f45b44fc0c21870756948c14389aad71aec94",
+      "verified": "408a8b0051459bc175493f28d9b5fb4075d7427d2713daeda3e0f4a248a2cf43",
+      "parameters": "528933c37570a311e74ff8fe3ee3d3b70748c92b56bd2dcd93e04d9557c59dbc",
+      "observed": "4951c0cb55a5c6b7b0663be825bc99b8b270d69058e5411254922f44cec3896f",
+      "baseline": [
+        224,
+        0
+      ]
+    },
+    "349-608": {
+      "snapshot": "361d7c49b43fbe7bf8ecb64eb52beeeac688357e2a2afe8274ab29fe67a0828e",
+      "native": "e5608b6aef5ffe2185a50dd95b112ce4f641397af733922c760634bbe965b141",
+      "verified": "6bb1d0458eb4b3a8355380e5ccc66e4a4502e743ad268722d76617f32e0b13df",
+      "parameters": "0d67e8421a5088a95b57b3650021c47ed733feeb29a81c9ba4870f96dd25df84",
+      "observed": "f8480f5a3e7198b6cd6a50a580022dc509b0439d8ec0ac24183659427f09c126",
+      "baseline": [
+        380,
+        44
+      ]
+    }
+  },
+  "output_root": "diagnostics/ICC_F5_NSI01_ENDPOINT_CREDIT_V01",
+  "grant_path": "NSI01_ENDPOINT_CREDIT_GRANT_V01.json",
+  "operator_path": "NSI01_ENDPOINT_CREDIT_OPERATOR_V01.ps1"
+}
