@@ -286,3 +286,16 @@ Evidence: [exact one-shot scientific settlement](docs/ICC_F5_NSI01_COUPLED_SEMAN
 | NSI01-K30 | UNRESOLVED — No consistent value-versus-ordered-role priority under either Q state according to locked strict row/group and witness noninferiority rule. | MIXED_OR_UNRESOLVED at both Q states; K22 learning origin/alternate joint code remains open. |
 
 97 prior records preserved; 105 total (58 PASS,27 FAIL,20 UNRESOLVED). Coupled V01 one-shot consumed, no retry. All further scientific execution locked. F5 OPEN.
+
+
+## 2026-12-15 — ICC F5 NSI01 Coupled Learning Credit Formation Adjudication
+
+Evidence: [exact-source mathematical adjudication](docs/ICC_F5_NSI01_COUPLED_LEARNING_CREDIT_FORMATION_ADJUDICATION_V01_VI.md), source blob384aa8cd9acc38dad93a394aa15ad6a22fb022cc, six Arm I endpoint snapshot digests and six TRAIN metrics verified. Mathematical conditions only; no new model calls or measured gradients.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K31 | PASS_SCOPED — Exact backward credit conditions: antisymmetric value credit before S projection equals ((du-dv)/2)(l-r), vanishing when du=dv or l=r. Role-logit credit satisfies L1 bound abs(du)*osc(rho)*min(1/2,2*(1-max(l))) and analogous right bound; at interior simplex it vanishes iff upstream role scalar is zero or rho constant. | Real arithmetic/source-selected derivative; conditional attenuation mechanism, not an observed historical gradient deficit. |
+| NSI01-K32 | PASS_SCOPED — At fixed value and operator fields, each interior four-coordinate role simplex has at least two independent local perturbation directions preserving the routed scalar exactly (three when rho constant). Two roles therefore admit at least four local degrees of freedom preserving both logits and task loss. | Per-context non-identifiability only; shared encoder and corpus constraints may restrict joint realizability. Not a proof of impossibility of learning canonical roles. |
+| NSI01-K33 | UNRESOLVED — Whether historical failure of coupled X/L/Q formation was caused by residual/readout attenuation, local transfer limitation, within-channel row cancellation, cross-channel shared recurrent cancellation or optimizer history. | Endpoint snapshots and scalar losses insufficient; first distinguish current mechanisms by a bounded TRAIN-only endpoint gradient observation before any temporal replay or causal training intervention. |
+
+105 prior records preserved; 108 total (60 PASS,27 FAIL,21 UNRESOLVED). No new scientific execution authorized. F5 OPEN.
