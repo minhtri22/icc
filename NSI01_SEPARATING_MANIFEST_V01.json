@@ -1,0 +1,198 @@
+{
+  "schema": "icc-nsi01-separating-proposal/1",
+  "operation": "ICC_F5_NSI01_SEPARATING_CONTRACT_V01",
+  "package_state": "PROPOSAL_LOCKED_NO_GRANT",
+  "candidate_commit": "1dbbe79f0e7d58a527a23b371b9589d4facf747b",
+  "design_commit": "5ab98ff8a374b32e74a775ced9150ab4ef48e89a",
+  "design_readout_blob": "417ebc7b55fb2909d9b43dc407a9da90d5fd3c78",
+  "scientific_execution_authorized": false,
+  "scientific_roster_locked": true,
+  "train_locked": true,
+  "test_locked": true,
+  "profile": {
+    "mode": "SCIENTIFIC",
+    "seeds": [
+      113,
+      227,
+      349
+    ],
+    "updates": 608,
+    "train": 386,
+    "test": 764,
+    "wall": 1800,
+    "reserve": 60,
+    "artifact": 67108864,
+    "terminal_bytes": 1048576
+  },
+  "limits": {
+    "acquisitions": 6,
+    "updates": 3648,
+    "train_rows": 1408128,
+    "native_rows": 13800,
+    "score_passes": 12,
+    "snapshots": 12,
+    "native_panels": 24,
+    "verified_panels": 24,
+    "hard_rows": 0,
+    "core_forward_rows": 1421928,
+    "recurrence_transitions": 28438560,
+    "bptt_transitions": 28162560,
+    "derived_witness_joins": 64080,
+    "unit_train_ns": 200000000,
+    "unit_score_ns": 2000000000,
+    "wall_seconds": 1800,
+    "terminal_reserve_seconds": 60,
+    "terminal_bytes": 1048576,
+    "artifact_bytes": 67108864,
+    "rss_bytes": 2147483648,
+    "worker_threads": 4,
+    "blas_threads": 1,
+    "retry": 0,
+    "invocations": 1,
+    "reference_rows": 0
+  },
+  "source": {
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_SCIENTIFIC_FLOW_V02.py": "95f3d78c6d4910df159754d31be63d90205bef54eef6fe1f95bccb16a8c3dae3",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18",
+    "NSI01_SEPARATING_FLOW_V01.py": "e4bf9e5092e57aa7d7dfb29659416bfa8cd0200f167cc113f5ba888b69687c2a",
+    "NSI01_SEPARATING_DATA_V01.py": "94be81da195705b994dffefc7cf4b7a3ed34c7edc56d8508548206893c7b9fe9",
+    "NSI01_SEPARATING_LEARNER_V01.py": "22ba093245999f6b3a705d77e02887c5730743eb08d56470cc73d859bbae07b6"
+  },
+  "runtime": {
+    "python_version": "3.12.10",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "numpy_version": "2.4.4",
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "threadpoolctl_version": "3.6.0",
+    "threadpoolctl_sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "historical": {
+    "root": "diagnostics/LC01_TRUSTED_ACQUISITION_V02",
+    "files": {
+      "acquisition_closure.json": "98d5ded83fd97a6b3017b85558766ee2cf73667ba28888f4d9730b1d6d58b283",
+      "manifest.json": "0cfa29be3d16a88725b0dc3a5e043250fb2c68a416d730dbed3295bedb418e38",
+      "checkpoint-B-113-0/seal.json": "ab3acacdc6fbbc5593bdea049b97bb56d09c5ee0028e2d8ac7556ff3e834f198",
+      "checkpoint-B-113-1000/seal.json": "9d911b74ce5e7513092ca418a74b95a074b3ddae382c0e604e71e07f2655112b",
+      "checkpoint-B-227-0/seal.json": "fc1def7e475793e77265795a3cee2d6e3da9e0f0b6423dc2fff34a95b9075d35",
+      "checkpoint-B-227-1000/seal.json": "7e53d27f9e0b530ed7ee41326957995876afa862869406181a66b5593f202f94",
+      "checkpoint-B-349-0/seal.json": "e4c2eacb781a3a7617371ae89cb056f05867eaa9158a774c0a29d600b541f546",
+      "checkpoint-B-349-1000/seal.json": "d28773cd00d508befa2e1df2da5541b4229a39715e8b72deaecff9ee1bfc11b9"
+    },
+    "parameters": {
+      "113-0": "9f90ce3afe265911becd8ded1e6fe0e37289a2b9086ad1243bfea30d98dde756",
+      "113-1000": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+      "227-0": "fb9d3029b67b08c3fb28b70d4d7a5df05446094cf4f310e3267e76cd78ea5ed8",
+      "227-1000": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+      "349-0": "11d1923d6ec1cae0f5003c77f4c9bf3336853cb85fff0fc9e17dff9318645df3",
+      "349-1000": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856"
+    }
+  },
+  "contract": {
+    "arms": [
+      "S",
+      "N"
+    ],
+    "internal_arm": "I",
+    "fresh_orders": [
+      "ABDC",
+      "DCAB"
+    ],
+    "primary_rows": 384,
+    "primary_groups": 48,
+    "reverse_rows": 192,
+    "bridge_rows": 188,
+    "train_union": 388,
+    "train_common_overlap": 0,
+    "semantic_universe": 1152,
+    "model_change": false,
+    "loss_change": false,
+    "scientific_roster_materialized": false,
+    "compute_reservation_seconds": 753.6
+  },
+  "output": {
+    "worker_root": "diagnostics/ICC_F5_NSI01_SEPARATING_CONTRACT_V01",
+    "operator_root": "diagnostics/ICC_F5_NSI01_SEPARATING_CONTRACT_V01_OPERATOR",
+    "worker_creates_own_root": true,
+    "one_shot": true,
+    "retry": 0
+  },
+  "qualification": {
+    "scope": "SYNTHETIC_ONLY",
+    "candidate_commit": "1dbbe79f0e7d58a527a23b371b9589d4facf747b",
+    "runner_blob": "b147268c1d115017f85f864a077333ec5bd66c10",
+    "static": {
+      "compile": 6,
+      "imports": 7,
+      "symbols": 5
+    },
+    "dynamic": {
+      "assertions": 16,
+      "acquisitions": 6,
+      "updates": 6,
+      "train_rows": 2316,
+      "native_rows": 13800,
+      "score_passes": 12,
+      "snapshots": 12,
+      "verified_panels": 24,
+      "witness_joins": 64080,
+      "operator_exit_code": null,
+      "scientific_verdict": "NOT_ADJUDICATED",
+      "resource_samples": 38,
+      "peak_rss_bytes": 35590144,
+      "peak_threads": 4,
+      "operator_elapsed_seconds": 4.8019512
+    },
+    "reconciliation": {
+      "source": "USER_LOCAL_READ_ONLY_RECEIPT",
+      "exit_code": 0,
+      "seals": 75,
+      "members": 220,
+      "journal_entries": 65,
+      "snapshots": 12,
+      "paired_initializations": 3,
+      "panels": 24,
+      "joins": 64080,
+      "artifact_bytes": 2795464,
+      "model_calls": 0,
+      "updates": 0,
+      "fixture_reruns": 0,
+      "scientific_roster_rows": 0,
+      "stdout_sha256": "1f06fbd691870b02d1a302926060be0fec860b9d400530ddf0224b9adbbb71f1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "journal_sha256": "c54b302eb2c700fb7efd10e3fc975dc42f836ca87b7f1d419a5b0e2aaf448340",
+      "journal_tail": "09e0e548ee4f9cd876ef6f909cd025a61c71f5fcc474e071fe5160a66703023b",
+      "closure": "a8e9c07c103a613b11e0f4adb2f10dc797392a1dc1c152c8387920656f533ca2",
+      "test_release": "bcc49b86bb028aff8e6ccd39cd609a8e84e4a0d7ee97e77d6442423b1bc58a00",
+      "outcome": "028d9a4eb54a619e40eda955b6c5579b292403f3904a22aae61be7bfed45422a",
+      "raw_bytes_accessed_by_chat_agent": false
+    }
+  },
+  "lineage": {
+    "blob": "f7aa462b840160deea70e6daf526f6ea8ddcfe5a",
+    "ids": 121,
+    "pass": 72,
+    "fail": 28,
+    "unresolved": 21
+  }
+}
