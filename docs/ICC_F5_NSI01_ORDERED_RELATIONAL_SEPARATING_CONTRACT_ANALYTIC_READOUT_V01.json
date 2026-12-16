@@ -1,0 +1,236 @@
+{
+  "schema": "icc-nsi01-ordered-relational-separating-contract-analytic-readout/1",
+  "parent": "ee8c7d3455bf26c7b821d4ea2b18babeb97cb249",
+  "source_pins": {
+    "NSI01_EVIDENCE_V01.py": "73ff1b49f06d8009646e629f3afc89a87d116148",
+    "NSI01_MODEL_V01.py": "384aa8cd9acc38dad93a394aa15ad6a22fb022cc",
+    "docs/ICC_F5_NSI01_EXACT_SCIENTIFIC_DESIGN_V01_VI.md": "9395900cbe6ac267a1b36216442b304549e907c3",
+    "docs/ICC_F5_NSI01_TRAIN_CONTRACT_ORDERED_RELATIONAL_IDENTIFIABILITY_AND_CREDIT_NECESSITY_ADJUDICATION_V01_VI.md": "941fd5fbd1b7c487aa9d44f69bf688c5c8de7b78"
+  },
+  "scope": "finite symbolic arithmetic on semantic coordinates, not scientific roster or native execution; no historic logits used for selection",
+  "base": {
+    "rows": 384,
+    "ones": 224,
+    "zeros": 160,
+    "cross": 768,
+    "all": 1152,
+    "dual_separating_rows": 48,
+    "dual_by_operator": {
+      "0": 16,
+      "2": 16,
+      "3": 16
+    }
+  },
+  "examples": {
+    "separating": [
+      {
+        "key": [
+          2,
+          0,
+          2,
+          3,
+          0
+        ],
+        "oracle": 0,
+        "right_blind": 1,
+        "left_blind": 1,
+        "anchor_right": [
+          2,
+          0,
+          1,
+          3,
+          0
+        ],
+        "anchor_left": [
+          2,
+          3,
+          2,
+          3,
+          0
+        ],
+        "selected": [
+          1,
+          0
+        ],
+        "partner_bits": [
+          1,
+          0
+        ],
+        "hamming_weight": 2
+      },
+      {
+        "key": [
+          2,
+          3,
+          1,
+          12,
+          1
+        ],
+        "oracle": 0,
+        "right_blind": 1,
+        "left_blind": 1,
+        "anchor_right": [
+          2,
+          3,
+          2,
+          12,
+          1
+        ],
+        "anchor_left": [
+          2,
+          0,
+          1,
+          12,
+          1
+        ],
+        "selected": [
+          1,
+          0
+        ],
+        "partner_bits": [
+          1,
+          0
+        ],
+        "hamming_weight": 2
+      }
+    ],
+    "nonseparating": [
+      {
+        "key": [
+          2,
+          0,
+          2,
+          9,
+          0
+        ],
+        "oracle": 0,
+        "right_blind": 0,
+        "left_blind": 0,
+        "anchor_right": [
+          2,
+          0,
+          1,
+          9,
+          0
+        ],
+        "anchor_left": [
+          2,
+          3,
+          2,
+          9,
+          0
+        ],
+        "selected": [
+          1,
+          0
+        ],
+        "partner_bits": [
+          0,
+          1
+        ],
+        "hamming_weight": 2
+      },
+      {
+        "key": [
+          2,
+          3,
+          1,
+          9,
+          1
+        ],
+        "oracle": 0,
+        "right_blind": 0,
+        "left_blind": 0,
+        "anchor_right": [
+          2,
+          3,
+          2,
+          9,
+          1
+        ],
+        "anchor_left": [
+          2,
+          0,
+          1,
+          9,
+          1
+        ],
+        "selected": [
+          1,
+          0
+        ],
+        "partner_bits": [
+          0,
+          1
+        ],
+        "hamming_weight": 2
+      }
+    ]
+  },
+  "minimum_new_rows": {
+    "global_left_and_right_blind_union": 1,
+    "tau_closed_global_union": 2,
+    "all_eight_slot_conditioned_classes": 4,
+    "all_24_operator_slot_conditioned_classes": 12,
+    "unrestricted_role_specific_table_identification": 96
+  },
+  "version_space_log2_counts": {
+    "unrestricted_raw_base": 768,
+    "unrestricted_raw_either_arm": 766,
+    "tau_invariant_raw_base": 384,
+    "tau_invariant_raw_either_arm": 383,
+    "role_specific_table_base": 96,
+    "role_specific_table_either_arm": 94,
+    "shared_correct_access_table_base": 0,
+    "shared_correct_access_table_either_arm": 0
+  },
+  "prospective": {
+    "serialization_orders": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ]
+    ],
+    "history_orders": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "train_rows_each": 386,
+    "train_ones_each": 224,
+    "train_zeros_each": 162,
+    "common_evaluation": {
+      "strict_unordered_pair_holdout": 384,
+      "reverse_direction": 192,
+      "bridge_direction_remaining": 188,
+      "total": 764,
+      "excluded_union_bridge_rows": 4
+    },
+    "updates": 3648,
+    "train_logical_rows": 1408128,
+    "endpoint_encoder_rows": 13800,
+    "native_calls_actual": 0,
+    "optimizer_updates_actual": 0,
+    "materialized_roster_rows": 0
+  },
+  "qa": {
+    "all_1152_symbolic_key_label_and_tau_involution_checks": "PASS",
+    "all_symbolic_blind_tau_invariance_checks": "PASS",
+    "two_arm_role_cell_equality": "PASS",
+    "four_edge_matching_each_operator_unique_dual_payload": "PASS",
+    "counts": "PASS"
+  }
+}

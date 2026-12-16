@@ -329,3 +329,16 @@ Evidence: [mathematical and archival adjudication](docs/ICC_F5_NSI01_TRAIN_CONTR
 | NSI01-K43 | PASS_SCOPED — Label-preserving TRAIN permutation implies full-batch CE invariance and gradient covariance under its orthogonal parameter permutation (real arithmetic); the witnessed exact TRAIN predictors cannot be distinguished by that scalar objective. | Only permutation-invariant objectives/credit rules, no historical Adam or causal failure claim; sufficient relational identification needs a linking restriction or separating information that excludes incompatible behaviors, not necessarily canonical labels or asymmetry. |
 
 114 prior IDs preserved;118 total (69 PASS,28 FAIL,21 UNRESOLVED). K22/K33 remain unresolved. F5 OPEN, no new scientific execution authorized.
+
+
+## 2026-12-16 — ICC F5 NSI01 ordered relational separating learning contract mathematics
+
+Evidence: [minimal design and mathematical proof](docs/ICC_F5_NSI01_ORDERED_RELATIONAL_SEPARATING_LEARNING_CONTRACT_MINIMAL_DESIGN_V01_VI.md), [analytic readout](docs/ICC_F5_NSI01_ORDERED_RELATIONAL_SEPARATING_CONTRACT_ANALYTIC_READOUT_V01.json). No native model calls, roster materialization or TRAIN/TEST. K40–43 preserved.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K44 | PASS_SCOPED — On exact partner-matched D0, each globally left/right-role-blind functional class has one compatible behavior. A single cross row with oracle differing from both same-context TRAIN anchors eliminates their union; exactly48/768 symbolic cross rows satisfy both inequalities (16 per operator). Minimum1, or2 under tau-closed augmentation. | Exact deterministic functional classes and finite contract; not native acquisition or proof of full-domain sufficiency. |
+| NSI01-K45 | PASS_SCOPED — To exclude all eight individually slot-conditioned blind classes requires at least4 new rows; matching j=i xor 2 with dual payloads attains bound. To exclude all24 operator-specific slot-conditioned classes requires and suffices12. | Each class may be arbitrary elsewhere; coverage of specified slots/operators, not all contexts or neural sample complexity. |
+| NSI01-K46 | PASS_SCOPED — Equal-size informative/nonseparating tau-paired augmentations constrain the same two role-specific truth-table cells and leave equal broad-class completion counts (raw2^766, tau-invariant2^383, role-specific2^94), but only informative pair excludes both blind classes. Both original blind functions are tau-invariant; a flip on an unobserved orbit preserves tau and TRAIN fit. | Scope unrestricted stated functional classes. No native cardinality/strict shrinkage/nonempty/full-domain agreement guarantee; tau-preserving CE covariance remains; old native failure preserved. |
+
+118 prior IDs preserved;121 total (72 PASS,28 FAIL,21 UNRESOLVED). Prospective design is not an empirical result. K22/K33 unresolved; no training or TEST authorized, F5 OPEN.
