@@ -1,0 +1,693 @@
+{
+  "schema": "icc-nsi01-train-relational-identifiability-readout/1",
+  "parent": "cb151fa702f97dbe6917562a80cab06a4018ba8e",
+  "jobs": [
+    {
+      "proxy_job_id": "rjob_48fb3511cd403fa0ddbcd098bd1579c7",
+      "terminal_event_id": 7332,
+      "argv_sha256": "c8629c34ace28758b8df30e1d5cce8bb25a02d8ec48799b636f48c4c431e0d9e",
+      "readout": {
+        "status": "EXACT_ARCHITECTURE_VERSION_SPACE_COUNTEREXAMPLE",
+        "train_rows": 384,
+        "archived_test_rows": 768,
+        "train_orbits": 192,
+        "test_orbits": 384,
+        "token_permutation": [
+          0,
+          2,
+          1,
+          3,
+          4,
+          8,
+          7,
+          6,
+          5,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "shortcut_disagreements": 192,
+        "shortcut_by_op": {
+          "0": 64,
+          "2": 64,
+          "3": 64
+        },
+        "results": [
+          {
+            "seed": 113,
+            "train_correct": 384,
+            "train_transformed_correct": 384,
+            "train_min_margin": 3.6867056684230537,
+            "train_mean_ce": 0.001842794548338969,
+            "test_correct": 503,
+            "transformed_test_correct": 503,
+            "test_ties": 0,
+            "disagreements": 362,
+            "disagreement_orbits": 181,
+            "rescue": 181,
+            "damage": 181,
+            "by_operator": {
+              "0": 108,
+              "2": 120,
+              "3": 134
+            },
+            "by_ordered_pair": {
+              "0-2": 58,
+              "0-3": 50,
+              "1-2": 43,
+              "1-3": 30,
+              "2-0": 30,
+              "2-1": 43,
+              "3-0": 50,
+              "3-1": 58
+            },
+            "examples": [
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  0,
+                  0
+                ],
+                "label": 0,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 2.554301831434995,
+                "partner_margin": -11.607748715706936
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  3,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  12,
+                  1
+                ],
+                "label": 0,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 12.667433033998567,
+                "partner_margin": -10.893422398114843
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  3,
+                  1
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  12,
+                  0
+                ],
+                "label": 0,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 12.477274277598429,
+                "partner_margin": -3.8774618590537138
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  4,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  2,
+                  1
+                ],
+                "label": 0,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 6.450099567789526,
+                "partner_margin": -12.606540020061214
+              }
+            ],
+            "checkpoint_sha": "189e2a8c0592cca5c764d34aab240758765c1c3c654a09206c130b5d628d6011",
+            "test_observed_sha": "2bb8cbf78145a853f3a7a45a56bc6ce6475268a2672acbe521e5e9d3c95da29a"
+          },
+          {
+            "seed": 227,
+            "train_correct": 361,
+            "train_transformed_correct": 361,
+            "train_min_margin": -4.444030462473638,
+            "train_mean_ce": 0.15844745330832952,
+            "test_correct": 485,
+            "transformed_test_correct": 485,
+            "test_ties": 0,
+            "disagreements": 278,
+            "disagreement_orbits": 139,
+            "rescue": 139,
+            "damage": 139,
+            "by_operator": {
+              "0": 42,
+              "2": 124,
+              "3": 112
+            },
+            "by_ordered_pair": {
+              "0-2": 33,
+              "0-3": 47,
+              "1-2": 19,
+              "1-3": 40,
+              "2-0": 40,
+              "2-1": 19,
+              "3-0": 47,
+              "3-1": 33
+            },
+            "examples": [
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  5,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  10,
+                  1
+                ],
+                "label": 1,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 4.892850948220323,
+                "partner_margin": -7.827649862556342
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  7,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  14,
+                  1
+                ],
+                "label": 1,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 8.045767679651439,
+                "partner_margin": -1.137364781262008
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  9,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  9,
+                  1
+                ],
+                "label": 0,
+                "native_sign": 1,
+                "transformed_sign": -1,
+                "margin": 0.139861604409672,
+                "partner_margin": -8.240489243174956
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  11,
+                  1
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  13,
+                  0
+                ],
+                "label": 0,
+                "native_sign": -1,
+                "transformed_sign": 1,
+                "margin": -3.0028531103392444,
+                "partner_margin": 4.983865681638047
+              }
+            ],
+            "checkpoint_sha": "f06926296dd48bfe0252e1c94e0157c3ac0a024f1a36fb12ed156597797e3383",
+            "test_observed_sha": "ead604395d1fc9cef7d982ea1e5edfc03604db8fe9339cb809bb122e603064b7"
+          },
+          {
+            "seed": 349,
+            "train_correct": 380,
+            "train_transformed_correct": 380,
+            "train_min_margin": -2.043013676539215,
+            "train_mean_ce": 0.05734347810549192,
+            "test_correct": 524,
+            "transformed_test_correct": 524,
+            "test_ties": 0,
+            "disagreements": 236,
+            "disagreement_orbits": 118,
+            "rescue": 118,
+            "damage": 118,
+            "by_operator": {
+              "0": 54,
+              "2": 104,
+              "3": 78
+            },
+            "by_ordered_pair": {
+              "0-2": 33,
+              "0-3": 30,
+              "1-2": 28,
+              "1-3": 27,
+              "2-0": 27,
+              "2-1": 28,
+              "3-0": 30,
+              "3-1": 33
+            },
+            "examples": [
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  3,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  12,
+                  1
+                ],
+                "label": 0,
+                "native_sign": -1,
+                "transformed_sign": 1,
+                "margin": -9.396424741265605,
+                "partner_margin": 2.5484727576242854
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  3,
+                  1
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  12,
+                  0
+                ],
+                "label": 0,
+                "native_sign": -1,
+                "transformed_sign": 1,
+                "margin": -1.8068607417172196,
+                "partner_margin": 7.913753778323894
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  7,
+                  0
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  14,
+                  1
+                ],
+                "label": 1,
+                "native_sign": -1,
+                "transformed_sign": 1,
+                "margin": -5.380154080045111,
+                "partner_margin": 11.774801801488834
+              },
+              {
+                "key": [
+                  0,
+                  0,
+                  2,
+                  7,
+                  1
+                ],
+                "partner": [
+                  0,
+                  3,
+                  1,
+                  14,
+                  0
+                ],
+                "label": 1,
+                "native_sign": -1,
+                "transformed_sign": 1,
+                "margin": -7.960296663226821,
+                "partner_margin": 11.421863132134984
+              }
+            ],
+            "checkpoint_sha": "0d67e8421a5088a95b57b3650021c47ed733feeb29a81c9ba4870f96dd25df84",
+            "test_observed_sha": "f179777dd1849837f6f3104f541d755bd7a07cd6cc3851c7e74c2bb8caa9792d"
+          }
+        ],
+        "model_calls": 0,
+        "optimizer_updates": 0,
+        "new_test_rows": 0,
+        "source_pins": 19
+      }
+    },
+    {
+      "proxy_job_id": "rjob_b437be2d6b2fead3f9f8c529a91d2479",
+      "terminal_event_id": 7334,
+      "argv_sha256": "8023cf3f23d2b70ce81a614866cf53f44aaa3cfedc053ee89bd2b1d109409470",
+      "readout": {
+        "status": "HEAD_ROLE_TANGENT_SCOPED",
+        "panels": [
+          {
+            "seed": 113,
+            "update": 0,
+            "hidden_aug": {
+              "shape": [
+                384,
+                13
+              ],
+              "smax": 31.600564544597834,
+              "smin": 0.12334477341083176,
+              "relative_min": 0.003903245881470106,
+              "rank_rtol_1e_12": 13,
+              "rank_rtol_1e_10": 13,
+              "rank_rtol_1e_8": 13
+            },
+            "L": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 0.595941154918932,
+                "smin": 0.00015235043863977532,
+                "relative_min": 0.00025564678220704544,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 1.2587587222556706e-16
+            },
+            "R": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 0.6326612443098889,
+                "smin": 0.00016269592287133147,
+                "relative_min": 0.000257161196982757,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 1.448494102440634e-16
+            }
+          },
+          {
+            "seed": 113,
+            "update": 608,
+            "hidden_aug": {
+              "shape": [
+                384,
+                13
+              ],
+              "smax": 27.948712831482897,
+              "smin": 1.9600004326556653,
+              "relative_min": 0.07012846868739579,
+              "rank_rtol_1e_12": 13,
+              "rank_rtol_1e_10": 13,
+              "rank_rtol_1e_8": 13
+            },
+            "L": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 0.8722401617303311,
+                "smin": 0.008526356518004971,
+                "relative_min": 0.009775239540782632,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 3.2786273695961654e-16
+            },
+            "R": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 1.6014800471759965,
+                "smin": 0.019230461808444017,
+                "relative_min": 0.012007930940104097,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 3.2439329000766293e-16
+            }
+          },
+          {
+            "seed": 227,
+            "update": 0,
+            "hidden_aug": {
+              "shape": [
+                384,
+                13
+              ],
+              "smax": 27.195406845546195,
+              "smin": 0.06239369842125294,
+              "relative_min": 0.002294273396077955,
+              "rank_rtol_1e_12": 13,
+              "rank_rtol_1e_10": 13,
+              "rank_rtol_1e_8": 13
+            },
+            "L": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 0.9123469565796982,
+                "smin": 0.000026640354310675047,
+                "relative_min": 0.000029199806190560655,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 1.691355389077387e-16
+            },
+            "R": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 0.7848797700006519,
+                "smin": 0.00003958808260704846,
+                "relative_min": 0.00005043840358761646,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 1.4224732503009818e-16
+            }
+          },
+          {
+            "seed": 227,
+            "update": 608,
+            "hidden_aug": {
+              "shape": [
+                384,
+                13
+              ],
+              "smax": 38.068330385455155,
+              "smin": 1.056214374961014,
+              "relative_min": 0.027745224554543743,
+              "rank_rtol_1e_12": 13,
+              "rank_rtol_1e_10": 13,
+              "rank_rtol_1e_8": 13
+            },
+            "L": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 2.419549333814266,
+                "smin": 0.0010560935772329018,
+                "relative_min": 0.00043648358910212314,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 2.292545493720599e-16
+            },
+            "R": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 2.7049501035529233,
+                "smin": 0.003004531382097364,
+                "relative_min": 0.0011107529777170174,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 2.458970527197124e-16
+            }
+          },
+          {
+            "seed": 349,
+            "update": 0,
+            "hidden_aug": {
+              "shape": [
+                384,
+                13
+              ],
+              "smax": 39.8071012151531,
+              "smin": 0.010853246640575213,
+              "relative_min": 0.00027264599303311696,
+              "rank_rtol_1e_12": 13,
+              "rank_rtol_1e_10": 13,
+              "rank_rtol_1e_8": 13
+            },
+            "L": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 0.7925173318314701,
+                "smin": 0.0000033286515790841254,
+                "relative_min": 0.000004200099411569674,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 2.2898349882893854e-16
+            },
+            "R": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 1.4404265739373243,
+                "smin": 0.0000030490610275192095,
+                "relative_min": 0.0000021167764346257334,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 1.5265566588595902e-16
+            }
+          },
+          {
+            "seed": 349,
+            "update": 608,
+            "hidden_aug": {
+              "shape": [
+                384,
+                13
+              ],
+              "smax": 39.123080887873655,
+              "smin": 1.5207668775125687,
+              "relative_min": 0.03887134762906507,
+              "rank_rtol_1e_12": 13,
+              "rank_rtol_1e_10": 13,
+              "rank_rtol_1e_8": 13
+            },
+            "L": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 2.4302526744375035,
+                "smin": 0.002881493121288042,
+                "relative_min": 0.0011856763502811412,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 2.636779683484747e-16
+            },
+            "R": {
+              "quotient": {
+                "shape": [
+                  384,
+                  39
+                ],
+                "smax": 1.2174161558137853,
+                "smin": 0.0058097628619226665,
+                "relative_min": 0.004772207789569799,
+                "rank_rtol_1e_12": 39,
+                "rank_rtol_1e_10": 39,
+                "rank_rtol_1e_8": 39
+              },
+              "gauge_residual": 2.432949675057472e-16
+            }
+          }
+        ],
+        "model_calls": 0,
+        "new_test_rows": 0,
+        "optimizer_updates": 0
+      }
+    }
+  ],
+  "scope": "existing TRAIN and historical TEST raw archives, no model calls or new evaluations; parameter transformation proven symbolically, no materialized model"
+}

@@ -315,3 +315,17 @@ Evidence: [Author raw evidence self-QA and scientific adjudication](docs/ICC_F5_
 | NSI01-K39 | PASS_SCOPED — Remaining TRAIN incorrect rows (23 seed227,4 seed349) have higher mean abs residual and higher mean shared X/L/Q gradient norms than correct rows in each seed. | Descriptive archived row strata; not independent samples, no causal intervention or TEST inference. |
 
 108 prior records preserved;114 total (66 PASS,27 FAIL,21 UNRESOLVED). K33 historical origin remains UNRESOLVED. V02 consumed, no retry, no new scientific execution authorized; F5 OPEN.
+
+
+## 2026-12-16 — ICC F5 NSI01 TRAIN contract ordered relational identifiability and credit necessity
+
+Evidence: [mathematical and archival adjudication](docs/ICC_F5_NSI01_TRAIN_CONTRACT_ORDERED_RELATIONAL_IDENTIFIABILITY_AND_CREDIT_NECESSITY_ADJUDICATION_V01_VI.md), [numerical readout](docs/ICC_F5_NSI01_TRAIN_RELATIONAL_IDENTIFIABILITY_NUMERICAL_READOUT_V01.json), read-only terminals7332/7334 SUCCEEDED, exact source/parent/archive bindings, no model calls or new TRAIN/TEST. F0.4 conditional foundations and K32–K39 preserved.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K40 | PASS_SCOPED — TRAIN partner j=i xor 1 gives zero independent within-split one-role variation. Symbolic right-role-blind predictor T_q(x_i,x_(i xor 1)) matches384/384 TRAIN and differs192/768 on existing heldout keys (64 per operator). Correct shared typed access identifies12 truth-table cells; native access not assumed. | Functional class counterexample, not proof of role-blind realization by the 604-parameter interface; inherited conditional identifiability theorem distinguished. |
+| NSI01-K41 | FAIL_SCOPED — Native TRAIN-consistent version space does not determine heldout ordered relational behavior. Permuting only W_e columns H0/H1,A/D,B/C realizes exact label-preserving token involution. Seed113/608 and its parameter permutation both strictly correct384/384 TRAIN, same CE multiset, yet differ362/768 archived predictions (181 orbits, no ties). | Actual architecture, same frozen core, source-derived equivalence and sealed output reindexing, not new execution; neither witness is globally correct; existence/reachability of exact full-domain native solution unresolved. |
+| NSI01-K42 | PASS_SCOPED — Each simplex head admits13 exact common affine shift gauge directions,39 across Q/l/r. At six frozen TRAIN caches, all12 role-head quotient tangent matrices 384x39 have numerical rank39 at relative1e-12/1e-10/1e-8; hidden augmented rank13. | Fixed hidden/value/operator/core, first-order preservation of each routed scalar, numeric SVD not certified exact-real rank; K32 per-row freedom not arbitrary joint head freedom; no global uniqueness claim. |
+| NSI01-K43 | PASS_SCOPED — Label-preserving TRAIN permutation implies full-batch CE invariance and gradient covariance under its orthogonal parameter permutation (real arithmetic); the witnessed exact TRAIN predictors cannot be distinguished by that scalar objective. | Only permutation-invariant objectives/credit rules, no historical Adam or causal failure claim; sufficient relational identification needs a linking restriction or separating information that excludes incompatible behaviors, not necessarily canonical labels or asymmetry. |
+
+114 prior IDs preserved;118 total (69 PASS,28 FAIL,21 UNRESOLVED). K22/K33 remain unresolved. F5 OPEN, no new scientific execution authorized.
