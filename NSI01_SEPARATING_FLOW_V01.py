@@ -33,6 +33,11 @@ def caps(p):
     runs=2*len(p["seeds"])
     return {"updates":runs*p["updates"],"train_rows":runs*p["updates"]*386,
             "native_rows":2*runs*1150,"score_passes":2*runs,"hard_rows":0,"reference_rows":0}
+FULL_LIMITS={**caps(SCI),"acquisitions":6,"snapshots":12,"native_panels":24,"verified_panels":24,
+             "core_forward_rows":1421928,"recurrence_transitions":28438560,"bptt_transitions":28162560,
+             "derived_witness_joins":64080,"worker_threads":4,"blas_threads":1,"rss_bytes":2<<30,
+             "wall_seconds":1800,"terminal_reserve_seconds":60,"artifact_bytes":64<<20,"terminal_bytes":1<<20,
+             "unit_train_ns":200000000,"unit_score_ns":2000000000,"retry":0,"invocations":1}
 def digest(p):return sha(Path(p).read_bytes())
 class SepGuard(Guard):
     def __init__(self,store,journal):
@@ -141,6 +146,7 @@ def _execute(p,root,base,sources,admission):
                     verified.append(s.put(f"verified-{seed}-{arm}-{u}-{part}","verifier",{"native":nr["seal"],"custody":sealed[part]["seal"]},{"metrics.json":canonical(result)}))
     need(g.count==caps(p) and len(verified)==24 and joins==64080,"work/verification totals")
     decision=adjudicate(metrics,p["seeds"],p["updates"])
+    if p==SYN:decision={"synthetic_branch_only":decision,"scientific_verdict":"NOT_ADJUDICATED"}
     outcome=s.put("verification-outcome","verifier",{"closure":cl["seal"],"test_release":rel["seal"]},
                   {"outcome.json":canonical({"mode":p["mode"],"panels":verified,"decision":decision,"joins":joins})})
     j.add("VERIFICATION_CLOSED",outcome=outcome["seal"],counts=g.count);events=j.audit()
@@ -161,7 +167,7 @@ def run_scientific(manifest_sha,grant_sha,operator_sha):
         raise PermissionError("exact successor package and separate Owner grant required")
     need(_live is None and digest(MANIFEST)==manifest_sha and digest(GRANT)==grant_sha and digest(OPERATOR)==operator_sha,"package digest")
     m=json.loads(MANIFEST.read_bytes())
-    need(m["schema"]=="icc-nsi01-separating-proposal/1" and m["operation"]==SCOPE and m["profile"]==SCI and m["limits"]==caps(SCI) and m["scientific_execution_authorized"] is False,"exact proposal")
+    need(m["schema"]=="icc-nsi01-separating-proposal/1" and m["operation"]==SCOPE and m["profile"]==SCI and m["limits"]==FULL_LIMITS and m["scientific_execution_authorized"] is False,"exact proposal")
     need(set(m["source"])==REQUIRED and all(digest(f)==h for f,h in m["source"].items()),"source pins")
     need(json.loads(GRANT.read_bytes())=={"schema":"icc-nsi01-separating-grant/1","operation":SCOPE,"decision":"OWNER_APPROVED",
          "manifest_sha256":manifest_sha,"operator_sha256":operator_sha,"roster":True,"train":True,
