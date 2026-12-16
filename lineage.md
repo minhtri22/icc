@@ -299,3 +299,19 @@ Evidence: [exact-source mathematical adjudication](docs/ICC_F5_NSI01_COUPLED_LEA
 | NSI01-K33 | UNRESOLVED — Whether historical failure of coupled X/L/Q formation was caused by residual/readout attenuation, local transfer limitation, within-channel row cancellation, cross-channel shared recurrent cancellation or optimizer history. | Endpoint snapshots and scalar losses insufficient; first distinguish current mechanisms by a bounded TRAIN-only endpoint gradient observation before any temporal replay or causal training intervention. |
 
 105 prior records preserved; 108 total (60 PASS,27 FAIL,21 UNRESOLVED). No new scientific execution authorized. F5 OPEN.
+
+
+## 2026-12-16 — ICC F5 NSI01 TRAIN endpoint credit V02 scientific settlement
+
+Evidence: [Author raw evidence self-QA and scientific adjudication](docs/ICC_F5_NSI01_TRAIN_ENDPOINT_CREDIT_V02_RAW_EVIDENCE_SELF_QA_AND_SCIENTIFIC_ADJUDICATION_VI.md), [numerical readout](docs/ICC_F5_NSI01_TRAIN_ENDPOINT_CREDIT_V02_NUMERICAL_READOUT.json); V02 terminal SHA256 44e107451d7ae34348d04d52589b1a53be961830e22b76a7a72c5f8e95fa3847, outcome b64101deac85d3607425da9a87fa16e966145eebafe5f07e2c140dd12a32fa15. Native read-only terminals7328/7330 SUCCEEDED:48/48 raw members,31,217,664 bytes, six summaries/strata and paired changes re-scored,19 source pins,13 journal events,604-coordinate parity max abs1.9984014443252818e-15. No new model calls, updates or TEST.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K34 | PASS_SCOPED — Mean abs residual declines in every seed (.544924/.568688/.461871 to .001835/.108076/.044458), declining in384/337/372 matched rows. All six panels have nonzero X/L/Q unit and shared row norms; mean actual local X/L/Q credit decreases9/9 while residual-free L increases113/227 and decreases349. | Arm I TRAIN endpoints only; small actual gradients do not establish loss of sensitivity; no historical or Adam claim. |
+| NSI01-K35 | PASS_SCOPED — Mean routed span and role TV increase3/3 seeds, while mean sigmoid factor decreases3/3; differential credit nonzero on all observed rows, projected common norm exceeds differential mean in six panels; K31 role bounds verified. | Stored local credit and geometry, no universal role capacity or canonical code sufficiency. |
+| NSI01-K36 | PASS_SCOPED — Recurrent transfer not uniformly attenuating: 0 endpoints decrease mean final back norm vs initial seed for all9 comparisons; 608 endpoints show mean final/start ratios X/L/Q approx4.45/3.90/3.98,.383/.358/.397,.993/3.717/1.353 for113/227/349. | Cached stage norms only, no recurrence replay, global spectral theorem or optimizer causation. |
+| NSI01-K37 | PASS_SCOPED — Within-channel retention A_B/M_B decreases in all9 matched seed/block comparisons. Total shared retention .474405/.478500/.170276 at0 becomes .020411/.017934/.041362 at608; all aggregate gradients nonzero. | Norm reduction by vector aggregation, not proof of harmful learning or uniform directional conflict. |
+| NSI01-K38 | PASS_SCOPED — Between-channel retention T/sum A decreases113 (.785932->.223626) and227 (.697229->.606219), increases349 (.572603->.632198). Batch pair sign and per-row negative counts vary; strongest final between deficit coexists with384/384 TRAIN seed113. | No common cross-channel dominance or causal explanation of held-out failure. |
+| NSI01-K39 | PASS_SCOPED — Remaining TRAIN incorrect rows (23 seed227,4 seed349) have higher mean abs residual and higher mean shared X/L/Q gradient norms than correct rows in each seed. | Descriptive archived row strata; not independent samples, no causal intervention or TEST inference. |
+
+108 prior records preserved;114 total (66 PASS,27 FAIL,21 UNRESOLVED). K33 historical origin remains UNRESOLVED. V02 consumed, no retry, no new scientific execution authorized; F5 OPEN.
