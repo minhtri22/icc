@@ -1,0 +1,528 @@
+{
+  "schema": "icc-nsi01-separating-contract-source-compatibility-design/1",
+  "parent": "dcebd72ae381f521c3ba9e81a780a1083c3c4429",
+  "operation": "ICC_F5_NSI01_SEPARATING_CONTRACT_FRESH_SERIALIZATION_MINIMAL_CUSTODY_AND_SOURCE_COMPATIBILITY_ADJUDICATION",
+  "status": "DESIGN_ONLY",
+  "source_audit": {
+    "job": "rjob_eb86ffba0ccbf9133c7c41942eb84bff",
+    "terminal": 7336,
+    "argv_sha256": "6484a066c39cf88dc9c522163e734cf71fbe0b1facfc516a02a7fd396c17c2c6",
+    "exit_code": 0,
+    "stdout_eof": true,
+    "readout": {
+      "source": {
+        "NSI01_I04_LEARNER_V01.py": {
+          "sha256": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+          "match": true
+        },
+        "NSI01_SCIENTIFIC_FLOW_V02.py": {
+          "sha256": "95f3d78c6d4910df159754d31be63d90205bef54eef6fe1f95bccb16a8c3dae3",
+          "match": true
+        },
+        "NSI01_MODEL_V01.py": {
+          "sha256": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+          "match": true
+        },
+        "NSI01_EVIDENCE_V01.py": {
+          "sha256": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+          "match": true
+        },
+        "NSI01_QUALIFY_V02.py": {
+          "sha256": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+          "match": true
+        },
+        "lc01/qualify_supervised.py": {
+          "sha256": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6",
+          "match": true
+        },
+        "lc01/model.py": {
+          "sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+          "match": true
+        },
+        "lc01/control.py": {
+          "sha256": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+          "match": true
+        },
+        "cc03/reference.py": {
+          "sha256": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+          "match": true
+        },
+        "cc03/forward.py": {
+          "sha256": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+          "match": true
+        },
+        "cc03/evidence.py": {
+          "sha256": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+          "match": true
+        },
+        "cc03/control.py": {
+          "sha256": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18",
+          "match": true
+        }
+      },
+      "historical_files": {
+        "acquisition_closure.json": true,
+        "manifest.json": true,
+        "checkpoint-B-113-0/seal.json": true,
+        "checkpoint-B-113-1000/seal.json": true,
+        "checkpoint-B-227-0/seal.json": true,
+        "checkpoint-B-227-1000/seal.json": true,
+        "checkpoint-B-349-0/seal.json": true,
+        "checkpoint-B-349-1000/seal.json": true
+      },
+      "frozen_core": {
+        "113": {
+          "sha256": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+          "match": true,
+          "bytes": 2448,
+          "finite": true
+        },
+        "227": {
+          "sha256": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+          "match": true,
+          "bytes": 2448,
+          "finite": true
+        },
+        "349": {
+          "sha256": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856",
+          "match": true,
+          "bytes": 2448,
+          "finite": true
+        }
+      },
+      "operator_terminal_sha256": "c9f0eb586b6ee310cef49662ba1f7e40d48c71fafe64d090560344508e838411",
+      "resource_fields": {
+        "exit_code": 0,
+        "elapsed_seconds": 280.39979189999997
+      },
+      "historical_sizes": {
+        "all_files_bytes": 12254801,
+        "root_files": {
+          "journal.jsonl": 4226481,
+          "one-shot.lock": 560,
+          "operator-terminal.json": 7386,
+          "stderr.log": 0,
+          "stdout.log": 2024886
+        }
+      },
+      "python_version": "3.12.10",
+      "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+      "model_calls": 0,
+      "roster_materialized": 0,
+      "optimizer_updates": 0
+    }
+  },
+  "contract": {
+    "seeds": [
+      113,
+      227,
+      349
+    ],
+    "arms": [
+      "S",
+      "N"
+    ],
+    "core_internal_arm": "I",
+    "core_update": 1000,
+    "train_rows_per_arm": 386,
+    "common_eval": 764,
+    "updates": 608,
+    "init": "unchanged NSI01 init(seed), zero moments independently each arm",
+    "optimizer": {
+      "name": "Adam",
+      "lr": 0.01,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "eps": 1e-8,
+      "dtype": "FP64",
+      "batch": "full"
+    },
+    "source_model_blob": "384aa8cd9acc38dad93a394aa15ad6a22fb022cc",
+    "parent_design_blob": "934133ae2390c3a2c22c6472b1969070f0a1c5ec",
+    "old_orders": [
+      "ABCD",
+      "DCBA"
+    ],
+    "new_orders": [
+      "ABDC",
+      "DCAB"
+    ],
+    "history_orders": [
+      "H0,H1",
+      "H1,H0"
+    ],
+    "prompt_length": 20,
+    "vocabulary_size": 20,
+    "train_order": "base lexicographic (q,i,j,x,v), then arm bridge pair lexicographic",
+    "eval_order": "lexicographic (q,i,j,x,v) after subtract union bridge rows",
+    "bridge": {
+      "S": [
+        [
+          2,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          12,
+          1
+        ]
+      ],
+      "N": [
+        [
+          2,
+          0,
+          2,
+          9,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          9,
+          1
+        ]
+      ]
+    },
+    "union_train": 388,
+    "train_common_overlap": 0,
+    "semantic_universe": 1152,
+    "fresh_vs_old_raw_token_overlap_proven": 0,
+    "materialized_roster_rows": 0
+  },
+  "denominators": {
+    "S_TRAIN": {
+      "rows": 386,
+      "labels": [
+        162,
+        224
+      ],
+      "by_operator": [
+        128,
+        130,
+        128
+      ],
+      "group_size_histogram": {
+        "1": 2,
+        "8": 48
+      },
+      "witnesses": {
+        "selected": {
+          "total": 384,
+          "changed": 192
+        },
+        "irrelevant": {
+          "total": 384,
+          "changed": 0
+        },
+        "operator": {
+          "total": 384,
+          "changed": 192
+        },
+        "swap": {
+          "total": 192,
+          "changed": 64
+        },
+        "left_role_replacement": {
+          "total": 2,
+          "changed": 2
+        },
+        "right_role_replacement": {
+          "total": 2,
+          "changed": 2
+        },
+        "serialization": {
+          "total": 192,
+          "changed": 0
+        }
+      },
+      "total_joins": 1540
+    },
+    "N_TRAIN": {
+      "rows": 386,
+      "labels": [
+        162,
+        224
+      ],
+      "by_operator": [
+        128,
+        130,
+        128
+      ],
+      "group_size_histogram": {
+        "1": 2,
+        "8": 48
+      },
+      "witnesses": {
+        "selected": {
+          "total": 384,
+          "changed": 192
+        },
+        "irrelevant": {
+          "total": 384,
+          "changed": 0
+        },
+        "operator": {
+          "total": 384,
+          "changed": 192
+        },
+        "swap": {
+          "total": 192,
+          "changed": 64
+        },
+        "left_role_replacement": {
+          "total": 2,
+          "changed": 0
+        },
+        "right_role_replacement": {
+          "total": 2,
+          "changed": 0
+        },
+        "serialization": {
+          "total": 192,
+          "changed": 0
+        }
+      },
+      "total_joins": 1540
+    },
+    "COMMON": {
+      "rows": 764,
+      "labels": [
+        316,
+        448
+      ],
+      "by_operator": [
+        256,
+        252,
+        256
+      ],
+      "group_size_histogram": {
+        "7": 4,
+        "8": 92
+      },
+      "witnesses": {
+        "selected": {
+          "total": 760,
+          "changed": 376
+        },
+        "irrelevant": {
+          "total": 760,
+          "changed": 0
+        },
+        "operator": {
+          "total": 760,
+          "changed": 380
+        },
+        "swap": {
+          "total": 380,
+          "changed": 124
+        },
+        "left_role_replacement": {
+          "total": 380,
+          "changed": 94
+        },
+        "right_role_replacement": {
+          "total": 380,
+          "changed": 94
+        },
+        "serialization": {
+          "total": 380,
+          "changed": 0
+        }
+      },
+      "total_joins": 3800
+    },
+    "PRIMARY": {
+      "rows": 384,
+      "labels": [
+        160,
+        224
+      ],
+      "by_operator": [
+        128,
+        128,
+        128
+      ],
+      "group_size_histogram": {
+        "8": 48
+      },
+      "witnesses": {
+        "selected": {
+          "total": 384,
+          "changed": 192
+        },
+        "irrelevant": {
+          "total": 384,
+          "changed": 0
+        },
+        "operator": {
+          "total": 384,
+          "changed": 192
+        },
+        "swap": {
+          "total": 192,
+          "changed": 64
+        },
+        "left_role_replacement": {
+          "total": 0,
+          "changed": 0
+        },
+        "right_role_replacement": {
+          "total": 0,
+          "changed": 0
+        },
+        "serialization": {
+          "total": 192,
+          "changed": 0
+        }
+      },
+      "total_joins": 1536
+    },
+    "REVERSE": {
+      "rows": 192,
+      "labels": [
+        80,
+        112
+      ],
+      "by_operator": [
+        64,
+        64,
+        64
+      ],
+      "group_size_histogram": {
+        "8": 24
+      },
+      "witnesses": {
+        "selected": {
+          "total": 192,
+          "changed": 96
+        },
+        "irrelevant": {
+          "total": 192,
+          "changed": 0
+        },
+        "operator": {
+          "total": 192,
+          "changed": 96
+        },
+        "swap": {
+          "total": 0,
+          "changed": 0
+        },
+        "left_role_replacement": {
+          "total": 0,
+          "changed": 0
+        },
+        "right_role_replacement": {
+          "total": 0,
+          "changed": 0
+        },
+        "serialization": {
+          "total": 96,
+          "changed": 0
+        }
+      },
+      "total_joins": 672
+    },
+    "BRIDGE": {
+      "rows": 188,
+      "labels": [
+        76,
+        112
+      ],
+      "by_operator": [
+        64,
+        60,
+        64
+      ],
+      "group_size_histogram": {
+        "7": 4,
+        "8": 20
+      },
+      "witnesses": {
+        "selected": {
+          "total": 184,
+          "changed": 88
+        },
+        "irrelevant": {
+          "total": 184,
+          "changed": 0
+        },
+        "operator": {
+          "total": 184,
+          "changed": 92
+        },
+        "swap": {
+          "total": 0,
+          "changed": 0
+        },
+        "left_role_replacement": {
+          "total": 0,
+          "changed": 0
+        },
+        "right_role_replacement": {
+          "total": 0,
+          "changed": 0
+        },
+        "serialization": {
+          "total": 92,
+          "changed": 0
+        }
+      },
+      "total_joins": 644
+    }
+  },
+  "operator_order": [
+    0,
+    2,
+    3
+  ],
+  "witness_aggregation": "derive 1540 own TRAIN +3800 common pairs per endpoint; tag strata, do not double count within-stratum joins; common one-role joins all connect primary and secondary; 64080 across 12 endpoints",
+  "limits": {
+    "acquisitions": 6,
+    "updates": 3648,
+    "train_rows": 1408128,
+    "native_rows": 13800,
+    "score_passes": 12,
+    "snapshots": 12,
+    "native_panels": 24,
+    "verified_panels": 24,
+    "hard_rows": 0,
+    "typed_reference_rows": 0,
+    "core_forward_rows": 1421928,
+    "recurrence_transitions": 28438560,
+    "bptt_transitions": 28162560,
+    "derived_witness_joins": 64080,
+    "unit_train_ns": 200000000,
+    "unit_score_ns": 2000000000,
+    "compute_reservations_seconds": 753.6,
+    "wall_seconds": 1800,
+    "terminal_reserve_seconds": 60,
+    "terminal_bytes": 1048576,
+    "artifact_bytes": 67108864,
+    "rss_bytes": 2147483648,
+    "worker_threads": 4,
+    "blas_threads": 1,
+    "retry": 0,
+    "invocations": 1
+  },
+  "resource_boundary": "arithmetic reservation fits; historical precedent readback, new runtime feasibility not measured",
+  "locked": {
+    "implementation_not_done": true,
+    "scientific_roster": true,
+    "train": true,
+    "test": true,
+    "grant_absent": true
+  },
+  "actual": {
+    "model_calls": 0,
+    "optimizer_updates": 0,
+    "roster_materialized": 0,
+    "new_scientific_knowledge_ids": 0
+  }
+}
