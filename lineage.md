@@ -353,3 +353,16 @@ Evidence: [scientific settlement](docs/ICC_F5_NSI01_SCIENCE_FIRST_V02_SCIENTIFIC
 | NSI01-K48 | PASS_SCOPED — Descriptive paired S−N common TEST gain +4/+42/+14 of764, pooled1504 vs1444 of2292; primary gains +10/+10/-4 of384, pooled736 vs720 of1152; exact primary groups6 vs1 of144. | Finite paired outcome counts, not statistical significance, systematic competence, or causal generalization gain isolated from acquisition. |
 
 121 prior IDs preserved;123 total (73 PASS,29 FAIL,21 UNRESOLVED). V02 consumed; no retry or further model work authorized in settlement. F5 OPEN. Analyze existing V02 evidence before proposing new experiments or scale.
+
+## 2026-12-18 — ICC F5 NSI01 S113 native knowledge formation and functional utilization
+
+Evidence: [S113 scientific settlement](docs/ICC_F5_NSI01_S113_NATIVE_KNOWLEDGE_FORMATION_SETTLEMENT_V01_VI.md); local readout SHA256 e05693ef8187fd10d5faf0e76cd2b5e01e1fa4da7483d6e734ca271ad8073fa0, 8 panels/4 checkpoints verified by local script, agent checked summary arithmetic and bridge latent argmaxes. Exact run bd1e5586f527708c2911af39e965f70f72784036. No new model calls or updates. Raw local matrices not independently reread by agent.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K49 | PASS_SCOPED — Both S113 bridge labels already correct at init, all four anchor labels wrong; final bridges2/2 and anchors4/4 correct. Both final bridges have same-slot A/A canonical role argmax, wrong canonical operator and wrong sign relative to selected raw bit difference. Joint bridge/anchor output distinction acquired without canonical semantic recovery. | Two stored bridge contexts and four anchors, fixed decoding; not proof of memorization, absence of alternative code or causal attribution to particular experiences. |
+| NSI01-K50 | PASS_SCOPED — S113 TRAIN output162->386/386 while both-role exact60->34, all-field exact1->2. PRIMARY output160->241/384 while both-role exact4->1, all fields1->0, ordered sign96/192 unchanged; all241 correct PRIMARY outputs lack joint canonical role exactness. | Fixed canonical diagnostics and archived endpoints; canonical correctness not necessary for native output. Formation versus utilization still unresolved. |
+| NSI01-K51 | PASS_SCOPED — S113 PRIMARY mean absolute routed gap .013561->.191907 while selected/irrelevant mean route change ratio .997982->1.054778; final invariant-oracle output flips132/384 irrelevant,47/192 serialization. Changed one-role COMMON witnesses15/94 left and14/94 right versus N11318/94 and19/94. | Larger routed contrast does not establish selective competence; finite endpoint comparisons, no unique causal mechanism. |
+| NSI01-K52 | PASS_SCOPED — S113 PRIMARY gain142 newly correct,61 newly wrong vs init; vs N113 62 S-only,52 N-only correct; COMMON107 vs103. S agrees with global left/right blind predictors257/384 and267/384, including56/96 and61/96 shortcut-wrong rows, but matches neither globally. | Paired finite behavioral changes, no independent-trial inference, no proof of actual shortcut implementation or forgetting. |
+
+123 prior IDs preserved;127 total (77 PASS,29 FAIL,21 UNRESOLVED). K22/K33 remain unresolved. Architectural contribution [ICC-KF design](docs/ICC_KF_CAPABILITY_ALIGNED_ARCHITECTURE_V01_VI.md) is a candidate only, not scientific acceptance. F5 OPEN; no new training or scaling.
