@@ -342,3 +342,14 @@ Evidence: [minimal design and mathematical proof](docs/ICC_F5_NSI01_ORDERED_RELA
 | NSI01-K46 | PASS_SCOPED — Equal-size informative/nonseparating tau-paired augmentations constrain the same two role-specific truth-table cells and leave equal broad-class completion counts (raw2^766, tau-invariant2^383, role-specific2^94), but only informative pair excludes both blind classes. Both original blind functions are tau-invariant; a flip on an unobserved orbit preserves tau and TRAIN fit. | Scope unrestricted stated functional classes. No native cardinality/strict shrinkage/nonempty/full-domain agreement guarantee; tau-preserving CE covariance remains; old native failure preserved. |
 
 118 prior IDs preserved;121 total (72 PASS,28 FAIL,21 UNRESOLVED). Prospective design is not an empirical result. K22/K33 unresolved; no training or TEST authorized, F5 OPEN.
+
+## 2026-12-18 — ICC F5 NSI01 Science-first separating contract V02
+
+Evidence: [scientific settlement](docs/ICC_F5_NSI01_SCIENCE_FIRST_V02_SCIENTIFIC_SETTLEMENT_V01_VI.md); exact run commit bd1e5586f527708c2911af39e965f70f72784036; Owner-supplied local terminal exit0, six final summaries, outcome c308c548d27eb508963afc66bdd423ce995c9e08fd0d3eaedb53a214000f2a95. Reported 24 verified panels and 64080 witness joins; agent checked arithmetic/source decision, not independent raw readback. V01 technical interruption is not a scientific result.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| NSI01-K47 | FAIL_SCOPED — H_sep exact native separating-contract competence prediction not supported: all three S seeds fail exact primary (241/242/253 of384; groups1/3/2 of48); S113 fits386/386 TRAIN yet fails143 primary rows. N TRAIN385/351/382 of386, so acquisition matching also not achieved. | Fixed CP192 fresh serialization, matched 386-row S/N contracts, frozen B306, three seeds,608 updates each. K44–K46 symbolic theorem preserved; no universal failure or causal mechanism inference. |
+| NSI01-K48 | PASS_SCOPED — Descriptive paired S−N common TEST gain +4/+42/+14 of764, pooled1504 vs1444 of2292; primary gains +10/+10/-4 of384, pooled736 vs720 of1152; exact primary groups6 vs1 of144. | Finite paired outcome counts, not statistical significance, systematic competence, or causal generalization gain isolated from acquisition. |
+
+121 prior IDs preserved;123 total (73 PASS,29 FAIL,21 UNRESOLVED). V02 consumed; no retry or further model work authorized in settlement. F5 OPEN. Analyze existing V02 evidence before proposing new experiments or scale.
