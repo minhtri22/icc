@@ -1,0 +1,201 @@
+{
+  "B306": {
+    "113": "ae7a8d9f5323d9e9a33294945fd21ebd41a24072b95bce8131b2d98672376331",
+    "227": "605f868d01e65572452af58bc109d91582a1918b3cf33f434c7e29750d8fca93",
+    "349": "bed3d123d3208a0b77b614e9383707f2433585a93f3e2697b644e0543270f856"
+  },
+  "global_safety": {
+    "artifact_bytes": 67108864,
+    "blas_threads": 1,
+    "invocations": 1,
+    "per_update_deadline": null,
+    "retry": 0,
+    "rss_bytes": 2147483648,
+    "terminal_reserve_seconds": 60,
+    "wall_seconds": 1800,
+    "worker_threads": 4
+  },
+  "historical": {
+    "baseline": {
+      "113-N": [
+        385,
+        494,
+        231,
+        0
+      ],
+      "113-S": [
+        386,
+        498,
+        241,
+        1
+      ],
+      "227-N": [
+        351,
+        463,
+        232,
+        0
+      ],
+      "227-S": [
+        366,
+        505,
+        242,
+        3
+      ],
+      "349-N": [
+        382,
+        487,
+        257,
+        1
+      ],
+      "349-S": [
+        375,
+        501,
+        253,
+        2
+      ]
+    },
+    "baseline_columns": [
+      "own_train_correct",
+      "common_test_correct",
+      "primary_correct",
+      "primary_exact_groups"
+    ],
+    "closure": "b28762cae6ea31a21cbcc89a57a0f30c84227064097ae5ca6b86368c7676dc67",
+    "execution_commit": "bd1e5586f527708c2911af39e965f70f72784036",
+    "historical_raw_artifacts_read_in_preparation": false,
+    "outcome": "c308c548d27eb508963afc66bdd423ce995c9e08fd0d3eaedb53a214000f2a95",
+    "root": "diagnostics/ICC_F5_NSI01_SEPARATING_CONTRACT_SCIENCE_FIRST_V02",
+    "settlement_commit": "934ed59f41c6e8676f2a2d403dca8defc40d46b0",
+    "test_release": "990d5477871abc10c1027fe019e826dc146052d27c02b007207bd04c7154594c"
+  },
+  "hypothesis": {
+    "N_control": "same historical N roster and seed",
+    "S_final_each": {
+      "PRIMARY": 384,
+      "PRIMARY_exact_groups": 48,
+      "TRAIN": 386
+    },
+    "S_initial_each_not_joint_exact": true,
+    "S_not_exact": "FAIL_SCOPED_S_NOT_EXACT",
+    "exact_success": "PASS_SCOPED_NEW_EXACT_RELATIONAL_COMPETENCE",
+    "fresh_semantic_holdout": "not included",
+    "initial_exact": "UNRESOLVED_INITIAL_COMPETENCE",
+    "partial_gain": "descriptive_only",
+    "scope": "CP192_REUSED_DIAGNOSTIC_ONLY"
+  },
+  "learning": {
+    "TEST_after_all_acquisition_seals": true,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "bias_divisors": "cc03.reference.bias_divisors",
+    "candidate_interface_parameters": 180,
+    "comparator_interface_parameters": 604,
+    "epsilon": 1e-08,
+    "frozen_parameters": 306,
+    "hard_or_reference_rows": 0,
+    "initialization": "ICC_KF_RB01_MODEL_V01.init deterministic domain-separated",
+    "loss": "NSI01 output-only mean cross-entropy",
+    "lr": 0.01,
+    "optimizer": "full-batch Adam",
+    "training_labels": "own archived TRAIN only"
+  },
+  "limits": {
+    "acquisitions": 6,
+    "hard_rows": 0,
+    "joins": 64080,
+    "native_rows": 13800,
+    "reference_rows": 0,
+    "score_passes": 12,
+    "snapshots": 12,
+    "train_rows": 1408128,
+    "updates": 3648,
+    "verified_panels": 24
+  },
+  "lineage": {
+    "blob": "46aa88a9a643306017d1579172329494925b39ff",
+    "fail": 29,
+    "ids": 127,
+    "pass": 77,
+    "unresolved": 21
+  },
+  "operation": "ICC_KF_RB01_CP192_MATCHED_DIAGNOSTIC_V01",
+  "output": {
+    "entrypoint": "ICC_KF_RB01_ASSAY_LAUNCH_V01.py",
+    "grant": "ICC_KF_RB01_ASSAY_GRANT_V01.json",
+    "operator": "diagnostics/ICC_KF_RB01_CP192_MATCHED_DIAGNOSTIC_V01_OPERATOR",
+    "worker": "diagnostics/ICC_KF_RB01_CP192_MATCHED_DIAGNOSTIC_V01"
+  },
+  "package_state": "PREPARED_NO_GRANT",
+  "parent_commit": "d01728496d23348a765a1901bab71959c0c32ea3",
+  "preparation_QA": {
+    "check_count": 39,
+    "model_calls": 0,
+    "optimizer_updates": 0,
+    "scientific_roster_rows": 0,
+    "scientific_verdict": "NOT_ADJUDICATED"
+  },
+  "profile": {
+    "artifact": 67108864,
+    "mode": "SCIENTIFIC",
+    "reserve": 60,
+    "seeds": [
+      113,
+      227,
+      349
+    ],
+    "terminal_bytes": 1048576,
+    "test": 764,
+    "train": 386,
+    "updates": 608,
+    "wall": 1800
+  },
+  "runtime": {
+    "blas_libraries": [
+      {
+        "name": "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080"
+      },
+      {
+        "name": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      }
+    ],
+    "numpy_extension_sha256": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+    "numpy_version": "2.4.4",
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_exe_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "python_version": "3.12.10",
+    "threadpoolctl_sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b",
+    "threadpoolctl_version": "3.6.0"
+  },
+  "schema": "icc-kf-rb01-matched-diagnostic/1",
+  "scientific_execution_authorized": false,
+  "source": {
+    "ICC_KF_RB01_ASSAY_LAUNCH_V01.py": "c1ce477536305b66913f4816f49b3ac08883ea552615cbfcb7255d11306f51a1",
+    "ICC_KF_RB01_ASSAY_SELF_QA_V01.json": "4c32049089e2a0840e7f2cad223749e167d52fd94f5a64d84e51ee5a30154e91",
+    "ICC_KF_RB01_ASSAY_SELF_QA_V01.py": "4f8d86d21a3eaf53a6763a2c7c55c82801e0768931b02cff9b716aee12fcc9bf",
+    "ICC_KF_RB01_ASSAY_V01.py": "40892834af057217ab44908f24fd07068a617a67f34c330d7f830dad144c5877",
+    "ICC_KF_RB01_LEARNER_V01.py": "7e71c76459bd8619304817726a517f2c1811721890d04543fe682b735ea1c2ab",
+    "ICC_KF_RB01_MODEL_V01.py": "0bb7233939c1ab5c928bda08042af13922b6d2329630f045055e72ff923acc79",
+    "NSI01_EVIDENCE_V01.py": "1c890ec283bce21669b40c79674b453058ae43f08c8393610493caefcefbdb59",
+    "NSI01_I04_LEARNER_V01.py": "3a81fa29097f3b523f0afdd771e34c87612aae20a99c11f1c031462b2cad5e22",
+    "NSI01_MODEL_V01.py": "750d93fa6824c266edf367cca9dd05e06b7654a8c23e08f1dad54702111e72f1",
+    "NSI01_QUALIFY_V02.py": "560288c2e387351f4982cb644d7a9cae684c07b1fd8cbd3bef2057f68ecefd90",
+    "NSI01_SCIENTIFIC_FLOW_V02.py": "95f3d78c6d4910df159754d31be63d90205bef54eef6fe1f95bccb16a8c3dae3",
+    "NSI01_SEPARATING_DATA_V01.py": "94be81da195705b994dffefc7cf4b7a3ed34c7edc56d8508548206893c7b9fe9",
+    "NSI01_SEPARATING_FLOW_V01.py": "e4bf9e5092e57aa7d7dfb29659416bfa8cd0200f167cc113f5ba888b69687c2a",
+    "NSI01_SEPARATING_LEARNER_V01.py": "22ba093245999f6b3a705d77e02887c5730743eb08d56470cc73d859bbae07b6",
+    "NSI01_SEPARATING_MANIFEST_V01.json": "0902ecb278eea718ecc09f28b883cb1b2e192e5e14f9428995456d96bb684ada",
+    "NSI01_SEPARATING_SCIENCE_FIRST_V02.py": "f33eccda57272f83c1aa15174b7017cee66f682fa70f77785745950b8df0a44d",
+    "cc03/control.py": "ef0ebafb1f87e52c28a235f3e73a4104d092e2c3da755f2fdcfc81068c857a18",
+    "cc03/evidence.py": "3818c033dd1c669fbde2cc7b0b77f9373760d3f4add2436b9638275cfaa4d854",
+    "cc03/forward.py": "c20bd526436cdf5e680c90b772a83e33cb26745fb769fe3945fc95031d5920c5",
+    "cc03/reference.py": "26bf3c5785a0c4674f6649e14a2d515cb38b8a754a0236aed3c7fc73d1d029a5",
+    "docs/ICC_F5_NSI01_SCIENCE_FIRST_V02_SCIENTIFIC_SETTLEMENT_V01_VI.md": "7af12b9c5972e94c72111fb3ea0c52ab2ea9f8ca21d27c0f7c73815011a2f868",
+    "lc01/control.py": "66f35817a09869ed1c41502865936a9b6d245822c11fa59ad7ba5dc9c539951d",
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/qualify_supervised.py": "08d558d913cf1b60366ac5257274e48a8494604da5f8dcad16d25313cc0cb1c6"
+  },
+  "test_locked": true,
+  "train_locked": true
+}
