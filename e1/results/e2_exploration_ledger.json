@@ -1,0 +1,164 @@
+{
+ "cap_cpu_s": 21600,
+ "spent_s": 21140.74473810196,
+ "wall_s": 7179.991569280624,
+ "workers": 4,
+ "runs": [
+  {
+   "run": "D_C0fair_s1001",
+   "part": "D",
+   "status": "COMPLETED",
+   "wall_s": 5628.7038424015045,
+   "stderr_tail": ""
+  },
+  {
+   "run": "D_C0fair_s1002",
+   "part": "D",
+   "status": "COMPLETED",
+   "wall_s": 5646.885736703873,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C_C3_frozen_tied_s1001",
+   "part": "C",
+   "status": "COMPLETED",
+   "wall_s": 4399.0907781124115,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C_C3_frozen_tied_s1002",
+   "part": "C",
+   "status": "COMPLETED",
+   "wall_s": 3936.806809425354,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C_C3_tied_s1001",
+   "part": "C",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "C_C3_tied_s1002",
+   "part": "C",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "B_C2N_lr0.001_s1001",
+   "part": "B",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "B_C2N_lr0.001_s1002",
+   "part": "B",
+   "status": "COMPLETED",
+   "wall_s": 606.2271070480347,
+   "stderr_tail": ""
+  },
+  {
+   "run": "B_C2N_lr0.003_s1001",
+   "part": "B",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "B_C2N_lr0.003_s1002",
+   "part": "B",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "B_C2N_lr0.01_s1001",
+   "part": "B",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "B_C2N_lr0.01_s1002",
+   "part": "B",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "A_tied_freeze_mlp_s1001",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 77.96094250679016,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_tied_freeze_mlp_s1002",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 53.23104190826416,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_tied_mlp_s1001",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 60.42156004905701,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_tied_mlp_s1002",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 62.73513126373291,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_freeze_mlp_s1001",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 181.32449054718018,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_freeze_mlp_s1002",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 258.19291615486145,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_mlp_s1001",
+   "part": "A",
+   "status": "COMPLETED",
+   "wall_s": 229.164381980896,
+   "stderr_tail": ""
+  },
+  {
+   "run": "A_mlp_s1002",
+   "part": "A",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "A_tied_freeze_routed_cos_s1001",
+   "part": "A",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "A_tied_freeze_routed_cos_s1002",
+   "part": "A",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "A_tied_routed_cos_s1001",
+   "part": "A",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  },
+  {
+   "run": "A_tied_routed_cos_s1002",
+   "part": "A",
+   "status": "NOT_LAUNCHED_BUDGET",
+   "wall_s": 0.0
+  }
+ ]
+}
