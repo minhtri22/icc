@@ -36,10 +36,7 @@ def plan(dtype):
     return sorted(items, key=lambda it: -it[2])  # longest first
 
 
-def run(root, seed_file, dtype, cap_h):
-    root = Path(root)
-    root.mkdir(parents=True, exist_ok=False)  # one release, no reuse of an existing root
-    total = float(cap_h) * 3600
+def _execute(root, items, seed_file, total):
     env = {**os.environ, "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}
     lock, st = threading.Lock(), {"spent": 0.0, "reserved": 0.0}
 
@@ -70,9 +67,38 @@ def run(root, seed_file, dtype, cap_h):
 
     t = time.time()
     with ThreadPoolExecutor(4) as ex:
-        recs = list(ex.map(launch, plan(dtype)))
-    (root / "ledger.json").write_text(json.dumps({"dtype": dtype, "cap_cpu_s": total, "spent_s": st["spent"],
-                                                  "wall_s": time.time() - t, "runs": recs}, indent=1))
+        recs = list(ex.map(launch, items))
+    return recs, st["spent"], time.time() - t
+
+
+def run(root, seed_file, dtype, cap_h):
+    root = Path(root)
+    root.mkdir(parents=True, exist_ok=False)  # one release, no reuse of an existing root
+    total = float(cap_h) * 3600
+    recs, spent, wall = _execute(root, plan(dtype), seed_file, total)
+    (root / "ledger.json").write_text(json.dumps({"dtype": dtype, "cap_cpu_s": total, "spent_s": spent,
+                                                  "wall_s": wall, "runs": recs}, indent=1))
+
+
+def complete(root, seed_file, cap_h):
+    """Owner decision 2026-12-19: execute only the planned runs recorded NOT_LAUNCHED_BUDGET, once, same root,
+    same locked config/seeds. Completed runs are never touched or repeated."""
+    root = Path(root)
+    initial = root / "ledger_initial.json"
+    if initial.exists():
+        raise SystemExit("completion already performed")
+    ledger = json.loads((root / "ledger.json").read_text())
+    missing = {r["run"] for r in ledger["runs"] if r["status"] == "NOT_LAUNCHED_BUDGET"}
+    items = [it for it in plan(ledger["dtype"]) if it[0] in missing]
+    assert len(items) == len(missing) and all(not (root / n).exists() for n, _, _ in items)
+    initial.write_text(json.dumps(ledger, indent=1))
+    total = float(cap_h) * 3600
+    recs, spent, wall = _execute(root, items, seed_file, total)
+    new = {r["run"]: {**r, "completion": True} for r in recs}
+    ledger["runs"] = [new.get(r["run"], r) for r in ledger["runs"]]
+    ledger["completion"] = {"cap_cpu_s": total, "spent_s": spent, "wall_s": wall, "runs": sorted(new)}
+    ledger["spent_s_total"] = ledger["spent_s"] + spent
+    (root / "ledger.json").write_text(json.dumps(ledger, indent=1))
 
 
 def adjudicate(root):
@@ -110,7 +136,7 @@ def adjudicate(root):
             else "SUPPORTED" if all(x["metrics"]["newid"] < 0.95 for x in c["C1"]["seeds"].values())
             else "NOT_SUPPORTED"),
     }
-    out["spent_cpu_s"] = ledger["spent_s"]
+    out["spent_cpu_s"] = ledger.get("spent_s_total", ledger["spent_s"])
     (root / "adjudication.json").write_text(json.dumps(out, indent=1))
     print(json.dumps({k: v["L1"] for k, v in c.items()}, indent=1), json.dumps(out["hypotheses"], indent=1))
 
@@ -118,5 +144,7 @@ def adjudicate(root):
 if __name__ == "__main__":
     if sys.argv[1] == "run":
         run(*sys.argv[2:6])
+    elif sys.argv[1] == "complete":
+        complete(*sys.argv[2:5])
     elif sys.argv[1] == "adjudicate":
         adjudicate(sys.argv[2])

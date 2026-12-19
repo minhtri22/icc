@@ -49,6 +49,10 @@ Author đề xuất **FP64 với trần 3 CPU-giờ**: giữ nguyên precision �
 
 Owner chọn **FP32, trần tổng 2 CPU-giờ** và release TEST cho 9 run ở §1. Trần từng run cho FP32 (đặt trước khi chạy, từ thời gian đo ở V01/V02): C0 900 s, C1 2100 s, C2 300 s; tổng 7200 s nên không run nào bị chặn vì ngân sách. Ngưỡng, seed, cấu hình không đổi. Precision FP32 là giới hạn phạm vi đã công bố của kết quả.
 
+## 3b. Quyết định Owner — hoàn tất roster (2026-12-19)
+
+Sau khi 3 run bị NOT_LAUNCHED_BUDGET ([báo cáo](ICC_F5_E1_CONFIRMATION_REPORT_V02_VI.md)), Owner duyệt "Chạy nốt 3 run". Chạy đúng một lần C0 s227, C0 s349, C2 s227, giữ nguyên cấu hình, seed, FP32 và code. Ghi vào cùng root; không chạm các run đã hoàn tất. Trần bổ sung 0,6 CPU-giờ (C0 900 s, C2 300 s). Lệnh: `python -B -m e1.confirm complete <root> <test_seed_file> 0.6`. Ledger gốc được giữ lại thành `ledger_initial.json`.
+
 ## 4. Sau khi chạy
 
 1. Chạy verifier và adjudication.
