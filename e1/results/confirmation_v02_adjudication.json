@@ -1,7 +1,7 @@
 {
  "candidates": {
   "C0": {
-   "L1": "UNRESOLVED",
+   "L1": "FAIL_SCOPED",
    "seeds": {
     "113": {
      "verdict": "FAIL",
@@ -31,12 +31,58 @@
      }
     },
     "227": {
-     "verdict": "UNRESOLVED",
-     "reason": "NOT_LAUNCHED_BUDGET"
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5088095238095238,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7485714285714286,
+      "newid": 0.745,
+      "longk/K6": 0.7365,
+      "longk/K8": 0.7215,
+      "pair_irr": 0.6623809523809524,
+      "pair_ser": 0.7557142857142857,
+      "pair_relabel": 0.75,
+      "pair_sel": 0.23476190476190475,
+      "pair_swap": 0.0
+     }
     },
     "349": {
-     "verdict": "UNRESOLVED",
-     "reason": "NOT_LAUNCHED_BUDGET"
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.47,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7457142857142857,
+      "newid": 0.7433333333333333,
+      "longk/K6": 0.7345,
+      "longk/K8": 0.717,
+      "pair_irr": 0.689047619047619,
+      "pair_ser": 0.758095238095238,
+      "pair_relabel": 0.7538095238095238,
+      "pair_sel": 0.19380952380952382,
+      "pair_swap": 0.0
+     }
     }
    }
   },
@@ -110,7 +156,7 @@
    }
   },
   "C2": {
-   "L1": "UNRESOLVED",
+   "L1": "PASS_SCOPED",
    "seeds": {
     "113": {
      "verdict": "PASS",
@@ -130,8 +176,21 @@
      }
     },
     "227": {
-     "verdict": "UNRESOLVED",
-     "reason": "NOT_LAUNCHED_BUDGET"
+     "verdict": "PASS",
+     "failed": [],
+     "step0_test_id": 0.5585714285714286,
+     "verifier_match": true,
+     "metrics": {
+      "id": 1.0,
+      "newid": 0.9802380952380952,
+      "longk/K6": 1.0,
+      "longk/K8": 1.0,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     }
     },
     "349": {
      "verdict": "PASS",
@@ -154,9 +213,9 @@
   }
  },
  "hypotheses": {
-  "H-E1a (C0 L1 PASS)": "UNRESOLVED",
-  "H-E1b (C2 L1 PASS)": "UNRESOLVED",
+  "H-E1a (C0 L1 PASS)": "FAIL_SCOPED",
+  "H-E1b (C2 L1 PASS)": "SUPPORTED",
   "H-E1c (C1 NEWID<.95 every seed)": "SUPPORTED"
  },
- "spent_cpu_s": 6950.476012706757
+ "spent_cpu_s": 7608.144986152649
 }

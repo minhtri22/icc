@@ -206,3 +206,16 @@ Evidence: [role-order sign consistency adjudication](docs/ICC_F5_DL01_D6_ROLE_OR
 | DL01-D6-K10 | PASS_SCOPED — Across exact operator-only matches with unequal truth operands, 1.869/2,304 preserve sign and 933/2,304 preserve the correct sign at both ends. Each fixed-sign model preserves sign on 384/384 but is correct at both endpoints on 192/384. Across four operators and both role directions, 0/192 unequal contexts have all eight signs correct. | Exact token-matched comparisons among recorded TRAIN traces; operator-specific task output, interventions and causal invariance remain outside this claim. |
 
 72 prior records preserved. F5 OPEN. No new experiment authorized.
+
+## 2026-12-19 — ICC F5 E1 Binding under Symbol Randomization, Confirmation V02
+
+Evidence: [prereg V01](docs/ICC_F5_E1_BINDING_SYMBOL_RANDOMIZATION_PREREG_V01_VI.md), [exploration prereg V02](docs/ICC_F5_E1_EXPLORATION_PREREG_V02_VI.md), [confirmation contract V02](docs/ICC_F5_E1_CONFIRMATION_CONTRACT_V02_VI.md), [adjudication report](docs/ICC_F5_E1_CONFIRMATION_REPORT_V02_VI.md). Contract locked at f62e31c731bfd7f0332b3e4b0fc92fa169997edd before TEST release. One TEST release, seeds 113/227/349, FP32, 9/9 runs, independent oracle re-score matched on 9/9. Author self-QA, not distinct independent acceptance.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| E1-K01 | PASS_SCOPED — C2 ICC-Bind (2,307 params; content-addressed W_q=W_k matching, identity embeddings frozen at init, routed B306-style head) meets every L1 threshold on 3/3 seeds: ID 1.000, held-out-identity NEWID .994/.980/.978, LONGK K6/K8 1.000, all five pair kinds both-correct 1.000; step-0 ID at constant-predictor level. | S0/L1 synthetic binding benchmark (4 Boolean ops, K<=8, 32 identities), FP32, 3000 steps. Record/query positions come from the known grammar (framing supplied), so the model does not learn the raw sequence structure. Configuration selected on DEV in exploration V01/V02. |
+| E1-K02 | FAIL_SCOPED — C0 Transformer (2 layers, d64, no positional encoding, lr 1e-3, 3000 steps) meets no L1 threshold on any seed: ID .746–.749, NEWID .743–.745, SWAP both-correct 0 on 3/3. | This configuration and budget only. Exploration showed the same train-loss plateau (≈.48) through 20,000 steps with absolute PE; failure cause (depth or optimization) not separated. |
+| E1-K03 | FAIL_SCOPED — C1 GRU (hidden 128, lr 3e-3, 20,000 steps) binds seen identities (ID .982–.995, pair minima ≥.951) but fails held-out identities on 3/3: NEWID .883/.753/.715 (H-E1c supported); LONGK K8 .864–.936. | This configuration and budget only. Supports identity-specific rather than content-addressed binding in this recurrent baseline; not a claim about RNNs in general. |
+
+75 prior records on main preserved (unmerged NSI01 branch records not included here). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
+

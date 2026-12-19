@@ -30,11 +30,17 @@
   },
   {
    "run": "C0_s227",
-   "status": "NOT_LAUNCHED_BUDGET"
+   "status": "COMPLETED",
+   "wall_s": 293.79103446006775,
+   "stderr_tail": "",
+   "completion": true
   },
   {
    "run": "C0_s349",
-   "status": "NOT_LAUNCHED_BUDGET"
+   "status": "COMPLETED",
+   "wall_s": 293.6861958503723,
+   "stderr_tail": "",
+   "completion": true
   },
   {
    "run": "C2_s113",
@@ -44,7 +50,10 @@
   },
   {
    "run": "C2_s227",
-   "status": "NOT_LAUNCHED_BUDGET"
+   "status": "COMPLETED",
+   "wall_s": 70.19174313545227,
+   "stderr_tail": "",
+   "completion": true
   },
   {
    "run": "C2_s349",
@@ -52,5 +61,16 @@
    "wall_s": 65.486985206604,
    "stderr_tail": ""
   }
- ]
+ ],
+ "completion": {
+  "cap_cpu_s": 2160.0,
+  "spent_s": 657.6689734458923,
+  "wall_s": 293.7984845638275,
+  "runs": [
+   "C0_s227",
+   "C0_s349",
+   "C2_s227"
+  ]
+ },
+ "spent_s_total": 7608.144986152649
 }
