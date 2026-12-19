@@ -1,0 +1,56 @@
+{
+ "dtype": "float32",
+ "cap_cpu_s": 7200.0,
+ "spent_s": 6950.476012706757,
+ "wall_s": 2287.9626998901367,
+ "runs": [
+  {
+   "run": "C1_s113",
+   "status": "COMPLETED",
+   "wall_s": 2077.359762430191,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C1_s227",
+   "status": "COMPLETED",
+   "wall_s": 2080.022650241852,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C1_s349",
+   "status": "COMPLETED",
+   "wall_s": 2079.1903491020203,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0_s113",
+   "status": "COMPLETED",
+   "wall_s": 509.45950150489807,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0_s227",
+   "status": "NOT_LAUNCHED_BUDGET"
+  },
+  {
+   "run": "C0_s349",
+   "status": "NOT_LAUNCHED_BUDGET"
+  },
+  {
+   "run": "C2_s113",
+   "status": "COMPLETED",
+   "wall_s": 138.9567642211914,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2_s227",
+   "status": "NOT_LAUNCHED_BUDGET"
+  },
+  {
+   "run": "C2_s349",
+   "status": "COMPLETED",
+   "wall_s": 65.486985206604,
+   "stderr_tail": ""
+  }
+ ]
+}

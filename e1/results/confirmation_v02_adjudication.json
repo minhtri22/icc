@@ -1,0 +1,162 @@
+{
+ "candidates": {
+  "C0": {
+   "L1": "UNRESOLVED",
+   "seeds": {
+    "113": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.44142857142857145,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7471428571428571,
+      "newid": 0.7454761904761905,
+      "longk/K6": 0.733,
+      "longk/K8": 0.719,
+      "pair_irr": 0.680952380952381,
+      "pair_ser": 0.7614285714285715,
+      "pair_relabel": 0.7533333333333333,
+      "pair_sel": 0.21714285714285714,
+      "pair_swap": 0.0
+     }
+    },
+    "227": {
+     "verdict": "UNRESOLVED",
+     "reason": "NOT_LAUNCHED_BUDGET"
+    },
+    "349": {
+     "verdict": "UNRESOLVED",
+     "reason": "NOT_LAUNCHED_BUDGET"
+    }
+   }
+  },
+  "C1": {
+   "L1": "FAIL_SCOPED",
+   "seeds": {
+    "113": {
+     "verdict": "FAIL",
+     "failed": [
+      "newid",
+      "longk/K8"
+     ],
+     "step0_test_id": 0.5585714285714286,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.9952380952380953,
+      "newid": 0.8833333333333333,
+      "longk/K6": 0.9775,
+      "longk/K8": 0.9365,
+      "pair_irr": 0.9947619047619047,
+      "pair_ser": 0.9923809523809524,
+      "pair_relabel": 0.9909523809523809,
+      "pair_sel": 0.9842857142857143,
+      "pair_swap": 0.9966666666666667
+     }
+    },
+    "227": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8"
+     ],
+     "step0_test_id": 0.44142857142857145,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.9821428571428571,
+      "newid": 0.7528571428571429,
+      "longk/K6": 0.9255,
+      "longk/K8": 0.8635,
+      "pair_irr": 0.9752380952380952,
+      "pair_ser": 0.9714285714285714,
+      "pair_relabel": 0.9595238095238096,
+      "pair_sel": 0.9514285714285714,
+      "pair_swap": 0.960952380952381
+     }
+    },
+    "349": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8"
+     ],
+     "step0_test_id": 0.5171428571428571,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.9897619047619047,
+      "newid": 0.7147619047619047,
+      "longk/K6": 0.9465,
+      "longk/K8": 0.878,
+      "pair_irr": 0.9685714285714285,
+      "pair_ser": 0.9823809523809524,
+      "pair_relabel": 0.9661904761904762,
+      "pair_sel": 0.9604761904761905,
+      "pair_swap": 0.9738095238095238
+     }
+    }
+   }
+  },
+  "C2": {
+   "L1": "UNRESOLVED",
+   "seeds": {
+    "113": {
+     "verdict": "PASS",
+     "failed": [],
+     "step0_test_id": 0.44142857142857145,
+     "verifier_match": true,
+     "metrics": {
+      "id": 1.0,
+      "newid": 0.9942857142857143,
+      "longk/K6": 1.0,
+      "longk/K8": 1.0,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     }
+    },
+    "227": {
+     "verdict": "UNRESOLVED",
+     "reason": "NOT_LAUNCHED_BUDGET"
+    },
+    "349": {
+     "verdict": "PASS",
+     "failed": [],
+     "step0_test_id": 0.5585714285714286,
+     "verifier_match": true,
+     "metrics": {
+      "id": 1.0,
+      "newid": 0.9776190476190476,
+      "longk/K6": 1.0,
+      "longk/K8": 1.0,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     }
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H-E1a (C0 L1 PASS)": "UNRESOLVED",
+  "H-E1b (C2 L1 PASS)": "UNRESOLVED",
+  "H-E1c (C1 NEWID<.95 every seed)": "SUPPORTED"
+ },
+ "spent_cpu_s": 6950.476012706757
+}
