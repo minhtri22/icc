@@ -1,6 +1,6 @@
 # ICC F5 — E1 Confirmation Contract V02
 
-Ngày 2026-12-19 (ICT). Thay §6 của [prereg V01](ICC_F5_E1_BINDING_SYMBOL_RANDOMIZATION_PREREG_V01_VI.md) ở các điểm ghi dưới đây; các điều khoản khác giữ nguyên. Cấu hình được chọn theo quy tắc [prereg V02](ICC_F5_E1_EXPLORATION_PREREG_V02_VI.md) §5, dựa trên [báo cáo V02](ICC_F5_E1_EXPLORATION_REPORT_V02_VI.md). Ngưỡng, seed và dữ liệu TEST **không đổi** so với V01. Trạng thái: **khóa, chờ Owner release TEST**.
+Ngày 2026-12-19 (ICT). Thay §6 của [prereg V01](ICC_F5_E1_BINDING_SYMBOL_RANDOMIZATION_PREREG_V01_VI.md) ở các điểm ghi dưới đây; các điều khoản khác giữ nguyên. Cấu hình được chọn theo quy tắc [prereg V02](ICC_F5_E1_EXPLORATION_PREREG_V02_VI.md) §5, dựa trên [báo cáo V02](ICC_F5_E1_EXPLORATION_REPORT_V02_VI.md). Ngưỡng, seed và dữ liệu TEST **không đổi** so với V01. Trạng thái: **khóa; Owner release TEST ngày 2026-12-19 với FP32, trần 2 CPU-giờ (§3a)**.
 
 ## 1. Run
 
@@ -44,6 +44,10 @@ Chi phí đo trên một luồng (s/bước): C0 .043 (FP32) / .067 (FP64); C1 .
 | FP32 | ≈ 1,4 CPU-giờ | trong trần |
 
 Author đề xuất **FP64 với trần 3 CPU-giờ**: giữ nguyên precision đã duyệt; phần tăng thêm là 1 CPU-giờ. Trần từng run: C0 20 phút, C1 70 phút, C2 10 phút. RSS ≤ 4 GiB. Tối đa 4 run song song, mỗi run 1 luồng. Nếu Owner chọn FP32, trần giữ 2 CPU-giờ. Hai phương án dùng cùng code và cùng tiêu chí.
+
+## 3a. Quyết định Owner (2026-12-19)
+
+Owner chọn **FP32, trần tổng 2 CPU-giờ** và release TEST cho 9 run ở §1. Trần từng run cho FP32 (đặt trước khi chạy, từ thời gian đo ở V01/V02): C0 900 s, C1 2100 s, C2 300 s; tổng 7200 s nên không run nào bị chặn vì ngân sách. Ngưỡng, seed, cấu hình không đổi. Precision FP32 là giới hạn phạm vi đã công bố của kết quả.
 
 ## 4. Sau khi chạy
 

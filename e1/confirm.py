@@ -21,7 +21,10 @@ SELECTED = {  # prereg V02 §5 selection, e1/results/exploration_v02_summary.jso
     "C1": ({"candidate": "C1", "lr": 3e-3}, 20000),
     "C2": ({"candidate": "C2", "shared_q": True, "tied": True, "freeze_id": True, "lr": 1e-2}, 3000),
 }
-RUN_CAP_S = {"C0": 1200, "C1": 4200, "C2": 600}
+RUN_CAP_S = {"float64": {"C0": 1200, "C1": 4200, "C2": 600},
+             # Owner decision 2026-12-19: FP32, total cap 2 CPU-h. Caps from V01/V02 FP32 timings
+             # (C0 nope 3k ~500 s, C1 20k ~1450 s, C2 3k ~35 s) with margin; sum = 7200 s so no run is budget-starved.
+             "float32": {"C0": 900, "C1": 2100, "C2": 300}}
 
 
 def plan(dtype):
@@ -29,7 +32,7 @@ def plan(dtype):
     for cand, (cfg, steps) in SELECTED.items():
         for s in SEEDS:
             items.append((f"{cand}_s{s}", {**cfg, "seed": s, "steps": steps, "batch": 128, "eval_steps": [0, steps],
-                                           "dtype": dtype, "split": "test"}, RUN_CAP_S[cand]))
+                                           "dtype": dtype, "split": "test"}, RUN_CAP_S[dtype][cand]))
     return sorted(items, key=lambda it: -it[2])  # longest first
 
 
