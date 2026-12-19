@@ -1,0 +1,92 @@
+{
+ "remaining_at_start_s": 24364.983935832977,
+ "spent_s": 12301.849972009659,
+ "cap_cpu_s": 24364.983935832977,
+ "campaign_wall_s": 3556.3803219795227,
+ "runs": [
+  {
+   "run": "C2_shared_qFalse_lr0.01_s1001_freeze_idTrue_n3000",
+   "part": "V02-B",
+   "status": "COMPLETED",
+   "wall_s": 32.35814380645752,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2_shared_qFalse_lr0.01_s1002_freeze_idTrue_n3000",
+   "part": "V02-B",
+   "status": "COMPLETED",
+   "wall_s": 32.913641929626465,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2_lr0.01_s1001_tiedTrue_n3000",
+   "part": "V02-B",
+   "status": "COMPLETED",
+   "wall_s": 31.947415828704834,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2_lr0.01_s1002_tiedTrue_n3000",
+   "part": "V02-B",
+   "status": "COMPLETED",
+   "wall_s": 31.972009658813477,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2_lr0.01_s1001_tiedTrue_freeze_idTrue_n3000",
+   "part": "V02-B",
+   "status": "COMPLETED",
+   "wall_s": 34.26231527328491,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2_lr0.01_s1002_tiedTrue_freeze_idTrue_n3000",
+   "part": "V02-B",
+   "status": "COMPLETED",
+   "wall_s": 34.72570466995239,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0_peabs_lr0.001_s1001_n20000",
+   "part": "V02-A",
+   "status": "COMPLETED",
+   "wall_s": 2038.8581590652466,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0_peabs_lr0.001_s1002_n20000",
+   "part": "V02-A",
+   "status": "COMPLETED",
+   "wall_s": 2075.3426983356476,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0_peabs_lr0.003_s1001_n20000",
+   "part": "V02-A",
+   "status": "COMPLETED",
+   "wall_s": 2637.821403980255,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0_peabs_lr0.003_s1002_n20000",
+   "part": "V02-A",
+   "status": "COMPLETED",
+   "wall_s": 2583.1786181926727,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C1_lr0.003_s1001_n20000",
+   "part": "V02-A",
+   "status": "COMPLETED",
+   "wall_s": 1320.3498814105988,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C1_lr0.003_s1002_n20000",
+   "part": "V02-A",
+   "status": "COMPLETED",
+   "wall_s": 1448.1199798583984,
+   "stderr_tail": ""
+  }
+ ]
+}
