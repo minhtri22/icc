@@ -22,6 +22,9 @@ TRAIN_K = (3, 4, 5)
 LONG_K = (6, 8)
 DEV_SEED = "E1-DEV-V01"
 TEST_SEED_SHA256 = "b5fddae05151b38394fc6c48186d1dcf5cce27a914fd21807e2e1adb33a5e0a0"
+# E2 prereg: new sealed TEST seed (same TEST identity pool, new episodes); E1 TEST is not reused.
+TEST_SEED_SHA256_BY_ROUND = {"E1": TEST_SEED_SHA256,
+                             "E2": "66c29c85929a19efd362569b742f1f6c21edc306e00ed7515d085b2ed556fabd"}
 
 SIZES = {
     "dev": dict(per_k=700, long_per_k=1000, pairs_per_k=350),
@@ -160,12 +163,12 @@ PAIR_KINDS = ("irr", "ser", "relabel", "sel", "swap")
 INVARIANT_KINDS = ("irr", "ser", "relabel")
 
 
-def eval_sets(split, seed=None):
+def eval_sets(split, seed=None, round_="E1"):
     """Build evaluation sets. split 'dev' uses public DEV seed; 'test' requires the sealed seed string."""
     if split == "dev":
         seed, new_pool = DEV_SEED, DEV_NEW_POOL
     elif split == "test":
-        if seed is None or hashlib.sha256(seed.encode()).hexdigest() != TEST_SEED_SHA256:
+        if seed is None or hashlib.sha256(seed.encode()).hexdigest() != TEST_SEED_SHA256_BY_ROUND[round_]:
             raise PermissionError("TEST seed missing or does not match committed hash")
         new_pool = TEST_NEW_POOL
     else:

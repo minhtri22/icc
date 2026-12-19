@@ -1,6 +1,7 @@
 """One E1 run: train a candidate on TRAIN stream, evaluate on DEV (exploration) or DEV+TEST (confirmation)."""
 import argparse
 import json
+import math
 import os
 import time
 from pathlib import Path
@@ -77,6 +78,11 @@ def main():
     torch.manual_seed(seed)
     model = models.build(cfg).to(dtype)
     opt = torch.optim.Adam(model.parameters(), lr=cfg["lr"], betas=(0.9, 0.999), eps=1e-8)
+    sched = None
+    if cfg.get("schedule") == "warmup_cosine":  # E2 C0-fair: linear warmup then cosine decay to 0
+        wu, tot = int(cfg.get("warmup", 500)), int(cfg["steps"])
+        sched = torch.optim.lr_scheduler.LambdaLR(
+            opt, lambda s: (s + 1) / wu if s < wu else 0.5 * (1 + math.cos(math.pi * (s - wu) / max(1, tot - wu))))
     rng = bench.rng_for(seed, "train")  # identical TRAIN stream across candidates for a given seed
     steps, batch = int(cfg["steps"]), int(cfg["batch"])
     eval_steps = sorted(set(cfg.get("eval_steps", [0, steps])))
@@ -84,11 +90,11 @@ def main():
     dev = bench.eval_sets("dev")
     test = None
     if cfg.get("split") == "test":
-        test = bench.eval_sets("test", Path(a.test_seed_file).read_text().strip())
+        test = bench.eval_sets("test", Path(a.test_seed_file).read_text().strip(), cfg.get("round", "E1"))
 
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    log = {"config": cfg, "params": models.n_params(model), "curve": [], "torch": torch.__version__}
+    log = {"config": cfg, "params": models.n_params(model), "trainable": models.n_trainable(model), "curve": [], "torch": torch.__version__}
     t0, c0 = time.time(), time.process_time()
     loss_acc, tokens_seen = [], 0
     for step in range(steps + 1):
@@ -114,6 +120,8 @@ def main():
         loss.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
         opt.step()
+        if sched is not None:
+            sched.step()
         if not torch.isfinite(loss):
             log["terminal"] = "NONFINITE"
             break
