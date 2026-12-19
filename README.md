@@ -20,6 +20,10 @@ F0 CLOSED SCOPED; F1 CLOSED NEGATIVE SCOPED; **F2 CLOSED PASS SCOPED WITH LIMITA
 
 F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candidate](docs/ICC_F3_COMPOSITION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md): frozen-cell composition, hard versus soft continuation. No implementation or execution granted by the opening. Exact historical execution manifests resolve to the pinned research commits; the scientific kernels on main are preserved research components, not production services or new execution grants. No repeat LC01 or infrastructure qualification is needed for F2 closure.
 
+### F5 status — 2026-12-19
+
+F5 OPEN — native integration not yet achieved. MI01 CLOSED_NEGATIVE_SCOPED. DL01 D0–D6 localization settled with negative/unresolved findings. NSI01 Scientific V02 and science-first V02 FAIL_SCOPED; those results sit on the unmerged branch `research/f5-nsi01-design-v01` (lineage 127 IDs there, 75 on main). ICC-KF RB01 candidate is implemented and its diagnostic prepared, with no grant and no scientific result. See [roadmap §4l](roadmap.md). A strategic proposal pending Owner decision: [B-scale Open-Architecture Program V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md). It authorizes no execution and locks no architecture. Supersedes the "MI01 SCIENTIFIC_QUESTION_PROPOSED" status above.
+
 ## Working rules
 
 **Canonical operating policy (Owner-approved 2026-12-09):** [AGENTS.md](AGENTS.md) — Scientific Knowledge First; Minimum Sufficient Assurance; fast scoped experiments before scale/production infrastructure. Read and apply it before any research action. Historical phase documents remain immutable; this policy governs prospective execution methodology, without granting locked scientific stages or weakening scientific validity.
