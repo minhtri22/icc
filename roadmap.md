@@ -4,7 +4,7 @@
 
 *Nghiên cứu nguyên lý — Xây dựng thành phần — Hợp thành trí tuệ — Kiểm chứng năng lực — Tối ưu hệ thống.*
 
-**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 10/12/2026  
+**Phiên bản:** V02 · 19/12/2026 (Owner duyệt chương trình kiến trúc mở, §4m) · V01 05/12/2026 · tiêu chí F0–F7 không đổi  
 **Phạm vi:** F0 nền tảng + 7 bước nghiên cứu F1–F7; chi tiết thực hiện F1 theo PR01–PR07.  
 **Vị trí:** Tài liệu điều hướng tại gốc repository, dùng để bám sát lộ trình và chống phát sinh phạm vi. Không phải execution admission, không thay thế Charter, Scientific Precode, manifest hoặc receipt đã phê duyệt.
 
@@ -23,7 +23,7 @@ F0 là nền tảng đã đóng. F1–F7 là bảy bước kế tiếp. Mỗi b�
 | F2 — Learnable Cell | Học từ input hợp lệ; gradient, acquisition, held-out, matched exposure/budget; transfer nhỏ nếu phù hợp. | F1 closeout, câu hỏi F2 có căn cứ và Owner mở phase. | Learned competence tái lập trong phạm vi, không oracle/shortcut, giới hạn rõ. | CLOSED — PASS SCOPED WITH LIMITATIONS (LC01 V02) |
 | F3 — Composition | Hợp thành units, interface, role/logic, protected payload, continuation, held-out depth và compositional transfer khi claim yêu cầu. | F2 closeout và component/interface phù hợp đã được xác lập. | Competence qua chuỗi hợp lệ, downstream tests, không suy từ local gain. | CLOSED — PASS SCOPED WITH LIMITATIONS (CP01) |
 | F4 — Temporal & Transfer | State chỉ khi cần; historical access/reset, delayed context, retention và source→target transfer, unseen roles/relations. | F3 closeout, câu hỏi temporal/transfer và đối chứng được duyệt. | Temporal/transfer competence có đối chứng, cost và failure boundaries. | CLOSED_SCOPED_WITH_MIXED_FINDINGS |
-| F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | OPEN — MI01 SCIENTIFIC_QUESTION_PROPOSED |
+| F5 — Model Integration | Native language objective, generation, logic/reasoning với verifier, matched controls; tích hợp các năng lực đã kiểm chứng. | F4 closeout, interfaces và năng lực phù hợp đã xác lập. | Chất lượng đa nhiệm, learning ổn định, regression được phân xử. | OPEN — native integration chưa đạt (MI01 FAIL, NSI01 V02 FAIL); ứng viên KF-RB01 PREPARED, chưa grant (xem §4l) |
 | F6 — Scaling | Nhỏ → M-scale → B-scale khi đủ căn cứ; quality/compute curves, runtime/traffic, stability và distributed feasibility. | F5 closeout, nấc scale, baseline, feasibility và budget được duyệt. | Evidence hỗ trợ nấc tiếp; không ngoại suy thành công B-scale, không tăng capacity bằng mọi giá. | UNOPENED |
 | F7 — Extensions | Chỉ bổ sung cơ chế có câu hỏi falsifiable và lợi ích chức năng/học/robustness/chi phí. | F6 closeout, nhu cầu và trade-off có căn cứ, Owner duyệt. | Lợi ích/Pareto được nghiệm thu, regression/custody đóng. | UNOPENED |
 
@@ -158,6 +158,40 @@ F4 CLOSED_SCOPED_WITH_MIXED_FINDINGS — [Owner scientific closeout](docs/ICC_F4
 ## 4k. F5 — Owner opening 10/12/2026
 
 F5 OPEN — [Owner opening and proposed MI01 scientific question](docs/ICC_F5_OWNER_PHASE_OPENING_AND_SCIENTIFIC_QUESTION_V01_VI.md). First question: native causal token-to-computation integration using one shared trainable sequence model and next-token objective, held-out free-running generation and independent logic/continuation checks. No externally supplied semantic operands, oracle schedule or gold intermediate values in native inference. Exact architecture, baseline, split, thresholds and budget not yet locked; no implementation, scientific data draw, TRAIN or TEST authority. F0–F4 closed, 33 lineage entries preserved, F6–F7 unopened. Next sole action ICC_F5_MI01_NATIVE_CAUSAL_TOKEN_COMPUTATION_SCIENTIFIC_DESIGN.
+
+## 4l. F5 — Trạng thái thực tế 19/12/2026
+
+Supersedes trạng thái "MI01 SCIENTIFIC_QUESTION_PROPOSED" ở §2/§4k. Chỉ tổng hợp kết quả đã kết toán; không sửa receipt, lineage hay tiêu chí phase. F0–F4 CLOSED, F6–F7 UNOPENED.
+
+| Nhánh việc F5 | Kết quả đã kết toán | Nguồn |
+|---|---|---|
+| MI01 — tích hợp native token→computation (B1155, A1411, RNN R1149; 9 run × 608 updates) | CLOSED_NEGATIVE_SCOPED. Cả ba arm FAIL, kể cả trên TRAIN (0/36 family đạt ngưỡng); whole TEST 58–61%. MI01-K01…K09. | [MI01 terminal acceptance](docs/ICC_F5_MI01_DISTINCT_TERMINAL_ACCEPTANCE_RECEIPT_V01_VI.md) |
+| DL01 D0–D6 — phân rã và định vị thất bại (hồi cứu + D4 Local-only) | Thay canonical riêng lẻ không cứu được (D1, G2). Local-only không cứu được (D4 H-L/H-J FAIL). Gradient có nhưng rất yếu ở Local (D5). Mã role-order không nhất quán (D6). Cơ chế D5-K05 UNRESOLVED. | [lineage](lineage.md) DL01-D0…D6-K10 |
+| NSI01 — giao diện ngữ nghĩa học được (604) + B306 đóng băng | B306 typed exact 1728/1728. Giao diện học được FAIL tổng quát hóa (K02–K03). Chỉ thay đồng thời value+role+operator mới khôi phục exact (K18, K27). K41: hai nghiệm cùng 384/384 TRAIN lệch 362/768 trên held-out. Science-first V02 trên hợp đồng separating FAIL (K47), gain mixed (K48). | [nhánh NSI01 @030c0b9](https://github.com/minhtri22/icc/blob/030c0b917a136cae48601d239a536fec24573967/lineage.md) — NSI01-K01…K52, **chưa merge vào main** |
+| ICC-KF RB01 — liên kết địa chỉ danh tính dùng chung (180 tham số + B306 = 486) | Ứng viên kiến trúc; hiện thực + self-QA tổng hợp 45/45; gói CP192 matched diagnostic PREPARED 39/39. Không có kết quả khoa học; chưa grant, TRAIN/TEST LOCKED. | [kiến trúc](https://github.com/minhtri22/icc/blob/030c0b917a136cae48601d239a536fec24573967/docs/ICC_KF_CAPABILITY_ALIGNED_ARCHITECTURE_V01_VI.md) · [diagnostic](https://github.com/minhtri22/icc/blob/030c0b917a136cae48601d239a536fec24573967/docs/ICC_KF_RB01_CP192_MATCHED_DIAGNOSTIC_V01_VI.md) |
+
+Lineage: 75 mục trên main; 127 mục trên nhánh NSI01 (77 PASS, 29 FAIL, 21 UNRESOLVED).
+
+Kết luận vận hành: lõi tính toán B306 đủ trên input typed. Nút thắt F5 là hình thành giao diện tri thức native từ token thô: binding identity/value/role/operator phải tổng quát hóa, không chỉ khớp TRAIN. Các câu hỏi K22/K33 (cơ chế hình thành) còn UNRESOLVED.
+
+Còn mở trước F5 exit: (1) native integration exact và tổng quát hóa; (2) semantic holdout mới, độc lập (CP192 nay chỉ có giá trị chẩn đoán); (3) hợp thành/bộ nhớ native, không cần schedule/control cấp từ ngoài; (4) ngôn ngữ ngoài synthetic; (5) đa nhiệm, ổn định khi học, regression và giữ kỹ năng nguồn; (6) logic/reasoning có verifier.
+
+Việc tồn đọng (không phải tri thức khoa học): merge nhánh NSI01 sau Author self-QA theo AGENTS.md; xác nhận dữ liệu và checkpoint B306 lịch sử trên Machine-1 trước mọi grant mới.
+
+**Đề xuất chiến lược kế tiếp:** [ICC B-scale Open-Architecture Program V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md). Owner đã duyệt, xem §4m.
+
+## 4m. Roadmap V02 — Owner duyệt chương trình kiến trúc mở 19/12/2026
+
+Quyết định Owner trong hội thoại: "Duyệt đề xuất, merge PR và bắt đầu đợt E1".
+
+Có hiệu lực từ ngày này:
+- Chương trình trong [đề xuất V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md): Axiom Conformance Suite làm tiêu chí khóa kiến trúc (L0–L3; chỉ khóa khi đạt đủ 9 tiên đề), ICC-Bench, portfolio C0–C3, thang S0–S3 ánh xạ vào F5–F7, tầng Exploration/DEV, quy tắc dừng chẩn đoán.
+- PyTorch CPU được dùng cho exploration. Confirmation giữ FP64 và verifier NumPy độc lập.
+- Đợt E1 được mở với ngân sách: exploration ≤8 CPU-giờ cho cả đợt; confirmation ≤2 CPU-giờ, 1 lần release TEST, 0 retry, RSS ≤4 GiB. Theo §8 của đề xuất, release TEST cho confirmation vẫn cần Owner cấp riêng sau khi exploration khép lại.
+
+Chưa quyết định, vẫn mở: grant hay bỏ gói KF-RB01 CP192; merge nhánh `research/f5-nsi01-design-v01`.
+
+Giữ nguyên: thứ tự F0–F7, Charter v0.2, lineage và mọi receipt. F5 OPEN; F6–F7 UNOPENED. Kiến trúc ở mức L0 (mở).
 
 ## 5. Kỷ luật chống phát sinh
 
