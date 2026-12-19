@@ -22,7 +22,7 @@ F3 was explicitly opened by Owner on 2026-12-09. [CP01 scientific design candida
 
 ### F5 status — 2026-12-19
 
-F5 OPEN — native integration not yet achieved. MI01 CLOSED_NEGATIVE_SCOPED. DL01 D0–D6 localization settled with negative/unresolved findings. NSI01 Scientific V02 and science-first V02 FAIL_SCOPED; those results sit on the unmerged branch `research/f5-nsi01-design-v01` (lineage 127 IDs there, 75 on main). ICC-KF RB01 candidate is implemented and its diagnostic prepared, with no grant and no scientific result. See [roadmap §4l](roadmap.md). A strategic proposal pending Owner decision: [B-scale Open-Architecture Program V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md). It authorizes no execution and locks no architecture. Supersedes the "MI01 SCIENTIFIC_QUESTION_PROPOSED" status above.
+F5 OPEN — native integration not yet achieved. MI01 CLOSED_NEGATIVE_SCOPED. DL01 D0–D6 localization settled with negative/unresolved findings. NSI01 Scientific V02 and science-first V02 FAIL_SCOPED; those results sit on the unmerged branch `research/f5-nsi01-design-v01` (lineage 127 IDs there, 75 on main). ICC-KF RB01 candidate is implemented and its diagnostic prepared, with no grant and no scientific result. See [roadmap §4l](roadmap.md). Owner approved the [B-scale Open-Architecture Program V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md) on 2026-12-19 (roadmap V02, §4m); campaign E1 opened. The architecture stays open (L0). Supersedes the "MI01 SCIENTIFIC_QUESTION_PROPOSED" status above.
 
 ## Working rules
 

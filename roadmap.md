@@ -4,7 +4,7 @@
 
 *Nghiên cứu nguyên lý — Xây dựng thành phần — Hợp thành trí tuệ — Kiểm chứng năng lực — Tối ưu hệ thống.*
 
-**Phiên bản:** V01 · 05/12/2026 · Status checkpoint 19/12/2026 (chỉ cập nhật trạng thái; tiêu chí F0–F7 không đổi)  
+**Phiên bản:** V02 · 19/12/2026 (Owner duyệt chương trình kiến trúc mở, §4m) · V01 05/12/2026 · tiêu chí F0–F7 không đổi  
 **Phạm vi:** F0 nền tảng + 7 bước nghiên cứu F1–F7; chi tiết thực hiện F1 theo PR01–PR07.  
 **Vị trí:** Tài liệu điều hướng tại gốc repository, dùng để bám sát lộ trình và chống phát sinh phạm vi. Không phải execution admission, không thay thế Charter, Scientific Precode, manifest hoặc receipt đã phê duyệt.
 
@@ -178,7 +178,20 @@ Còn mở trước F5 exit: (1) native integration exact và tổng quát hóa; 
 
 Việc tồn đọng (không phải tri thức khoa học): merge nhánh NSI01 sau Author self-QA theo AGENTS.md; xác nhận dữ liệu và checkpoint B306 lịch sử trên Machine-1 trước mọi grant mới.
 
-**Đề xuất chiến lược kế tiếp (CHỜ OWNER DUYỆT, chưa có hiệu lực):** [ICC B-scale Open-Architecture Program V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md). Đề xuất này không mở F6, không cấp quyền thực thi, không khóa kiến trúc.
+**Đề xuất chiến lược kế tiếp:** [ICC B-scale Open-Architecture Program V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md). Owner đã duyệt, xem §4m.
+
+## 4m. Roadmap V02 — Owner duyệt chương trình kiến trúc mở 19/12/2026
+
+Quyết định Owner trong hội thoại: "Duyệt đề xuất, merge PR và bắt đầu đợt E1".
+
+Có hiệu lực từ ngày này:
+- Chương trình trong [đề xuất V01](docs/ICC_BSCALE_OPEN_ARCHITECTURE_PROGRAM_PROPOSAL_V01_VI.md): Axiom Conformance Suite làm tiêu chí khóa kiến trúc (L0–L3; chỉ khóa khi đạt đủ 9 tiên đề), ICC-Bench, portfolio C0–C3, thang S0–S3 ánh xạ vào F5–F7, tầng Exploration/DEV, quy tắc dừng chẩn đoán.
+- PyTorch CPU được dùng cho exploration. Confirmation giữ FP64 và verifier NumPy độc lập.
+- Đợt E1 được mở với ngân sách: exploration ≤8 CPU-giờ cho cả đợt; confirmation ≤2 CPU-giờ, 1 lần release TEST, 0 retry, RSS ≤4 GiB. Theo §8 của đề xuất, release TEST cho confirmation vẫn cần Owner cấp riêng sau khi exploration khép lại.
+
+Chưa quyết định, vẫn mở: grant hay bỏ gói KF-RB01 CP192; merge nhánh `research/f5-nsi01-design-v01`.
+
+Giữ nguyên: thứ tự F0–F7, Charter v0.2, lineage và mọi receipt. F5 OPEN; F6–F7 UNOPENED. Kiến trúc ở mức L0 (mở).
 
 ## 5. Kỷ luật chống phát sinh
 
