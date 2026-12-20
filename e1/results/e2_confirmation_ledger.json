@@ -1,0 +1,80 @@
+{
+ "dtype": "float32",
+ "cap_cpu_s": 32400,
+ "spent_s": 9437.595168590546,
+ "wall_s": 2745.4692475795746,
+ "runs": [
+  {
+   "run": "C0fair_s113",
+   "status": "COMPLETED",
+   "wall_s": 1988.1355209350586,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0fair_s227",
+   "status": "COMPLETED",
+   "wall_s": 1988.6569170951843,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C0fair_s349",
+   "status": "COMPLETED",
+   "wall_s": 1989.4179499149323,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C3_s113",
+   "status": "COMPLETED",
+   "wall_s": 1409.4135823249817,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C3_s227",
+   "status": "COMPLETED",
+   "wall_s": 838.502039194107,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C3_s349",
+   "status": "COMPLETED",
+   "wall_s": 757.2782034873962,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2N_s113",
+   "status": "COMPLETED",
+   "wall_s": 112.64337134361267,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2N_s227",
+   "status": "COMPLETED",
+   "wall_s": 97.69373941421509,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2N_s349",
+   "status": "COMPLETED",
+   "wall_s": 134.6670470237732,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2-min_s113",
+   "status": "COMPLETED",
+   "wall_s": 38.87794256210327,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2-min_s227",
+   "status": "COMPLETED",
+   "wall_s": 40.28295016288757,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C2-min_s349",
+   "status": "COMPLETED",
+   "wall_s": 42.0259051322937,
+   "stderr_tail": ""
+  }
+ ]
+}

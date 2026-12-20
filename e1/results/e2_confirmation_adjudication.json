@@ -1,0 +1,325 @@
+{
+ "candidates": {
+  "C2-min": {
+   "L1": "PASS_SCOPED",
+   "seeds": {
+    "113": {
+     "verdict": "PASS",
+     "failed": [],
+     "step0_test_id": 0.41833333333333333,
+     "verifier_match": true,
+     "metrics": {
+      "id": 1.0,
+      "newid": 0.9880952380952381,
+      "longk/K6": 1.0,
+      "longk/K8": 1.0,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     }
+    },
+    "227": {
+     "verdict": "PASS",
+     "failed": [],
+     "step0_test_id": 0.3719047619047619,
+     "verifier_match": true,
+     "metrics": {
+      "id": 1.0,
+      "newid": 0.975,
+      "longk/K6": 1.0,
+      "longk/K8": 1.0,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     }
+    },
+    "349": {
+     "verdict": "PASS",
+     "failed": [],
+     "step0_test_id": 0.5623809523809524,
+     "verifier_match": true,
+     "metrics": {
+      "id": 1.0,
+      "newid": 0.9628571428571429,
+      "longk/K6": 1.0,
+      "longk/K8": 1.0,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     }
+    }
+   }
+  },
+  "C2N": {
+   "L1": "FAIL_SCOPED",
+   "seeds": {
+    "113": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.41833333333333333,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.8452380952380952,
+      "newid": 0.7376190476190476,
+      "longk/K6": 0.817,
+      "longk/K8": 0.798,
+      "pair_irr": 0.820952380952381,
+      "pair_ser": 0.8528571428571429,
+      "pair_relabel": 0.7823809523809524,
+      "pair_sel": 0.5252380952380953,
+      "pair_swap": 0.5719047619047619
+     }
+    },
+    "227": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5219047619047619,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.9319047619047619,
+      "newid": 0.8361904761904762,
+      "longk/K6": 0.919,
+      "longk/K8": 0.9195,
+      "pair_irr": 0.9266666666666666,
+      "pair_ser": 0.9314285714285714,
+      "pair_relabel": 0.9185714285714286,
+      "pair_sel": 0.7519047619047619,
+      "pair_swap": 0.5019047619047619
+     }
+    },
+    "349": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.42095238095238097,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7769047619047619,
+      "newid": 0.6897619047619048,
+      "longk/K6": 0.7215,
+      "longk/K8": 0.72,
+      "pair_irr": 0.7438095238095238,
+      "pair_ser": 0.7752380952380953,
+      "pair_relabel": 0.6923809523809524,
+      "pair_sel": 0.32476190476190475,
+      "pair_swap": 0.3304761904761905
+     }
+    }
+   }
+  },
+  "C3": {
+   "L1": "FAIL_SCOPED",
+   "seeds": {
+    "113": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5264285714285715,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7476190476190476,
+      "newid": 0.7488095238095238,
+      "longk/K6": 0.7125,
+      "longk/K8": 0.6805,
+      "pair_irr": 0.6580952380952381,
+      "pair_ser": 0.7557142857142857,
+      "pair_relabel": 0.7557142857142857,
+      "pair_sel": 0.2361904761904762,
+      "pair_swap": 0.0
+     }
+    },
+    "227": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5264285714285715,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7480952380952381,
+      "newid": 0.7471428571428571,
+      "longk/K6": 0.59,
+      "longk/K8": 0.713,
+      "pair_irr": 0.6409523809523809,
+      "pair_ser": 0.7552380952380953,
+      "pair_relabel": 0.7619047619047619,
+      "pair_sel": 0.2571428571428571,
+      "pair_swap": 0.0
+     }
+    },
+    "349": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5378571428571428,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7547619047619047,
+      "newid": 0.7507142857142857,
+      "longk/K6": 0.7095,
+      "longk/K8": 0.7105,
+      "pair_irr": 0.6695238095238095,
+      "pair_ser": 0.7523809523809524,
+      "pair_relabel": 0.7514285714285714,
+      "pair_sel": 0.22380952380952382,
+      "pair_swap": 0.0
+     }
+    }
+   }
+  },
+  "C0fair": {
+   "L1": "FAIL_SCOPED",
+   "seeds": {
+    "113": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5773809523809523,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7545238095238095,
+      "newid": 0.753095238095238,
+      "longk/K6": 0.71,
+      "longk/K8": 0.68,
+      "pair_irr": 0.660952380952381,
+      "pair_ser": 0.7557142857142857,
+      "pair_relabel": 0.7514285714285714,
+      "pair_sel": 0.24285714285714285,
+      "pair_swap": 0.0
+     }
+    },
+    "227": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.5816666666666667,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7538095238095238,
+      "newid": 0.7459523809523809,
+      "longk/K6": 0.711,
+      "longk/K8": 0.721,
+      "pair_irr": 0.6566666666666666,
+      "pair_ser": 0.7538095238095238,
+      "pair_relabel": 0.7480952380952381,
+      "pair_sel": 0.23523809523809525,
+      "pair_swap": 0.0
+     }
+    },
+    "349": {
+     "verdict": "FAIL",
+     "failed": [
+      "id",
+      "newid",
+      "longk/K6",
+      "longk/K8",
+      "pair_irr",
+      "pair_ser",
+      "pair_relabel",
+      "pair_sel",
+      "pair_swap"
+     ],
+     "step0_test_id": 0.41833333333333333,
+     "verifier_match": true,
+     "metrics": {
+      "id": 0.7540476190476191,
+      "newid": 0.7476190476190476,
+      "longk/K6": 0.6965,
+      "longk/K8": 0.6595,
+      "pair_irr": 0.6685714285714286,
+      "pair_ser": 0.7557142857142857,
+      "pair_relabel": 0.7495238095238095,
+      "pair_sel": 0.2261904761904762,
+      "pair_swap": 0.0
+     }
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H-E2a (C2-min, fewer components than full C2, L1 PASS)": "SUPPORTED",
+  "H-E2b (C2-N L1 PASS)": "FAIL_SCOPED",
+  "H-E2c (C3 L1 PASS)": "FAIL_SCOPED",
+  "H-E2d (C0-fair NEWID < .95 on >= 1 seed)": "SUPPORTED"
+ },
+ "spent_cpu_s": 9437.595168590546
+}

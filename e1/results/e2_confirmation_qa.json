@@ -1,0 +1,213 @@
+{
+ "runs": {
+  "C0fair_s113": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5773809523809523,
+   "reload_bitwise": true,
+   "params": 79586,
+   "trainable": 79586,
+   "per_op_test_id": {
+    "0": 0.8374875373878365,
+    "1": 0.6797804208600183,
+    "2": 0.7490774907749077,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 1922.7360954284668
+  },
+  "C0fair_s227": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5816666666666667,
+   "reload_bitwise": true,
+   "params": 79586,
+   "trainable": 79586,
+   "per_op_test_id": {
+    "0": 0.843469591226321,
+    "1": 0.6715462031107045,
+    "2": 0.7490774907749077,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 1923.0524897575378
+  },
+  "C0fair_s349": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.41833333333333333,
+   "reload_bitwise": true,
+   "params": 79586,
+   "trainable": 79586,
+   "per_op_test_id": {
+    "0": 0.8315054835493519,
+    "1": 0.6834400731930467,
+    "2": 0.7490774907749077,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 1924.229171514511
+  },
+  "C3_s113": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5264285714285715,
+   "reload_bitwise": true,
+   "params": 63618,
+   "trainable": 63618,
+   "per_op_test_id": {
+    "0": 0.827517447657029,
+    "1": 0.6623970722781336,
+    "2": 0.7490774907749077,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 1343.788587808609
+  },
+  "C3_s227": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5264285714285715,
+   "reload_bitwise": true,
+   "params": 63618,
+   "trainable": 63618,
+   "per_op_test_id": {
+    "0": 0.8374875373878365,
+    "1": 0.6550777676120768,
+    "2": 0.7490774907749077,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 800.9218237400055
+  },
+  "C3_s349": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5378571428571428,
+   "reload_bitwise": true,
+   "params": 63618,
+   "trainable": 63618,
+   "per_op_test_id": {
+    "0": 0.8315054835493519,
+    "1": 0.6861848124428179,
+    "2": 0.7490774907749077,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 741.5049350261688
+  },
+  "C2N_s113": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.41833333333333333,
+   "reload_bitwise": true,
+   "params": 13063,
+   "trainable": 11719,
+   "per_op_test_id": {
+    "0": 0.744765702891326,
+    "1": 0.8828911253430924,
+    "2": 0.7813653136531366,
+    "3": 0.9715686274509804
+   },
+   "wall_s": 97.59697198867798
+  },
+  "C2N_s227": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5219047619047619,
+   "reload_bitwise": true,
+   "params": 13063,
+   "trainable": 11719,
+   "per_op_test_id": {
+    "0": 0.9890329012961117,
+    "1": 0.9771271729185728,
+    "2": 0.996309963099631,
+    "3": 0.7588235294117647
+   },
+   "wall_s": 82.72606492042542
+  },
+  "C2N_s349": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.42095238095238097,
+   "reload_bitwise": true,
+   "params": 13063,
+   "trainable": 11719,
+   "per_op_test_id": {
+    "0": 0.8424725822532403,
+    "1": 0.6788655077767612,
+    "2": 0.7850553505535055,
+    "3": 0.8088235294117647
+   },
+   "wall_s": 114.8424870967865
+  },
+  "C2-min_s113": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.41833333333333333,
+   "reload_bitwise": true,
+   "params": 3075,
+   "trainable": 3075,
+   "per_op_test_id": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0
+   },
+   "wall_s": 20.047600507736206
+  },
+  "C2-min_s227": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.3719047619047619,
+   "reload_bitwise": true,
+   "params": 3075,
+   "trainable": 3075,
+   "per_op_test_id": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0
+   },
+   "wall_s": 19.635639429092407
+  },
+  "C2-min_s349": {
+   "status": "COMPLETED",
+   "config_locked": true,
+   "terminal": "COMPLETED",
+   "verifier_match": true,
+   "step0_test_id": 0.5623809523809524,
+   "reload_bitwise": true,
+   "params": 3075,
+   "trainable": 3075,
+   "per_op_test_id": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0
+   },
+   "wall_s": 20.766895532608032
+  }
+ },
+ "pool_contract_ok": true,
+ "pool_bad_sets": [],
+ "test_dev_overlap_rows": 24,
+ "test_rows": 33400,
+ "all_ok": true
+}

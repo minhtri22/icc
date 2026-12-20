@@ -219,3 +219,22 @@ Evidence: [prereg V01](docs/ICC_F5_E1_BINDING_SYMBOL_RANDOMIZATION_PREREG_V01_VI
 
 75 prior records on main preserved (unmerged NSI01 branch records not included here). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
 
+
+## 2026-12-20 — ICC F5 E2 Framing-free Binding and ICC-Bind Minimization, Confirmation V01
+
+Evidence: [prereg](docs/ICC_F5_E2_PREREG_V01_VI.md), [exploration report](docs/ICC_F5_E2_EXPLORATION_REPORT_V01_VI.md), [confirmation contract](docs/ICC_F5_E2_CONFIRMATION_CONTRACT_V01_VI.md), [adjudication report](docs/ICC_F5_E2_CONFIRMATION_REPORT_V01_VI.md). Prereg locked at 3906d1983af2be3ab822d74e326061f356751fef. Contract locked at 33706cc44d3fdcb3f2119b67ed9a3c1f2221a57d before TEST release. Conditions:
+- one release of a new sealed E2 TEST;
+- seeds 113/227/349, FP32, 12/12 runs;
+- independent oracle re-score matched on 12/12;
+- checkpoint reload reproduces TEST logits bitwise on 12/12.
+
+Author self-QA, not distinct independent acceptance.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| E2-K01 | PASS_SCOPED — C2-min, ICC-Bind with only content-addressed tied W_q=W_k matching (3,075 params; learned identity embeddings, MLP output head, no routed head), meets every L1 threshold on 3/3 seeds: ID 1.000; NEWID .988/.975/.963; LONGK K6/K8 1.000; all five pair kinds both-correct 1.000. H-E2a supported. Freezing identity embeddings and the routed head are not required for L1. | Same S0/L1 benchmark and framing-supplied grammar positions as E1-K01; FP32, 3000 steps. Selected by the pre-locked fewest-component rule on DEV. NEWID margin on seed 349 is .013. |
+| E2-K02 | FAIL_SCOPED — C2-N (tied matching with framing removed: fixed random embeddings, causal 2-token record window and 4-token query window over the full sequence; 13,063 params; lr 1e-3, 10,000 steps) fails L1 on 3/3: ID .777–.932, NEWID .690–.836, SWAP both-correct .33–.57. Per-operator TEST accuracy shows partial binding for some operators, varying by seed. H-E2b not supported. | This configuration and budget only. Framing-free binding remains open; optimization and inductive causes not separated. |
+| E2-K03 | FAIL_SCOPED — C3 Transformer (2 layers, d64, abs PE, tied W_Q=W_K in every head; 63,618 params; lr 1e-3, 20,000 steps) fails L1 on 3/3: ID .748–.755, NEWID .747–.751, SWAP 0. Per-operator accuracy sits at the operator-prior baseline. H-E2c not supported. | This configuration and budget only. The frozen-embedding variant showed the same plateau on DEV. |
+| E2-K04 | FAIL_SCOPED / H-E2d SUPPORTED — C0-fair Transformer (4 layers, d48, ff96, abs PE, warmup 500 + cosine to 0, peak lr 1e-3, 20,000 steps; 79,586 params) has NEWID .753/.746/.748 (< .95 on 3/3), ID .754–.755, SWAP 0. It plateaus at the same operator-prior level as E1-K02. | This configuration and budget only. Shows that the tested depth and schedule do not remove the E1-K02 failure; not a claim about Transformers in general. |
+
+78 prior records preserved (75 on main plus E1-K01..K03 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
