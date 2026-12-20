@@ -1,0 +1,57 @@
+{
+ "cap_cpu_s": 12600.0,
+ "spent_s": 5808.122982263565,
+ "wall_s": 2267.6513283252716,
+ "workers": 4,
+ "runs": [
+  {
+   "run": "C_C3_tied_s1001",
+   "part": "C",
+   "status": "COMPLETED",
+   "wall_s": 2267.6452877521515,
+   "stderr_tail": ""
+  },
+  {
+   "run": "C_C3_tied_s1002",
+   "part": "C",
+   "status": "COMPLETED",
+   "wall_s": 2241.7256565093994,
+   "stderr_tail": ""
+  },
+  {
+   "run": "B_C2N_lr0.001_s1001",
+   "part": "B",
+   "status": "COMPLETED",
+   "wall_s": 115.99509596824646,
+   "stderr_tail": ""
+  },
+  {
+   "run": "B_C2N_lr0.003_s1001",
+   "part": "B",
+   "status": "COMPLETED",
+   "wall_s": 121.97330784797668,
+   "stderr_tail": ""
+  },
+  {
+   "run": "B_C2N_lr0.003_s1002",
+   "part": "B",
+   "status": "COMPLETED",
+   "wall_s": 509.1395208835602,
+   "stderr_tail": ""
+  },
+  {
+   "run": "B_C2N_lr0.01_s1001",
+   "part": "B",
+   "status": "COMPLETED",
+   "wall_s": 185.23371767997742,
+   "stderr_tail": ""
+  },
+  {
+   "run": "B_C2N_lr0.01_s1002",
+   "part": "B",
+   "status": "COMPLETED",
+   "wall_s": 366.4103956222534,
+   "stderr_tail": ""
+  }
+ ]
+}

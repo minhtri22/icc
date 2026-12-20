@@ -111,3 +111,26 @@ Owner chọn phương án "Bổ sung 7 run + confirm đủ":
   - Không chạy {mlp} s1002 và hai biến thể cosine.
 - **Confirmation:** đủ 4 ứng viên × seed 113/227/349, FP32. Trần nâng từ 3 lên **9 CPU-giờ**. Các điều khoản khác của prereg §5 giữ nguyên.
 - Không đổi ngưỡng, giả thuyết, quy tắc chọn hay số lần release TEST.
+
+## 8. Kết quả exploration bổ sung (2026-12-20)
+
+- 7/7 run hoàn tất. Tiêu 5.808 / 12.600 CPU-giây; wall 38 phút (máy đã nhẹ tải hơn).
+- Tổng exploration E2: 26.949 CPU-giây ≈ 7,49 CPU-giờ, trên tổng trần đã duyệt 9,5 CPU-giờ.
+- Verifier chấm lại khớp ở mọi run.
+
+| Cấu hình | ID trung bình | NEWID theo seed | Tổng hợp |
+|---|---:|---|---:|
+| C2-N lr 1e-3 | .814 | .675 / .728 | .328 |
+| C2-N lr 3e-3 | .719 | .735 / .738 | 0 |
+| C2-N lr 1e-2 | .687 | .709 / .715 | 0 |
+| C3 {chỉ tied} | .760 | .753 / .765 | .049 |
+| C3 {frozen + tied} | .755 | .753 / .759 | 0 |
+
+- **E2-O5 (cập nhật):** C2-N không đạt L1 ở lr nào. Mọi lr đều nằm quanh mức baseline toán tử. Run lr 1e-3 s1001 có ID .85 nên nhỉnh nhất, nhưng NEWID vẫn chỉ .675.
+- **E2-O2 (cập nhật):** C3 cũng kẹt ở cả hai biến thể. Bỏ hay giữ frozen embedding không đổi kết quả.
+- **Quy tắc chọn §4 giờ đã xác định đủ cho cả 4 ứng viên:**
+  - C2-min = {tied, mlp};
+  - C2-N = lr 1e-3;
+  - C3 = {chỉ tied};
+  - C0-fair = cấu hình duy nhất.
+  - Với C2-N và C3, quy tắc chọn chênh nhau trên các điểm tổng hợp rất nhỏ. Kết quả chọn đúng theo quy tắc khóa trước, nhưng không phản ánh khác biệt thực chất giữa các biến thể.

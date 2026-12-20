@@ -35,6 +35,14 @@ def agg(rows):
 def main(root, out):
     root = Path(root)
     ledger = json.loads((root / "ledger.json").read_text())
+    sup = root / "ledger_supplement.json"  # Owner decision 2026-12-20: 7-run supplement, same root
+    if sup.exists():
+        extra = json.loads(sup.read_text())
+        new = {r["run"]: {**r, "supplement": True} for r in extra["runs"]}
+        ledger["runs"] = [new.get(r["run"], r) for r in ledger["runs"]]
+        ledger["supplement"] = {k: v for k, v in extra.items() if k != "runs"}
+        ledger["spent_s"] += extra["spent_s"]
+        ledger["cap_cpu_s"] += extra["cap_cpu_s"]
     status = {r["run"]: r["status"] for r in ledger["runs"]}
     groups = defaultdict(list)
     for name, ds in REUSED.items():
