@@ -45,9 +45,22 @@ def grid():
     return g
 
 
-def main(root):
+SUPPLEMENT = ("C_C3_tied_s1001", "C_C3_tied_s1002", "B_C2N_lr0.001_s1001", "B_C2N_lr0.003_s1001",
+              "B_C2N_lr0.003_s1002", "B_C2N_lr0.01_s1001", "B_C2N_lr0.01_s1002")
+SUPPLEMENT_CAP_CPU_S = 3.5 * 3600  # Owner decision 2026-12-20, exploration report V01 §7
+
+
+def main(root, supplement=False):
     root = Path(root)
-    root.mkdir(parents=True, exist_ok=False)
+    if supplement:  # same root, same configs and per-run caps; only the 7 runs needed by prereg §4
+        assert root.is_dir() and not (root / "ledger_supplement.json").exists()
+        assert not any((root / n).exists() for n in SUPPLEMENT)
+        cap_total, ledger_name = SUPPLEMENT_CAP_CPU_S, "ledger_supplement.json"
+        todo = [it for it in grid() if it[0] in SUPPLEMENT]
+        assert len(todo) == len(SUPPLEMENT)
+    else:
+        root.mkdir(parents=True, exist_ok=False)
+        cap_total, ledger_name, todo = CAP_CPU_S, "ledger.json", grid()
     env = {**os.environ, "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}
     lock, st = threading.Lock(), {"spent": 0.0, "reserved": 0.0}
 
@@ -55,7 +68,7 @@ def main(root):
         n, cfg, cap = item
         while True:
             with lock:
-                if st["spent"] + st["reserved"] + cap <= CAP_CPU_S:
+                if st["spent"] + st["reserved"] + cap <= cap_total:
                     st["reserved"] += cap
                     break
                 if st["reserved"] == 0:
@@ -76,13 +89,13 @@ def main(root):
         return {"run": n, "part": cfg["part"], "status": status, "wall_s": wall, "stderr_tail": err}
 
     t = time.time()
-    items = sorted(grid(), key=lambda it: -it[2])  # longest first so short runs fill in
+    items = sorted(todo, key=lambda it: -it[2])  # longest first so short runs fill in
     with ThreadPoolExecutor(WORKERS) as ex:
         recs = list(ex.map(launch, items))
-    (root / "ledger.json").write_text(json.dumps({"cap_cpu_s": CAP_CPU_S, "spent_s": st["spent"],
+    (root / ledger_name).write_text(json.dumps({"cap_cpu_s": cap_total, "spent_s": st["spent"],
                                                   "wall_s": time.time() - t, "workers": WORKERS,
                                                   "runs": recs}, indent=1))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], supplement="--supplement" in sys.argv[2:])

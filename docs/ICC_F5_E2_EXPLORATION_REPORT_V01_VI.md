@@ -98,3 +98,16 @@ H-E2a đã có ứng viên hợp lệ ít thành phần hơn C2 đầy đủ.
 - Mọi quan sát ở mục 3 là exploration, không phải claim confirmatory, và không ghi vào lineage.
 - Hai biến thể cosine (thông tin phụ, không thuộc quy tắc chọn C2-min) chưa chạy.
 - Tự QA của Author (verifier chấm lại, tính lại theo toán tử từ logits thô) không phải nghiệm thu độc lập.
+
+## 7. Quyết định Owner — 2026-12-20
+
+Owner chọn phương án "Bổ sung 7 run + confirm đủ":
+
+- **Exploration bổ sung:** chỉ 7 run mà quy tắc chọn §4 cần.
+  - C3 {chỉ tied} s1001/s1002.
+  - C2-N lr 1e-3 s1001; lr 3e-3 và lr 1e-2, mỗi lr cả 2 seed.
+  - Trần thêm 3,5 CPU-giờ (12.600 s).
+  - Cấu hình, seed và trần từng run giữ nguyên như prereg §3; ghi vào cùng thư mục với sổ riêng `ledger_supplement.json`.
+  - Không chạy {mlp} s1002 và hai biến thể cosine.
+- **Confirmation:** đủ 4 ứng viên × seed 113/227/349, FP32. Trần nâng từ 3 lên **9 CPU-giờ**. Các điều khoản khác của prereg §5 giữ nguyên.
+- Không đổi ngưỡng, giả thuyết, quy tắc chọn hay số lần release TEST.
