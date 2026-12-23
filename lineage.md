@@ -238,3 +238,14 @@ Author self-QA, not distinct independent acceptance.
 | E2-K04 | FAIL_SCOPED / H-E2d SUPPORTED — C0-fair Transformer (4 layers, d48, ff96, abs PE, warmup 500 + cosine to 0, peak lr 1e-3, 20,000 steps; 79,586 params) has NEWID .753/.746/.748 (< .95 on 3/3), ID .754–.755, SWAP 0. It plateaus at the same operator-prior level as E1-K02. | This configuration and budget only. Shows that the tested depth and schedule do not remove the E1-K02 failure; not a claim about Transformers in general. |
 
 78 prior records preserved (75 on main plus E1-K01..K03 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
+
+## 2026-12-23 — ICC F5 X1 Hebbian Fast-weight Binding without Backpropagation, Confirmation V01
+
+Evidence: [prereg](docs/ICC_F5_X1_PREREG_V01_VI.md), [exploration report](docs/ICC_F5_X1_EXPLORATION_REPORT_V01_VI.md), [confirmation contract](docs/ICC_F5_X1_CONFIRMATION_CONTRACT_V01_VI.md), [adjudication report](docs/ICC_F5_X1_CONFIRMATION_REPORT_V01_VI.md). Contract locked at 1ccfdd1fdd49545e054996a30aebe0774646e1cd before one release of a new sealed TEST. Seeds 113/227/349, 6/6 models, independent oracle re-score and logit reproduction matched on 6/6. Author self-QA, not distinct independent acceptance.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| X1-K01 | PASS_SCOPED — Arm F: a per-episode linear Hebbian store (S += value key^T) over fixed random tied embeddings (d128), a fixed random ReLU expansion (200 units) and one output layer trained by the delta rule (201 learned weights, no backpropagation through layers) meets every L1 threshold on 3/3 seeds: ID ≥.9998, NEWID 1.000, LONGK K8 ≥.997, all pair kinds both-correct ≥.9995. | Same S0/L1 benchmark as E1-K01. Record positions, operator slot and query slots supplied. 82,376 fixed parameters. Necessity of tying, store and expansion shown only on DEV (exploration). |
+| X1-K02 | PASS_SCOPED — Arm W_on: the same model without record positions, writing every adjacent token pair of the sequence and reading each query token on arrival, meets every L1 threshold on 3/3: ID ≥.9979, NEWID .991/.994/.998, LONGK K8 .996/.986/.991, all pair kinds ≥.993. | Operator and query slots relative to OUT still supplied; adjacent-pair writes match the benchmark's `ID value` grammar. Without supplied query slots the DEV exploration fails L1. No claim about PEI reaction-diffusion dynamics. |
+
+82 prior records preserved (75 on main plus E1-K01..K03 and E2-K01..K04 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.

@@ -1,0 +1,172 @@
+{
+ "pool_contract_ok": true,
+ "test_rows": 33400,
+ "candidates": {
+  "F": {
+   "seeds": {
+    "113": {
+     "verdict": "PASS",
+     "failed": [],
+     "verifier_match": true,
+     "reload_bitwise": true,
+     "config_locked": true,
+     "steps": 10000,
+     "step0_test_id": 0.0,
+     "metrics": {
+      "id": 1.0,
+      "newid": 1.0,
+      "longk/K6": 1.0,
+      "longk/K8": 0.9995,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 1.0
+     },
+     "per_op": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+     }
+    },
+    "227": {
+     "verdict": "PASS",
+     "failed": [],
+     "verifier_match": true,
+     "reload_bitwise": true,
+     "config_locked": true,
+     "steps": 10000,
+     "step0_test_id": 0.0,
+     "metrics": {
+      "id": 0.9997619047619047,
+      "newid": 1.0,
+      "longk/K6": 0.9995,
+      "longk/K8": 0.997,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 0.9995238095238095,
+      "pair_swap": 1.0
+     },
+     "per_op": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9990732159406858
+     }
+    },
+    "349": {
+     "verdict": "PASS",
+     "failed": [],
+     "verifier_match": true,
+     "reload_bitwise": true,
+     "config_locked": true,
+     "steps": 10000,
+     "step0_test_id": 0.0,
+     "metrics": {
+      "id": 1.0,
+      "newid": 1.0,
+      "longk/K6": 1.0,
+      "longk/K8": 0.9995,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 1.0,
+      "pair_sel": 1.0,
+      "pair_swap": 0.9995238095238095
+     },
+     "per_op": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+     }
+    }
+   },
+   "L1": "PASS_SCOPED"
+  },
+  "W_on": {
+   "seeds": {
+    "113": {
+     "verdict": "PASS",
+     "failed": [],
+     "verifier_match": true,
+     "reload_bitwise": true,
+     "config_locked": true,
+     "steps": 10000,
+     "step0_test_id": 0.0,
+     "metrics": {
+      "id": 0.9997619047619047,
+      "newid": 0.9914285714285714,
+      "longk/K6": 1.0,
+      "longk/K8": 0.996,
+      "pair_irr": 1.0,
+      "pair_ser": 1.0,
+      "pair_relabel": 0.9995238095238095,
+      "pair_sel": 0.9995238095238095,
+      "pair_swap": 0.9995238095238095
+     },
+     "per_op": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 0.9990627928772259,
+      "3": 1.0
+     }
+    },
+    "227": {
+     "verdict": "PASS",
+     "failed": [],
+     "verifier_match": true,
+     "reload_bitwise": true,
+     "config_locked": true,
+     "steps": 10000,
+     "step0_test_id": 0.0,
+     "metrics": {
+      "id": 0.9978571428571429,
+      "newid": 0.9940476190476191,
+      "longk/K6": 0.9915,
+      "longk/K8": 0.986,
+      "pair_irr": 0.9961904761904762,
+      "pair_ser": 0.9980952380952381,
+      "pair_relabel": 0.9961904761904762,
+      "pair_sel": 0.9933333333333333,
+      "pair_swap": 0.9961904761904762
+     },
+     "per_op": {
+      "0": 0.9990319457889641,
+      "1": 0.9960822722820764,
+      "2": 0.9981255857544518,
+      "3": 0.9981464318813716
+     }
+    },
+    "349": {
+     "verdict": "PASS",
+     "failed": [],
+     "verifier_match": true,
+     "reload_bitwise": true,
+     "config_locked": true,
+     "steps": 10000,
+     "step0_test_id": 0.0,
+     "metrics": {
+      "id": 0.9997619047619047,
+      "newid": 0.9983333333333333,
+      "longk/K6": 0.998,
+      "longk/K8": 0.9905,
+      "pair_irr": 0.9990476190476191,
+      "pair_ser": 0.9985714285714286,
+      "pair_relabel": 1.0,
+      "pair_sel": 0.9985714285714286,
+      "pair_swap": 0.9985714285714286
+     },
+     "per_op": {
+      "0": 0.9990319457889641,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+     }
+    }
+   },
+   "L1": "PASS_SCOPED"
+  }
+ }
+}
