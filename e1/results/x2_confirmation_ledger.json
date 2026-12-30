@@ -1,0 +1,24 @@
+{
+ "cap_s": 1800,
+ "spent_s": 490.06083846092224,
+ "seeds": [
+  {
+   "seed": 113,
+   "status": "COMPLETED",
+   "wall_s": 163.691645860672,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "status": "COMPLETED",
+   "wall_s": 163.20062279701233,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "status": "COMPLETED",
+   "wall_s": 163.16856980323792,
+   "stderr_tail": ""
+  }
+ ]
+}

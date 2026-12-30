@@ -249,3 +249,13 @@ Evidence: [prereg](docs/ICC_F5_X1_PREREG_V01_VI.md), [exploration report](docs/I
 | X1-K02 | PASS_SCOPED — Arm W_on: the same model without record positions, writing every adjacent token pair of the sequence and reading each query token on arrival, meets every L1 threshold on 3/3: ID ≥.9979, NEWID .991/.994/.998, LONGK K8 .996/.986/.991, all pair kinds ≥.993. | Operator and query slots relative to OUT still supplied; adjacent-pair writes match the benchmark's `ID value` grammar. Without supplied query slots the DEV exploration fails L1. No claim about PEI reaction-diffusion dynamics. |
 
 82 prior records preserved (75 on main plus E1-K01..K03 and E2-K01..K04 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
+
+## 2026-12-30 — ICC F5 X2 Unsupervised Hebbian Role Discovery, Confirmation V01
+
+Evidence: [prereg](docs/ICC_F5_X2_PREREG_V01_VI.md), [exploration report](docs/ICC_F5_X2_EXPLORATION_REPORT_V01_VI.md), [confirmation contract](docs/ICC_F5_X2_CONFIRMATION_CONTRACT_V01_VI.md), [adjudication report](docs/ICC_F5_X2_CONFIRMATION_REPORT_V01_VI.md). Contract locked at 4376f0cb646bcf939486d29750e1c4d1a57cd5a9 before one release of a new sealed TEST. Seeds 113/227/349, 3/3 models, independent oracle re-score and logit reproduction matched on 3/3. Author self-QA, not distinct independent acceptance.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| X2-K01 | PASS_SCOPED — Arm S (11,297 parameters, no backpropagation): ungated adjacent-pair Hebbian store over fixed random tied keys (d64), an unsupervised Hebbian stage (Sanger's rule, 8 directions, no label or error signal) over the unmarked 4-token window at OUT and its on-arrival reads, a fixed random ReLU expansion and a delta-rule output layer (401 weights) meets every L1 threshold on 3/3 seeds: ID ≥.9988, NEWID ≥.9998, LONGK K8 .990/.985/.993, all pair kinds both-correct ≥.9967. Neither record positions nor operator/query roles are supplied. | Same S0/L1 benchmark as E1-K01. Supplied priors: 4-token window at OUT and adjacent-pair writes matching the `ID value` grammar. The Hebbian stage relies on relevant inputs having concentrated variance (2 values, 4 operators versus 24 training identities); untested where this fails. Necessity of the Hebbian stage and of tying, and insufficiency of a larger expansion alone, shown only on DEV (exploration). |
+
+84 prior records preserved (75 on main plus E1-K01..K03, E2-K01..K04 and X1-K01..K02 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
