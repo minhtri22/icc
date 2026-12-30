@@ -25,7 +25,8 @@ TEST_SEED_SHA256 = "b5fddae05151b38394fc6c48186d1dcf5cce27a914fd21807e2e1adb33a5
 # E2 prereg: new sealed TEST seed (same TEST identity pool, new episodes); E1 TEST is not reused.
 TEST_SEED_SHA256_BY_ROUND = {"E1": TEST_SEED_SHA256,
                              "E2": "66c29c85929a19efd362569b742f1f6c21edc306e00ed7515d085b2ed556fabd",
-                             "X1": "08b784dc3898a8c354a89e74ff21e94e7dccc821384556f0a39fbe0ab65ffe16"}
+                             "X1": "08b784dc3898a8c354a89e74ff21e94e7dccc821384556f0a39fbe0ab65ffe16",
+                             "X2": "0ae96ff674fce23611d04ae7c066bbb17b164a588c1b131c4c691d42b4f01ba6"}
 
 SIZES = {
     "dev": dict(per_k=700, long_per_k=1000, pairs_per_k=350),
