@@ -1,0 +1,150 @@
+{
+ "job_cap_s": 600,
+ "spent_s": 1564.943427324295,
+ "jobs": [
+  {
+   "seed": 113,
+   "c": 1,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 55.85796308517456,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "c": 1,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 55.996843338012695,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "c": 1,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 57.05842113494873,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 113,
+   "c": 4,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 62.56934976577759,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "c": 4,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 62.9331476688385,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "c": 4,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 64.43654942512512,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 113,
+   "c": 8,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 70.84250473976135,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "c": 8,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 70.67941522598267,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "c": 8,
+   "r": 0,
+   "status": "COMPLETED",
+   "wall_s": 72.41412901878357,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 113,
+   "c": 1,
+   "r": 4,
+   "status": "COMPLETED",
+   "wall_s": 76.49562931060791,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "c": 1,
+   "r": 4,
+   "status": "COMPLETED",
+   "wall_s": 76.3319354057312,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "c": 1,
+   "r": 4,
+   "status": "COMPLETED",
+   "wall_s": 77.4966835975647,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 113,
+   "c": 1,
+   "r": 6,
+   "status": "COMPLETED",
+   "wall_s": 120.63224005699158,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "c": 1,
+   "r": 6,
+   "status": "COMPLETED",
+   "wall_s": 119.6836187839508,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "c": 1,
+   "r": 6,
+   "status": "COMPLETED",
+   "wall_s": 122.26371479034424,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 113,
+   "c": 1,
+   "r": 8,
+   "status": "COMPLETED",
+   "wall_s": 132.8050811290741,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 227,
+   "c": 1,
+   "r": 8,
+   "status": "COMPLETED",
+   "wall_s": 132.0815827846527,
+   "stderr_tail": ""
+  },
+  {
+   "seed": 349,
+   "c": 1,
+   "r": 8,
+   "status": "COMPLETED",
+   "wall_s": 134.36461806297302,
+   "stderr_tail": ""
+  }
+ ]
+}
