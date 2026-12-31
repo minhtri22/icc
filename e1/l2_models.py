@@ -68,6 +68,32 @@ class R(nn.Module):
         return self.out(y[:, torch.as_tensor(outs)]).squeeze(-1)
 
 
+class RL(R):
+    """X5: R with a learned store. gate: a shared MLP on the pair's two fixed embeddings decides how strongly each
+    adjacent pair (tok_t -> tok_t+1) is written (sigmoid). keyproj: a shared, learned tied key/query projection A
+    (initialised to identity) replaces the raw embedding as key and query. Neither is a per-token table."""
+
+    def __init__(self, h, seed, gate=True, keyproj=True):
+        super().__init__(h, seed)
+        self.A = nn.Parameter(torch.eye(D_EMB)) if keyproj else None
+        self.gate = nn.Sequential(nn.Linear(2 * D_EMB, 32), nn.ReLU(), nn.Linear(32, 1)) if gate else None
+
+    def write_strength(self, tok):
+        q = self.E[tok]
+        return torch.sigmoid(self.gate(torch.cat([q[:, :-1], q[:, 1:]], -1))).squeeze(-1)   # [B, L-1]
+
+    def forward(self, tok, outs):
+        q = self.E[tok]
+        k = q @ self.A if self.A is not None else q
+        L = tok.shape[1]
+        mask = (torch.arange(L - 1)[None] < torch.arange(L)[:, None]).to(q.dtype)[None]
+        match = (k @ k[:, :-1].transpose(1, 2)) * mask
+        if self.gate is not None:
+            match = match * self.write_strength(tok)[:, None, :]
+        y, _ = self.rnn(torch.cat([q, match @ q[:, 1:]], -1))
+        return self.out(y[:, torch.as_tensor(outs)]).squeeze(-1)
+
+
 class C1(nn.Module):
     """Conventional GRU with learned embeddings, no store."""
 
@@ -99,7 +125,9 @@ def build(cfg):
     torch.manual_seed(int(cfg["seed"]))
     c = cfg["cand"]
     return {"W": lambda: W(cfg["p"], cfg["seed"]), "R": lambda: R(cfg["h"], cfg["seed"]),
-            "RO": lambda: R(cfg["h"], cfg["seed"], oracle=True), "C1": lambda: C1(cfg["h"]), "C0fair": C0Fair}[c]()
+            "RO": lambda: R(cfg["h"], cfg["seed"], oracle=True),
+            "RL": lambda: RL(cfg["h"], cfg["seed"]), "RG": lambda: RL(cfg["h"], cfg["seed"], keyproj=False),
+            "RK": lambda: RL(cfg["h"], cfg["seed"], gate=False), "C1": lambda: C1(cfg["h"]), "C0fair": C0Fair}[c]()
 
 
 def n_params(m):

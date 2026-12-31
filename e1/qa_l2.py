@@ -11,7 +11,7 @@ from . import l2_bench as B
 from . import l2_models
 
 PILOT = {"W": dict(p=8, lr=3e-3), "R": dict(h=64, lr=3e-3), "RO": dict(h=64, lr=3e-3), "C1": dict(h=64, lr=3e-3),
-         "C0fair": dict(lr=1e-3)}
+         "C0fair": dict(lr=1e-3), "RL": dict(h=32, lr=1e-3), "RG": dict(h=32, lr=1e-3), "RK": dict(h=32, lr=1e-3)}
 
 
 def fit(model, batches, track, steps, lr, clip):
