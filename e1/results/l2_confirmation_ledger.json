@@ -1,0 +1,42 @@
+{
+ "job_cap_s": 1800,
+ "spent_wall_s": 3005.649012327194,
+ "jobs": [
+  {
+   "name": "RG_s113",
+   "status": "COMPLETED",
+   "wall_s": 494.5040385723114,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RG_s227",
+   "status": "COMPLETED",
+   "wall_s": 495.2365574836731,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RG_s349",
+   "status": "COMPLETED",
+   "wall_s": 494.72867369651794,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RL_s113",
+   "status": "COMPLETED",
+   "wall_s": 507.5464346408844,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RL_s227",
+   "status": "COMPLETED",
+   "wall_s": 507.15802216529846,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RL_s349",
+   "status": "COMPLETED",
+   "wall_s": 506.4752857685089,
+   "stderr_tail": ""
+  }
+ ]
+}

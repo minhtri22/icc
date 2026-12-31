@@ -270,3 +270,14 @@ Evidence: [prereg](docs/ICC_F5_X4_PREREG_V01_VI.md), [exploration report](docs/I
 | X4-K02 | PASS_SCOPED — Arm B_all, the same with the expansion layer also trained, meets every L1 threshold on 3/3 seeds in all six conditions. Minima over 18 models: ID .9983, NEWID .9983, LONGK K8 .9815, pair kinds .9938. | Same boundary as X4-K01. |
 
 85 prior records preserved (75 on main plus E1-K01..K03, E2-K01..K04, X1-K01..K02 and X2-K01 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
+
+## 2026-12-31 — ICC F5 L2 Dependent Query Chains, Learned Write Gate, Confirmation V01
+
+Evidence: [L2 prereg](docs/ICC_F5_L2_PREREG_V01_VI.md), [L2 exploration report](docs/ICC_F5_L2_EXPLORATION_REPORT_V01_VI.md), [X5 prereg](docs/ICC_F5_X5_PREREG_V01_VI.md), [X5 exploration report](docs/ICC_F5_X5_EXPLORATION_REPORT_V01_VI.md), [confirmation contract](docs/ICC_F5_L2_CONFIRMATION_CONTRACT_V01_VI.md), [adjudication report](docs/ICC_F5_L2_CONFIRMATION_REPORT_V01_VI.md). Contract locked at 67bbe7b before one release of a new sealed TEST. Seeds 113/227/349, 6/6 models, independent oracle verifier 6/6, bitwise reload 6/6, 0 retry, 0.43 CPU-h.
+
+| ID | Scientific claim and disposition | Boundary |
+|---|---|---|
+| L2-K01 | PASS_SCOPED — Arm RG (h64): a GRU over fixed random token embeddings and on-arrival reads of an adjacent-pair Hebbian store with fixed tied keys, whose write strength per pair comes from one small shared MLP (128-32-1, sigmoid) trained by backpropagation with the rest, trained on dependent query chains of depth 1-3 with TRAIN identities, meets every L2-H threshold on 3/3 seeds: depth 1-8, unseen identities on every record read, XOR-only parity chains, early-flip / irrelevant / order pairs at depth 4 and 8, K6 and K8, and all L1 regressions. Minima over 3 models: id D8 1.000, newid D8 .9967, parity D8 .9979, pairs .9979, longk K8 .994. | S0/L2 synthetic benchmark, track H only. Memory form (adjacent pairs, tied keys, on-arrival reads) and fixed random embeddings supplied. No control arm on TEST: that the gate is what repairs the ungated recurrent model is exploration evidence only (L2, X5, DEV). Supervised backpropagation; not a claim about PEI local learning. |
+| L2-K02 | PASS_SCOPED — Arm RL (h64), the same with a learned tied key projection added, meets every L2-H threshold on 3/3 seeds. Minima over 3 models: id D8 .9988, newid D8 .9767, parity D8 .9912, pairs .9912, longk K8 1.000; its lowest metric is unseen identities on every seed. | Same boundary as L2-K01. |
+
+87 prior records preserved (75 on main plus E1-K01..K03, E2-K01..K04, X1-K01..K02, X2-K01 and X4-K01..K02 on this unmerged branch). F5 OPEN; architecture lock L0 unchanged; no further experiment authorized.
