@@ -40,6 +40,7 @@ X3-b đúng, nên theo prereg giả định phương sai là **điều kiện th
 - **X3-O2 — Tăng p không cứu được S.** Với p = 16, thông tin cần dùng được giữ lại (≥ .92) nhưng nhiễu cũng được giữ theo. Từ r = 4 trở lên, không cấu hình S nào đạt L1. Tầng Hebbian này chọn theo độ lớn phương sai, không theo mức hữu ích cho nhiệm vụ.
 - **X3-O3 — Trên trục r, nút thắt là khâu chọn.** O đạt ở mọi r với cùng lớp ra và p = 8.
 - **X3-O4 — Từ c = 4 có thêm một nút thắt khác: lớp ra.** O p32 giữ đủ mọi hướng ở c = 4 (độ giữ 1.00) mà vẫn chỉ đạt ID .978 / .966. Khi giá trị có nhiều mã, lớp khai triển ngẫu nhiên 400 đơn vị không đủ, kể cả khi vai trò được cho sẵn. Vì vậy trục c không tách riêng được lỗi của tầng Hebbian.
+  - **Đính chính 2026-12-31:** X4 cho thấy cách quy lỗi này sai. Cùng lớp khai triển 400 đơn vị vẫn đạt L1 ở c = 4 và c = 8 khi phần chọn và lớp ra học bằng backprop. Xem [báo cáo X4](ICC_F5_X4_EXPLORATION_REPORT_V01_VI.md), X4-O2.
 
 ## 5. Hệ quả cho X2-K01
 
