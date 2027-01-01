@@ -28,7 +28,8 @@ TEST_SEED_SHA256_BY_ROUND = {"E1": TEST_SEED_SHA256,
                              "X1": "08b784dc3898a8c354a89e74ff21e94e7dccc821384556f0a39fbe0ab65ffe16",
                              "X2": "0ae96ff674fce23611d04ae7c066bbb17b164a588c1b131c4c691d42b4f01ba6",
                              "X4": "cf69b13dfda3e51ec17f04e7d8e13f1cb29f2ba7f4abf30ed5a8aea1a21faa86",
-                             "L2": "a4310aa3c74a39f43807ad50085045923ec856d91669b67604050dbaadc361fe"}
+                             "L2": "a4310aa3c74a39f43807ad50085045923ec856d91669b67604050dbaadc361fe",
+                             "X6C": "9e2d8466a75b528b1b0770390d0150e5c78718db96a570358cd542788ac86323"}
 
 SIZES = {
     "dev": dict(per_k=700, long_per_k=1000, pairs_per_k=350),
