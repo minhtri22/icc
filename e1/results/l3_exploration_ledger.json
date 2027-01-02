@@ -1,0 +1,79 @@
+{
+ "cap_s": 14400,
+ "job_cap_s": 3600,
+ "spent_wall_s": 10435.604649305344,
+ "jobs": [
+  {
+   "name": "RA_lr0.001_s1001",
+   "status": "COMPLETED",
+   "wall_s": 1653.8408386707306,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RA_lr0.001_s1002",
+   "status": "COMPLETED",
+   "wall_s": 1726.4466955661774,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RA_lr0.003_s1001",
+   "status": "COMPLETED",
+   "wall_s": 1629.9465878009796,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RA_lr0.003_s1002",
+   "status": "COMPLETED",
+   "wall_s": 1655.945972442627,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RG_lr0.001_s1001",
+   "status": "COMPLETED",
+   "wall_s": 405.1198163032532,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RG_lr0.001_s1002",
+   "status": "COMPLETED",
+   "wall_s": 405.4181182384491,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RG_lr0.003_s1001",
+   "status": "COMPLETED",
+   "wall_s": 512.5371227264404,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RG_lr0.003_s1002",
+   "status": "COMPLETED",
+   "wall_s": 508.72013998031616,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RS_lr0.001_s1001",
+   "status": "COMPLETED",
+   "wall_s": 589.4073686599731,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RS_lr0.001_s1002",
+   "status": "COMPLETED",
+   "wall_s": 594.2183265686035,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RS_lr0.003_s1001",
+   "status": "COMPLETED",
+   "wall_s": 380.1201276779175,
+   "stderr_tail": ""
+  },
+  {
+   "name": "RS_lr0.003_s1002",
+   "status": "COMPLETED",
+   "wall_s": 373.8835346698761,
+   "stderr_tail": ""
+  }
+ ]
+}
