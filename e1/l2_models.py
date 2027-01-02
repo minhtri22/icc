@@ -1,13 +1,23 @@
 """L2 candidates (prereg §3). Every model maps (tokens [B, L], OUT positions) -> one logit per OUT position [B, n_out].
 All are causal: the logit at position o depends only on tokens 0..o."""
+import numpy as np
 import torch
 import torch.nn as nn
 
-from .bench import SEP, V_TOK, VOCAB
+from .bench import SEP, V_TOK, VOCAB, rng_for
 from .models import C0Transformer
 from .x3_stress import Stress
 
 D_EMB = 64
+
+
+def fixed_E(seed, vocab=None):
+    """Fixed random token embeddings. vocab None (L1/L2, 42 tokens): the X3 Stress matrix, unchanged. Otherwise (L3):
+    unit-norm Gaussian rows, the same distribution, drawn from a seed-derived stream."""
+    if vocab is None:
+        return torch.tensor(Stress("S", 1, 0, 8, 1.0, seed).E)
+    x = rng_for(int(seed), f"l3/E/{int(vocab)}").standard_normal((int(vocab), D_EMB))
+    return torch.tensor((x / np.linalg.norm(x, axis=1, keepdims=True)).astype(np.float32))
 
 
 def store_reads(E, tok):
@@ -46,10 +56,10 @@ class R(nn.Module):
     """Same fixed embeddings and store reads as W, but a GRU state over every token replaces the supplied window.
     oracle=True (arm R-O): the read is replaced by the true value embedding of each queried identity (no binding)."""
 
-    def __init__(self, h, seed, oracle=False):
+    def __init__(self, h, seed, oracle=False, vocab=None):
         super().__init__()
         self.oracle = oracle
-        self.register_buffer("E", torch.tensor(Stress("S", 1, 0, 8, 1.0, seed).E))
+        self.register_buffer("E", fixed_E(seed, vocab))
         self.rnn = nn.GRU(2 * D_EMB, h, batch_first=True)
         self.out = nn.Linear(h, 1)
 
@@ -73,8 +83,8 @@ class RL(R):
     adjacent pair (tok_t -> tok_t+1) is written (sigmoid). keyproj: a shared, learned tied key/query projection A
     (initialised to identity) replaces the raw embedding as key and query. Neither is a per-token table."""
 
-    def __init__(self, h, seed, gate=True, keyproj=True):
-        super().__init__(h, seed)
+    def __init__(self, h, seed, gate=True, keyproj=True, vocab=None):
+        super().__init__(h, seed, vocab=vocab)
         self.A = nn.Parameter(torch.eye(D_EMB)) if keyproj else None
         self.gate = nn.Sequential(nn.Linear(2 * D_EMB, 32), nn.ReLU(), nn.Linear(32, 1)) if gate else None
 
@@ -127,11 +137,11 @@ class Embed(nn.Module):
     """emb='learned': a per-token table (conventional). emb='fixed': RG's fixed random embeddings E followed by one
     shared learned linear map (no per-token table)."""
 
-    def __init__(self, d, emb, seed):
+    def __init__(self, d, emb, seed, vocab=None):
         super().__init__()
         self.fixed = emb == "fixed"
         if self.fixed:
-            self.register_buffer("E", torch.tensor(Stress("S", 1, 0, 8, 1.0, seed).E))
+            self.register_buffer("E", fixed_E(seed, vocab))
             self.proj = nn.Linear(D_EMB, d)
         else:
             assert emb == "learned"
@@ -227,9 +237,9 @@ class GLA(nn.Module):
 class RA(nn.Module):
     """GRU(64) -> causal softmax attention (each position over itself and earlier GRU states) -> GRU(64)."""
 
-    def __init__(self, emb, seed, h=64):
+    def __init__(self, emb, seed, h=64, vocab=None):
         super().__init__()
-        self.emb = Embed(D_EMB, emb, seed)
+        self.emb = Embed(D_EMB, emb, seed, vocab)
         self.g1 = nn.GRU(D_EMB, h, batch_first=True)
         self.q, self.k, self.v = nn.Linear(h, h), nn.Linear(h, h), nn.Linear(h, h)
         self.g2 = nn.GRU(2 * h, h, batch_first=True)
@@ -244,9 +254,34 @@ class RA(nn.Module):
         return self.out(y[:, torch.as_tensor(outs)]).squeeze(-1)
 
 
+class RS(R):
+    """L3 attribution arm: RG's fixed tied keys and values (pairs tok_p -> tok_p+1, p < s, read on arrival), but the
+    read is a softmax over those pairs with a learned temperature, plus a null slot (learned logit, zero value) so that
+    a position with no earlier pair, or no match, can read nothing. No write gate, no key projection."""
+
+    def __init__(self, h, seed, vocab=None):
+        super().__init__(h, seed, vocab=vocab)
+        self.log_tau = nn.Parameter(torch.tensor(float(np.log(8.0))))
+        self.null = nn.Parameter(torch.zeros(()))
+
+    def forward(self, tok, outs):
+        q = self.E[tok]
+        L = tok.shape[1]
+        s = self.log_tau.exp() * (q @ q[:, :-1].transpose(1, 2))                  # [B, L, L-1]
+        s = s.masked_fill(~(torch.arange(L - 1)[None] < torch.arange(L)[:, None]), float("-inf"))
+        s = torch.cat([self.null.expand(s.shape[0], L, 1), s], -1)
+        read = s.softmax(-1)[..., 1:] @ q[:, 1:]
+        y, _ = self.rnn(torch.cat([q, read], -1))
+        return self.out(y[:, torch.as_tensor(outs)]).squeeze(-1)
+
+
 def build(cfg):
     torch.manual_seed(int(cfg["seed"]))
-    c = cfg["cand"]
+    c, v = cfg["cand"], cfg.get("vocab")
+    if v is not None:                                                  # L3: only RG, RS, RA take a vocabulary
+        return {"RG": lambda: RL(cfg["h"], cfg["seed"], keyproj=False, vocab=v),
+                "RS": lambda: RS(cfg["h"], cfg["seed"], vocab=v),
+                "RA": lambda: RA(cfg["emb"], cfg["seed"], vocab=v)}[c]()
     return {"W": lambda: W(cfg["p"], cfg["seed"]), "R": lambda: R(cfg["h"], cfg["seed"]),
             "RO": lambda: R(cfg["h"], cfg["seed"], oracle=True),
             "RL": lambda: RL(cfg["h"], cfg["seed"]), "RG": lambda: RL(cfg["h"], cfg["seed"], keyproj=False),
